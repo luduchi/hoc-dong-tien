@@ -1,0 +1,73 @@
+# Sổ tay học dòng tiền
+
+Dành cho Claude khi mở khung chat mới. Đọc file này là đủ để dạy tiếp, chỉ mở file khác khi cần. Trả lời bằng tiếng Việt.
+
+## Đã học
+
+Chi tiết từng bài nằm trong `content/lessons.json`.
+
+| Ngày | Nội dung |
+|---|---|
+| 23/12/2026 | Tách số liệu và suy luận; ba cửa của MMF; vì sao tiền rời ON RRP; ai cho vay repo; sàn, trần và IORB; ON RRP là bể dự phòng; năm ô tiền tại Fed; mổ xẻ ngày 15/12; hiệu ứng cuối năm; cách đọc hằng tháng |
+
+Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng làm repo căng, năm ô bù trừ nhau, Fed mua T-bill làm tổng tăng.
+
+## Cần luyện thêm
+
+- So đúng thước đo: ngày với ngày, bình quân với bình quân.
+- Quy lãi chiết khấu của T-bill về cách tính của repo trước khi so. Công thức: d / (1 − d × số ngày / 360).
+- Phân biệt thiếu tiền thật với trung gian bị hẹp (nhìn ON RRP).
+- So TGCR với IORB, không phải với điểm giữa sàn và trần.
+
+## Đang chờ
+
+- Dự đoán ngày 31/12/2026: người học đoán TGCR tăng, ON RRP tăng. Claude đoán TGCR tăng 0,10–0,15%, ON RRP lên vài chục đến hơn 100 tỷ. TGCR ngày đó dự kiến công bố 4/1/2027. Có số thì chấm, rồi thêm kết quả vào bài `cuoi-nam`.
+
+## Chủ đề gợi ý
+
+QT và dự trữ bao nhiêu là đủ; đấu giá trái phiếu; SRF; basis trade của quỹ phòng hộ; đọc báo cáo H.4.1; đô la ngoài nước Mỹ.
+
+## Cách dạy
+
+1. Đưa số liệu hoặc tình huống, hỏi một đến ba câu, để người học trả lời trước.
+2. Nói rõ chỗ đúng, sửa thẳng chỗ sai và giải thích vì sao. Không khen cho qua.
+3. Luôn tách: số liệu cho thấy gì, mình suy ra gì, còn chưa biết gì.
+4. Dùng hình ảnh đời thường, câu ngắn, bảng nhỏ. Người học hay đọc trên điện thoại.
+5. Số liệu mới phải tra từ nguồn gốc. `data/market.json` có sẵn số lãi suất, ON RRP, TGA và dự trữ gần nhất.
+
+## Cập nhật app khi học xong
+
+Gộp vào một lần ở cuối buổi.
+
+1. `git pull` trước, vì GitHub tự lưu số liệu hai lần mỗi ngày làm việc. Không sửa tay `data/market.json`.
+2. Thêm bài vào cuối `lessons` trong `content/lessons.json`, sửa `updated`. Mỗi bài nên có một câu cốt lõi và một chỗ dễ nhầm.
+3. Thêm câu hỏi vào `content/practice.json`. **Giữ nguyên `id` cũ**, nếu không người học mất tiến độ.
+4. Chạy `python3 scripts/kiem_tra.py`.
+5. Cập nhật các mục Đã học, Cần luyện thêm, Đang chờ trong file này.
+6. Đẩy lên `main`. App tự xuất bản sau khoảng một phút: https://luduchi.github.io/hoc-dong-tien/
+
+### Các khối trong một bài
+
+| `t` | Trường | Dùng để |
+|---|---|---|
+| `p`, `h` | `x` | Đoạn văn, tiêu đề nhỏ |
+| `ul` | `x` là danh sách | Gạch đầu dòng |
+| `table` | `h` tiêu đề, `r` các dòng | Bảng, tối đa bốn cột |
+| `key` | `x` | Câu cốt lõi |
+| `fi` | `f` số liệu, `i` suy ra, `u` chưa biết | Tách sự thật và suy luận |
+| `trap` | `x` | Chỗ dễ nhầm |
+
+Dùng `**chữ**` để in đậm. Ảnh đặt trong `content/anh/`, khai báo bằng `photo: {src, cap}`.
+
+### Các dạng bài tập
+
+- `quiz`: `q` câu hỏi, `o` các lựa chọn với **đáp án đúng đứng đầu**, `why` giải thích. Các lựa chọn nên dài gần bằng nhau.
+- `write`: `q` câu hỏi, `a` danh sách ý chính.
+- `boxes`: `a` ghi ô thay đổi, 1 là tăng, -1 là giảm. Ô gồm `res` dự trữ, `tga`, `rrp`, `for` nước ngoài, `oth` khác. Không ô nào đổi thì để `{}`.
+- `challenges`: dự đoán cho một ngày, app tự chấm khi có số.
+
+## Lưu ý
+
+- Kho này công khai: không ghi thông tin cá nhân hay công việc của người học.
+- Không đưa bản dịch bài viết gốc vào đây. Ảnh ghi chép đã được tác giả cho phép, theo lời người học.
+- Nội dung để học, không phải khuyến nghị đầu tư.
