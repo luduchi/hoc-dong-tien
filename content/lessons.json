@@ -582,6 +582,188 @@
      "x": "Luôn ghi sẵn điều khiến mình đổi ý. Ví dụ: TGCR vượt IORB nhiều ngày liền, hoặc SRF được vay nhiều."
     }
    ]
+  },
+  {
+   "id": "qt-lay-tien-o-dau",
+   "title": "QT lấy tiền ở ô nào?",
+   "lead": "Fed thu nhỏ gần 2.400 tỷ USD, nhưng dự trữ chỉ giảm khoảng 480 tỷ.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**QT** là khi trái phiếu Fed đang giữ đáo hạn mà Fed không mua lại đủ. Tiền Fed nhận về biến mất, nên tổng năm ô nhỏ lại."
+    },
+    {
+     "t": "table",
+     "h": [
+      "Tỷ USD, số ngày thứ Tư",
+      "1/6/2022",
+      "3/12/2025",
+      "Thay đổi"
+     ],
+     "r": [
+      [
+       "Tổng tài sản Fed",
+       "8.915",
+       "6.536",
+       "−2.379"
+      ],
+      [
+       "Dự trữ",
+       "3.357",
+       "2.878",
+       "−479"
+      ],
+      [
+       "ON RRP",
+       "1.965",
+       "2,5",
+       "−1.963"
+      ],
+      [
+       "TGA",
+       "781",
+       "909",
+       "+128"
+      ],
+      [
+       "Nước ngoài",
+       "266",
+       "330",
+       "+65"
+      ],
+      [
+       "Khác",
+       "2.547",
+       "2.417",
+       "−130"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Tiền đi theo ba bước"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**1.** Trái phiếu đáo hạn, Kho bạc trả Fed từ TGA. TGA giảm trước.",
+      "**2.** Kho bạc bán nợ mới cho tư nhân để làm đầy lại TGA.",
+      "**3.** Người mua trả tiền: trước đây chủ yếu từ ON RRP, khi ON RRP cạn thì từ dự trữ."
+     ]
+    },
+    {
+     "t": "key",
+     "x": "ON RRP đỡ đòn cho dự trữ. Đệm cạn rồi thì mỗi đồng Fed rút thêm gần như lấy thẳng từ dự trữ."
+    },
+    {
+     "t": "h",
+     "x": "Fed đứng yên, dự trữ vẫn hao"
+    },
+    {
+     "t": "p",
+     "x": "Tổng không đổi mà ô khác phình ra thì dự trữ phải xẹp. **Tiền mặt lưu hành** thường tăng dần theo năm: từ 2.280 lên 2.429 tỷ trong cùng giai đoạn, khoảng 40 tỷ mỗi năm. **TGA** thì lên xuống theo mùa."
+    },
+    {
+     "t": "trap",
+     "x": "Thấy Fed dừng QT rồi nghĩ dự trữ sẽ đứng yên. Muốn giữ dự trữ, Fed phải mua thêm tài sản để bù phần các ô khác lớn lên."
+    }
+   ]
+  },
+  {
+   "id": "bao-nhieu-la-du",
+   "title": "Dự trữ bao nhiêu là đủ?",
+   "lead": "Năm 2025 dự trữ gấp đôi năm 2019 mà Fed vẫn phải dừng QT.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Mức",
+      "Khi dự trữ thay đổi, lãi suất"
+     ],
+     "r": [
+      [
+       "Dư thừa",
+       "Gần như đứng yên"
+      ],
+      [
+       "Đủ",
+       "Nhích nhẹ"
+      ],
+      [
+       "Khan hiếm",
+       "Giật mạnh"
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "x": "\"Đủ\" không phải một con số, mà là một phản ứng: nhìn lãi suất giật mạnh hay nhẹ mỗi khi dự trữ bị hút."
+    },
+    {
+     "t": "h",
+     "x": "Hai lần chạm đáy"
+    },
+    {
+     "t": "table",
+     "h": [
+      "",
+      "9/2019",
+      "Cuối 2025"
+     ],
+     "r": [
+      [
+       "Dự trữ",
+       "1.340 tỷ",
+       "2.878 tỷ"
+      ],
+      [
+       "Lãi repo",
+       "SOFR từ 2,43% lên 5,25% sau một ngày",
+       "Nhích lên so với lãi Fed ấn định"
+      ],
+      [
+       "Fed làm gì",
+       "Bơm tiền khẩn cấp",
+       "Dừng QT, rồi mua T-bill"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Mức \"đủ\" cao lên chủ yếu vì hệ thống lớn hơn. Riêng tiền gửi thanh toán đi từ 12,1% GDP cuối 2019 lên 23,6% cuối 2023. Loại tiền này dễ bị rút, nên ngân hàng muốn giữ nhiều dự trữ hơn."
+    },
+    {
+     "t": "h",
+     "x": "Hai thước để ước lượng"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Thống đốc Waller:** dưới khoảng 9% GDP là không còn đủ.",
+      "**Nghiên cứu của Fed New York:** trên 12–13% tài sản ngân hàng là dư thừa, khoảng 8–10% là gần khan hiếm."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Áp dụng cho cuối 2026"
+    },
+    {
+     "t": "fi",
+     "f": "Từ 16/10 đến 21/12/2026, TGCR vượt IORB 16 trên 45 phiên. Hai đợt dài là 26/10–4/11 và 24/11–3/12, cao nhất +0,10% ngày 1/12. Cả hai đợt đều có lúc TGA vượt 1.000 tỷ.",
+     "i": "Dự trữ vừa đủ, và căng lên khi TGA phình to.",
+     "u": "TGA góp bao nhiêu, cuối tháng góp bao nhiêu, vì cả hai đợt đều vắt qua cuối tháng."
+    },
+    {
+     "t": "p",
+     "x": "Dấu hiệu thiếu thật: TGCR vượt IORB **cả khi TGA thấp và không phải cuối tháng**, kèm SRF được vay nhiều."
+    },
+    {
+     "t": "trap",
+     "x": "Nghĩ Fed bơm tiền năm 2020 để có dự trữ phòng thân. Fed mua tài sản để cứu thị trường và kinh tế khi có Covid. Dự trữ phình ra là hệ quả."
+    }
+   ]
   }
  ]
 }

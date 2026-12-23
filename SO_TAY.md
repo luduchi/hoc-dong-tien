@@ -9,14 +9,19 @@ Chi tiết từng bài nằm trong `content/lessons.json`.
 | Ngày | Nội dung |
 |---|---|
 | 23/12/2026 | Tách số liệu và suy luận; ba cửa của MMF; vì sao tiền rời ON RRP; ai cho vay repo; sàn, trần và IORB; ON RRP là bể dự phòng; năm ô tiền tại Fed; mổ xẻ ngày 15/12; hiệu ứng cuối năm; cách đọc hằng tháng |
+| 23/12/2026 (buổi 2) | QT lấy tiền ở ô nào; dư thừa, đủ và khan hiếm; vì sao mức đủ cao lên; hai thước ước lượng; dấu hiệu thiếu thật |
 
-Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng làm repo căng, năm ô bù trừ nhau, Fed mua T-bill làm tổng tăng.
+Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng làm repo căng, năm ô bù trừ nhau, Fed mua T-bill làm tổng tăng, ON RRP đỡ đòn cho dự trữ trong QT, tiền mặt và TGA phình thì dự trữ xẹp.
 
 ## Cần luyện thêm
 
 - So đúng thước đo: ngày với ngày, bình quân với bình quân.
 - Quy lãi chiết khấu của T-bill về cách tính của repo trước khi so. Công thức: d / (1 − d × số ngày / 360).
 - Phân biệt thiếu tiền thật với trung gian bị hẹp (nhìn ON RRP).
+- Phân biệt dư thừa với đủ. Dự trữ tăng năm 2020 là hệ quả của việc Fed mua tài sản, không phải mục tiêu.
+- Thứ tự của QT: TGA giảm trước, Kho bạc vay lại, rồi dự trữ mới giảm.
+- Phân biệt thay đổi theo mùa (TGA) với xu hướng dài (tiền mặt).
+- Nêu ngưỡng cụ thể khiến mình đổi ý.
 - So TGCR với IORB, không phải với điểm giữa sàn và trần.
 
 ## Đang chờ
@@ -25,7 +30,7 @@ Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng
 
 ## Chủ đề gợi ý
 
-QT và dự trữ bao nhiêu là đủ; đấu giá trái phiếu; SRF; basis trade của quỹ phòng hộ; đọc báo cáo H.4.1; đô la ngoài nước Mỹ.
+Đấu giá trái phiếu; SRF; basis trade của quỹ phòng hộ; đọc báo cáo H.4.1; đô la ngoài nước Mỹ.
 
 ## Cách dạy
 
@@ -33,7 +38,7 @@ QT và dự trữ bao nhiêu là đủ; đấu giá trái phiếu; SRF; basis tr
 2. Nói rõ chỗ đúng, sửa thẳng chỗ sai và giải thích vì sao. Không khen cho qua.
 3. Luôn tách: số liệu cho thấy gì, mình suy ra gì, còn chưa biết gì.
 4. Dùng hình ảnh đời thường, câu ngắn, bảng nhỏ. Người học hay đọc trên điện thoại.
-5. Số liệu mới phải tra từ nguồn gốc. `data/market.json` có sẵn số lãi suất, ON RRP, TGA và dự trữ gần nhất.
+5. Số liệu mới phải tra từ nguồn gốc. Dự trữ trong `data/market.json` là bình quân tuần, không phải số ngày thứ Tư. `data/market.json` có sẵn số lãi suất, ON RRP, TGA và dự trữ gần nhất.
 
 ## Cập nhật app khi học xong
 

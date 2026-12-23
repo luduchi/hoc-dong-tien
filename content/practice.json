@@ -175,6 +175,61 @@
     "Kết luận Fed vừa đổi chính sách"
    ],
    "why": "Hiệu ứng cuối năm thường biến mất nhanh. Cuối 2025, ON RRP rơi từ 106 xuống 5,7 tỷ ngay phiên kế tiếp."
+  },
+  {
+   "id": "q17",
+   "lesson": "qt-lay-tien-o-dau",
+   "q": "Từ 6/2022 đến 12/2025, phần lớn số tiền QT rút đi lấy từ ô nào?",
+   "o": [
+    "ON RRP",
+    "Dự trữ",
+    "TGA"
+   ],
+   "why": "ON RRP giảm khoảng 1.963 tỷ, dự trữ chỉ giảm khoảng 479 tỷ. TGA còn tăng."
+  },
+  {
+   "id": "q18",
+   "lesson": "qt-lay-tien-o-dau",
+   "q": "Trái phiếu Fed giữ đáo hạn và Fed không mua lại. Ô nào giảm đầu tiên?",
+   "o": [
+    "TGA",
+    "Dự trữ",
+    "ON RRP"
+   ],
+   "why": "Kho bạc trả Fed từ TGA. Sau đó Kho bạc bán nợ mới để làm đầy TGA, lúc này dự trữ hoặc ON RRP mới giảm."
+  },
+  {
+   "id": "q19",
+   "lesson": "qt-lay-tien-o-dau",
+   "q": "Fed giữ nguyên tổng tài sản. Vì sao dự trữ vẫn có thể hao dần qua nhiều năm?",
+   "o": [
+    "Tiền mặt lưu hành tăng dần, chiếm chỗ của dự trữ",
+    "Ngân hàng cho vay repo nên tổng dự trữ bị mất đi",
+    "Khách chuyển tiền giữa các ngân hàng ngày càng nhiều"
+   ],
+   "why": "Tổng không đổi, ô Khác phình thì dự trữ xẹp. Repo tư nhân và chuyển khoản chỉ đổi chủ dự trữ."
+  },
+  {
+   "id": "q20",
+   "lesson": "bao-nhieu-la-du",
+   "q": "Dấu hiệu nào cho thấy dự trữ đang ở mức \"đủ\", không còn dư thừa?",
+   "o": [
+    "Lãi suất nhích nhẹ mỗi khi dự trữ thay đổi",
+    "Lãi suất đứng yên dù dự trữ giảm hàng trăm tỷ",
+    "Dự trữ vượt đúng mốc 3.000 tỷ mà Fed công bố"
+   ],
+   "why": "Đứng yên là dư thừa, giật mạnh là khan hiếm. Fed không công bố một mốc cố định."
+  },
+  {
+   "id": "q21",
+   "lesson": "bao-nhieu-la-du",
+   "q": "Dấu hiệu nào nghiêng về thiếu tiền thật hơn là căng tạm thời?",
+   "o": [
+    "TGCR vượt IORB kéo dài cả khi TGA thấp, giữa tháng",
+    "TGCR vượt IORB hai phiên đúng dịp cuối tháng",
+    "TGCR nhích lên trong ngày doanh nghiệp nộp thuế"
+   ],
+   "why": "Hai trường hợp kia có lý do tạm thời. Căng mà không có lý do tạm thời thì đáng lo hơn."
   }
  ],
  "write": [
@@ -248,6 +303,27 @@
     "Số liệu: tổng tài sản Fed chỉ tăng khoảng 193 tỷ, tức các tài sản khác giảm.",
     "Suy ra: phần tăng còn lại vào TGA và ô Khác, có thể là tiền mặt lưu hành.",
     "Muốn chắc phải xem từng dòng trong báo cáo H.4.1."
+   ]
+  },
+  {
+   "id": "w8",
+   "lesson": "bao-nhieu-la-du",
+   "q": "Dự trữ cuối 2025 gấp đôi tháng 9/2019. Vì sao Fed vẫn dừng QT?",
+   "a": [
+    "Hệ thống lớn hơn: tiền gửi, tài sản ngân hàng và GDP đều tăng, nên cần nhiều dự trữ hơn.",
+    "Tín hiệu là lãi repo nhích lên so với lãi Fed ấn định, không phải một con số dự trữ.",
+    "Bài học 2019: Fed muốn dừng sớm, trước khi lãi suất giật mạnh."
+   ]
+  },
+  {
+   "id": "w9",
+   "lesson": "qt-lay-tien-o-dau",
+   "q": "Mùa thuế tháng 4, TGA tăng 300 tỷ, ON RRP gần 0, Fed không làm gì. Dự trữ và TGCR thay đổi thế nào?",
+   "a": [
+    "Nếu các ô khác giữ nguyên, dự trữ giảm 300 tỷ. Từ 2.919 còn 2.619 tỷ.",
+    "TGCR nhiều khả năng vượt IORB.",
+    "SRF là trần mềm, giúp hãm bớt đà tăng.",
+    "Áp lực giảm khi Kho bạc chi tiền ra. Fed cũng có thể mua T-bill trước mùa thuế để bù."
    ]
   }
  ],
