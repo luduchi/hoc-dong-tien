@@ -18,8 +18,8 @@ def get(url):
     err = None
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (hoc-dong-tien)"})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            req = urllib.request.Request(url, headers={"User-Agent": "hoc-dong-tien/1.0 (+https://github.com/luduchi/hoc-dong-tien)"})
+            with urllib.request.urlopen(req, timeout=20) as r:
                 return r.read().decode("utf-8-sig")
         except Exception as e:
             err = e
@@ -47,6 +47,31 @@ def nyfed_rrp():
     return [[k, round(v, 3)] for k, v in out.items()]
 
 
+def onrrp_rate():
+    data = json.loads(get(f"{NYFED}/rp/reverserepo/all/results/last/45.json"))
+    return sorted([op["operationDate"], float(d["percentOfferingRate"])]
+                  for op in data["repo"]["operations"] for d in op["details"] if d.get("percentOfferingRate"))
+
+
+def target_top():
+    data = json.loads(get(f"{NYFED}/rates/unsecured/effr/last/45.json"))
+    return [[r["effectiveDate"], float(r["targetRateTo"])] for r in data["refRates"]]
+
+
+def treasury_bill():
+    year = datetime.now(timezone.utc).year
+    out = []
+    for y in (year - 1, year):
+        text = get("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+                   f"{y}/all?type=daily_treasury_bill_rates&field_tdr_date_value={y}&page&_format=csv")
+        for r in csv.DictReader(io.StringIO(text)):
+            m, d, yy = r["Date"].split("/")
+            day = f"{yy}-{m}-{d}"
+            if day >= START and r["4 WEEKS BANK DISCOUNT"]:
+                out.append([day, float(r["4 WEEKS BANK DISCOUNT"])])
+    return out
+
+
 def tga():
     query = urllib.parse.urlencode({"filter": f"record_date:gte:{START}", "page[size]": 1000})
     data = json.loads(get(
@@ -66,10 +91,10 @@ SOURCES = {
     "rrp": [nyfed_rrp, lambda: fred("RRPONTSYD")],
     "tga": [tga],
     "reserves": [reserves],
-    "bill4w": [lambda: fred("DTB4WK")],
-    "onrrp": [lambda: fred("RRPONTSYAWARD")],
+    "bill4w": [treasury_bill, lambda: fred("DTB4WK")],
+    "onrrp": [onrrp_rate, lambda: fred("RRPONTSYAWARD")],
     "iorb": [lambda: fred("IORB")],
-    "ceiling": [lambda: fred("DFEDTARU")],
+    "ceiling": [target_top, lambda: fred("DFEDTARU")],
 }
 
 
