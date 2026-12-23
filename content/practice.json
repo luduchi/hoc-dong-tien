@@ -1,0 +1,383 @@
+{
+ "quiz": [
+  {
+   "id": "q1",
+   "lesson": "ba-cua-2022",
+   "q": "Cuối 2022, vì sao ngân hàng gần như không gửi tiền vào ON RRP?",
+   "o": [
+    "Để ở tài khoản dự trữ được IORB, cao hơn ON RRP",
+    "Luật cấm ngân hàng dùng ON RRP trong năm đó",
+    "Ngân hàng khi đó đã dồn hết tiền vào T-bill"
+   ],
+   "why": "IORB khi đó là 4,40%, cao hơn ON RRP 4,30%. Mỗi nhóm có chỗ trũng riêng."
+  },
+  {
+   "id": "q2",
+   "lesson": "san-va-tran",
+   "q": "TGCR tụt xuống dưới ON RRP. Lực nào kéo nó lên lại?",
+   "o": [
+    "MMF chuyển sang ON RRP, repo thiếu người cho vay",
+    "MMF cho vay repo nhiều hơn để bù phần lãi đã mất",
+    "Kho bạc hạ lãi T-bill để cân bằng lại thị trường"
+   ],
+   "why": "Bớt người cho vay thì bên cần vay phải trả lãi cao hơn."
+  },
+  {
+   "id": "q3",
+   "lesson": "san-va-tran",
+   "q": "Vì sao ON RRP chỉ là sàn mềm?",
+   "o": [
+    "Không phải ai cho vay cũng được gửi tiền vào đó",
+    "Fed đổi lãi suất ON RRP nhiều lần trong mỗi ngày",
+    "ON RRP chỉ mở cửa vào những ngày cuối mỗi quý"
+   ],
+   "why": "Người không có cửa vào Fed không thể từ chối mức lãi thấp hơn. Mỗi đối tác cũng có hạn mức."
+  },
+  {
+   "id": "q4",
+   "lesson": "san-va-tran",
+   "q": "Muốn biết tiền đang căng hay không, nên so TGCR với mốc nào trước?",
+   "o": [
+    "IORB",
+    "Điểm giữa sàn và trần",
+    "Lãi trái phiếu 10 năm"
+   ],
+   "why": "Khi repo vượt IORB, ngân hàng có lý do đem dự trữ cho vay. TGCR vẫn ở trên IORB cho thấy tiền bớt dồi dào."
+  },
+  {
+   "id": "q5",
+   "lesson": "ai-cho-vay-repo",
+   "q": "Dealer cho vay 2.077 tỷ qua repo. Tiền đó phần lớn từ đâu?",
+   "o": [
+    "Dealer tự vay từ MMF và bên khác rồi cho vay lại",
+    "Vốn tự có của dealer tích lũy qua nhiều năm",
+    "Tiền Fed cấp riêng cho dealer để đi cho vay"
+   ],
+   "why": "Dealer là trung gian: vay một bên, cho vay một bên và chịu rủi ro ở giữa."
+  },
+  {
+   "id": "q6",
+   "lesson": "ai-cho-vay-repo",
+   "q": "Vì sao tổng 8.669 tỷ không phải lượng tiền thật?",
+   "o": [
+    "Cùng một khoản tiền có thể được ghi hai lần",
+    "Số liệu được tính bằng nhiều loại tiền tệ khác",
+    "Con số đó đã gồm cả giá trị của trái phiếu 10 năm"
+   ],
+   "why": "MMF cho dealer vay 100, dealer cho vay lại 100: bảng ghi 200."
+  },
+  {
+   "id": "q7",
+   "lesson": "be-du-phong",
+   "q": "ON RRP gần cạn, MMF mua thêm nhiều T-bill mới. Điều gì dễ xảy ra?",
+   "o": [
+    "MMF rút bớt tiền khỏi repo, lãi repo chịu áp lực tăng",
+    "MMF rút thêm từ ON RRP, lãi repo gần như đứng yên",
+    "Dự trữ ngân hàng tăng lên đúng bằng số T-bill đã bán"
+   ],
+   "why": "Bể dự phòng cạn thì tiền phải lấy từ nơi khác, chủ yếu là repo. Tiền sang TGA làm dự trữ giảm."
+  },
+  {
+   "id": "q8",
+   "lesson": "dao-chieu-2026",
+   "q": "T-bill 4 tuần có được tính vào 25% tài sản thanh khoản ngày của MMF không?",
+   "o": [
+    "Có, vì là nợ trực tiếp của Chính phủ Mỹ",
+    "Không, vì phải chờ 28 ngày mới đáo hạn",
+    "Chỉ được tính khi còn dưới 7 ngày đáo hạn"
+   ],
+   "why": "Luật 2a-7 xếp nợ trực tiếp của Chính phủ Mỹ vào tài sản thanh khoản ngày, không cần chờ đáo hạn."
+  },
+  {
+   "id": "q9",
+   "lesson": "dao-chieu-2026",
+   "q": "T-bill niêm yết 4,13%, TGCR 4,14%. Kết luận nào đúng?",
+   "o": [
+    "Quy về cùng cách tính thì hai bên gần như bằng nhau",
+    "Repo chắc chắn có lợi hơn đúng 0,01% một năm",
+    "T-bill có lợi hơn vì được Chính phủ bảo đảm trả"
+   ],
+   "why": "4,13% là lãi chiết khấu. Quy về cách tính của repo là khoảng 4,14%."
+  },
+  {
+   "id": "q10",
+   "lesson": "nam-o-tai-fed",
+   "q": "Khách chuyển 10 triệu USD từ ngân hàng A sang ngân hàng B. Tổng dự trữ tại Fed?",
+   "o": [
+    "Không đổi",
+    "Tăng 10 triệu USD",
+    "Giảm 10 triệu USD"
+   ],
+   "why": "Dự trữ của A giảm, của B tăng. Tiền chỉ chạy trong nội bộ ô Dự trữ."
+  },
+  {
+   "id": "q11",
+   "lesson": "nam-o-tai-fed",
+   "q": "Việc nào làm tổng năm ô tăng lên?",
+   "o": [
+    "Fed mua T-bill từ thị trường",
+    "Doanh nghiệp nộp thuế cho Kho bạc",
+    "MMF chuyển tiền từ ON RRP sang repo"
+   ],
+   "why": "Chỉ thay đổi trong tài sản của Fed mới đổi tổng. Hai việc kia là chuyển tiền giữa các ô."
+  },
+  {
+   "id": "q12",
+   "lesson": "nam-o-tai-fed",
+   "q": "Nước ngoài dùng tiền gửi tại Fed mua trái phiếu cũ từ một nhà đầu tư Mỹ. Ô nào tăng?",
+   "o": [
+    "Dự trữ",
+    "TGA",
+    "ON RRP"
+   ],
+   "why": "Trái phiếu cũ thì tiền trả cho người bán, vào ngân hàng của họ. Chỉ mua trái phiếu mới thì tiền mới về TGA."
+  },
+  {
+   "id": "q13",
+   "lesson": "ngay-15-12",
+   "q": "TGA bình quân tuần 850 tỷ, riêng thứ Tư 924 tỷ. Có thể nói TGA vừa tăng 74 tỷ không?",
+   "o": [
+    "Không, đó là hai thước đo khác nhau",
+    "Có, vì số sau luôn mới hơn số trước",
+    "Có, nếu trong tuần có ngày nộp thuế"
+   ],
+   "why": "Muốn biết mức tăng phải so ngày với ngày, hoặc bình quân với bình quân."
+  },
+  {
+   "id": "q14",
+   "lesson": "ngay-15-12",
+   "q": "Ngày trái phiếu mới được thanh toán, vì sao nhu cầu vay repo thường tăng?",
+   "o": [
+    "Dealer cần tiền để trả cho số trái phiếu vừa nhận",
+    "MMF cần tiền để trả lại cho khách rút vốn",
+    "Kho bạc vay repo để có tiền trả lãi nợ cũ"
+   ],
+   "why": "Dealer nhận trái phiếu mới và thường vay repo để có tiền trả."
+  },
+  {
+   "id": "q15",
+   "lesson": "cuoi-nam",
+   "q": "TGCR tăng và ON RRP cùng tăng vọt. Cách giải thích nào hợp lý nhất?",
+   "o": [
+    "Trung gian bị hẹp, tiền MMF không đến được bên vay",
+    "Cả hệ thống đang thiếu tiền nghiêm trọng, kéo dài",
+    "Fed vừa bơm một lượng lớn tiền mới vào hệ thống"
+   ],
+   "why": "Nếu thiếu tiền thật thì ON RRP thường thấp. ON RRP tăng cho thấy MMF có tiền nhưng bị kẹt."
+  },
+  {
+   "id": "q16",
+   "lesson": "cuoi-nam",
+   "q": "ON RRP tăng vọt đúng ngày 31/12. Nên làm gì trước khi kết luận?",
+   "o": [
+    "Xem số vài phiên đầu tháng 1",
+    "Kết luận tiền đã thừa trở lại",
+    "Kết luận Fed vừa đổi chính sách"
+   ],
+   "why": "Hiệu ứng cuối năm thường biến mất nhanh. Cuối 2025, ON RRP rơi từ 106 xuống 5,7 tỷ ngay phiên kế tiếp."
+  }
+ ],
+ "write": [
+  {
+   "id": "w1",
+   "lesson": "luat-choi",
+   "q": "Chọn con số ON RRP 2.339,6 tỷ của MMF (30/12/2022). Trả lời đủ bốn câu: tiền của ai, ở đâu, được trả bao nhiêu, còn đi đâu được?",
+   "a": [
+    "Tiền của người và tổ chức mua chứng chỉ quỹ MMF, quỹ chỉ quản lý hộ.",
+    "Ở Fed, qua ON RRP.",
+    "Được trả 4,30%.",
+    "Có thể sang repo (4,26%) hoặc T-bill (3,95%), nhưng đều thấp hơn."
+   ]
+  },
+  {
+   "id": "w2",
+   "lesson": "dao-chieu-2026",
+   "q": "T-bill 4 tuần trả cao nhất. Vì sao một quỹ MMF vẫn không dồn hết tiền vào đó?",
+   "a": [
+    "Cần tiền mặt mỗi sáng để trả khách rút.",
+    "Muốn giữ phần qua đêm để hưởng lãi mới nếu Fed tăng.",
+    "Quỹ lớn mua dồn sẽ đẩy lợi suất xuống.",
+    "Lưu ý: luật 2a-7 không cấm, vì T-bill được tính là tài sản thanh khoản ngày."
+   ]
+  },
+  {
+   "id": "w3",
+   "lesson": "san-va-tran",
+   "q": "Giải thích bằng lời của bạn vì sao ON RRP là sàn của lãi repo, và vì sao sàn này mềm.",
+   "a": [
+    "Repo thấp hơn ON RRP thì MMF chuyển sang gửi Fed.",
+    "Repo thiếu người cho vay nên lãi bị kéo lên.",
+    "Mềm vì không phải ai cũng vào được ON RRP, và có hạn mức."
+   ]
+  },
+  {
+   "id": "w4",
+   "lesson": "be-du-phong",
+   "q": "Kho bạc phát hành thêm 300 tỷ T-bill, MMF mua hết. So sánh kết quả năm 2022 và cuối 2026.",
+   "a": [
+    "2022: tiền lấy từ ON RRP, dự trữ gần như không đổi, repo ít bị ảnh hưởng.",
+    "2026: ON RRP cạn, tiền lấy chủ yếu từ repo, dự trữ giảm khi tiền sang TGA, lãi repo bị đẩy lên.",
+    "Áp lực có thể tạm thời, vì Kho bạc chi tiêu thì tiền quay lại."
+   ]
+  },
+  {
+   "id": "w5",
+   "lesson": "ai-cho-vay-repo",
+   "q": "Phản biện câu: \"Ngân hàng đổ quá nhiều tiền vào repo, bóp nghẹt tín dụng.\"",
+   "a": [
+    "Ngân hàng chỉ chiếm 4,1% khoản cho vay Fed funds và repo cuối quý II/2026.",
+    "MMF mới là bên cho vay lớn nhất, 35%.",
+    "Repo giữa tư nhân chỉ đổi chủ dự trữ, không làm tổng dự trữ mất đi."
+   ]
+  },
+  {
+   "id": "w6",
+   "lesson": "cuoi-nam",
+   "q": "Ngày cuối năm, làm sao phân biệt hệ thống thiếu tiền thật với tiền bị kẹt?",
+   "a": [
+    "Nhìn ON RRP: thiếu tiền thật thì ON RRP thấp, bị kẹt thì ON RRP tăng vọt.",
+    "Chờ vài phiên đầu tháng 1: kẹt tiền thường hết nhanh.",
+    "TGCR tăng trong cả hai trường hợp nên một mình nó không đủ."
+   ]
+  },
+  {
+   "id": "w7",
+   "lesson": "nam-o-tai-fed",
+   "q": "Fed mua thêm 394 tỷ T-bill trong một năm mà dự trữ chỉ tăng 37 tỷ. Bạn giải thích thế nào?",
+   "a": [
+    "Số liệu: tổng tài sản Fed chỉ tăng khoảng 193 tỷ, tức các tài sản khác giảm.",
+    "Suy ra: phần tăng còn lại vào TGA và ô Khác, có thể là tiền mặt lưu hành.",
+    "Muốn chắc phải xem từng dòng trong báo cáo H.4.1."
+   ]
+  }
+ ],
+ "boxes": [
+  {
+   "id": "b1",
+   "q": "MMF rút 100 tỷ khỏi ON RRP để cho dealer vay repo.",
+   "a": {
+    "rrp": -1,
+    "res": 1
+   },
+   "why": "Tiền vào ngân hàng của dealer, nên dự trữ tăng."
+  },
+  {
+   "id": "b2",
+   "q": "Kho bạc chi 50 tỷ trả lương và trợ cấp.",
+   "a": {
+    "tga": -1,
+    "res": 1
+   },
+   "why": "Người nhận gửi tiền ở ngân hàng, dự trữ tăng."
+  },
+  {
+   "id": "b3",
+   "q": "Fed mua 40 tỷ T-bill từ thị trường.",
+   "a": {
+    "res": 1
+   },
+   "why": "Không ô nào giảm. Fed tạo tiền mới, ghi có cho ngân hàng của người bán. Tổng tăng."
+  },
+  {
+   "id": "b4",
+   "q": "Doanh nghiệp nộp 60 tỷ tiền thuế.",
+   "a": {
+    "res": -1,
+    "tga": 1
+   },
+   "why": "Tiền rời ngân hàng sang tài khoản Kho bạc."
+  },
+  {
+   "id": "b5",
+   "q": "MMF rút ON RRP để mua T-bill mới phát hành.",
+   "a": {
+    "rrp": -1,
+    "tga": 1
+   },
+   "why": "Mua nợ mới thì tiền về Kho bạc."
+  },
+  {
+   "id": "b6",
+   "q": "Nước ngoài dùng tiền gửi tại Fed mua trái phiếu mới.",
+   "a": {
+    "for": -1,
+    "tga": 1
+   },
+   "why": "Trái phiếu mới thì tiền về Kho bạc."
+  },
+  {
+   "id": "b7",
+   "q": "Nước ngoài dùng tiền gửi tại Fed mua trái phiếu cũ từ nhà đầu tư Mỹ.",
+   "a": {
+    "for": -1,
+    "res": 1
+   },
+   "why": "Trái phiếu cũ thì tiền về ngân hàng của người bán."
+  },
+  {
+   "id": "b8",
+   "q": "Khách chuyển 10 tỷ từ ngân hàng A sang ngân hàng B.",
+   "a": {},
+   "why": "Chỉ đổi chủ trong nội bộ ô Dự trữ. Không ô nào thay đổi."
+  },
+  {
+   "id": "b9",
+   "q": "Một quỹ dùng tiền gửi ngân hàng cho dealer vay repo 30 tỷ.",
+   "a": {},
+   "why": "Tiền đi từ ngân hàng này sang ngân hàng khác. Tổng dự trữ không đổi."
+  },
+  {
+   "id": "b10",
+   "q": "Trước kỳ nghỉ lễ, người dân rút 20 tỷ tiền mặt.",
+   "a": {
+    "res": -1,
+    "oth": 1
+   },
+   "why": "Ngân hàng đổi dự trữ lấy tiền giấy. Tiền mặt lưu hành nằm ở ô Khác."
+  },
+  {
+   "id": "b11",
+   "q": "Dealer vay 25 tỷ từ SRF của Fed.",
+   "a": {
+    "res": 1
+   },
+   "why": "Fed cho vay là tạo tiền mới. Tổng tăng, và giảm lại khi khoản vay được trả."
+  },
+  {
+   "id": "b12",
+   "q": "T-bill Fed đang giữ đáo hạn, Fed không mua lại.",
+   "a": {
+    "tga": -1
+   },
+   "why": "Kho bạc trả tiền cho Fed và số tiền đó biến mất. Tổng giảm. Nếu Kho bạc vay lại từ thị trường, TGA hồi phục và dự trữ giảm."
+  },
+  {
+   "id": "b13",
+   "q": "Ngày 31/12, MMF không cho dealer vay được 90 tỷ nên gửi vào ON RRP.",
+   "a": {
+    "rrp": 1,
+    "res": -1
+   },
+   "why": "Tiền rời hệ thống ngân hàng sang ON RRP."
+  }
+ ],
+ "challenges": [
+  {
+   "id": "cuoi-nam-2026",
+   "date": "2026-12-31",
+   "note": "Dealer thu nhỏ sổ sách, trong khi TGA có thể giảm dần. Lực nào thắng trong riêng ngày này?",
+   "items": [
+    {
+     "m": "tgcr",
+     "dir": "up",
+     "why": "Cây cầu repo hẹp lại, nhưng còn tùy nhu cầu vay."
+    },
+    {
+     "m": "rrp",
+     "dir": "up",
+     "why": "MMF không cho vay được thì gửi vào ON RRP."
+    }
+   ]
+  }
+ ]
+}

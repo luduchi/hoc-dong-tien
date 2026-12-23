@@ -1,0 +1,587 @@
+{
+ "updated": "2026-12-23",
+ "lessons": [
+  {
+   "id": "luat-choi",
+   "title": "Luật chơi trước khi xem số",
+   "lead": "Theo dõi tiền chảy đi đâu không khó. Khó là hiểu chắc từng con số và không suy diễn quá xa.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "key",
+     "x": "Với mỗi con số, trả lời được: tiền của ai, đang ở đâu, được trả bao nhiêu, còn được đi đâu khác."
+    },
+    {
+     "t": "h",
+     "x": "Tách hai phần"
+    },
+    {
+     "t": "p",
+     "x": "Mỗi nhận định luôn gồm **số liệu cho thấy gì** và **mình suy ra gì**. Viết riêng hai phần thì dễ thấy chỗ nào mình đang đoán."
+    },
+    {
+     "t": "fi",
+     "f": "ON RRP giảm từ 2.553 tỷ USD (30/12/2022) xuống 0,1 tỷ (16/10/2026).",
+     "i": "Tiền gần như đã rời hết công cụ này.",
+     "u": "Tiền đã đi đâu hết. Muốn biết phải xem thêm repo, T-bill, TGA và dự trữ."
+    },
+    {
+     "t": "trap",
+     "x": "Thấy ON RRP giảm rồi kết luận ngay \"tiền chảy hết vào T-bill\" hoặc \"hệ thống sắp thiếu tiền\"."
+    }
+   ],
+   "photo": {
+    "src": "content/anh/anh-1.jpg",
+    "cap": "Trang 0: điều kiện để theo dõi dòng tiền"
+   }
+  },
+  {
+   "id": "ba-cua-2022",
+   "title": "Ba cửa của MMF: năm 2022",
+   "lead": "Quỹ thị trường tiền tệ (MMF) có ba nơi chính để gửi tiền: ON RRP, repo và T-bill.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Cửa",
+      "Lãi 30/12/2022",
+      "Ai vay",
+      "Khi nào lấy lại"
+     ],
+     "r": [
+      [
+       "ON RRP",
+       "4,30%",
+       "Fed",
+       "Hôm sau"
+      ],
+      [
+       "Repo (TGCR)",
+       "4,26%",
+       "Chủ yếu là dealer, có tài sản bảo đảm",
+       "Thường hôm sau"
+      ],
+      [
+       "T-bill 4 tuần",
+       "3,95%",
+       "Kho bạc Mỹ",
+       "4 tuần, hoặc bán sớm"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Thường thì muốn lãi cao phải chịu rủi ro hơn hoặc khóa tiền lâu hơn. Hôm đó cửa **an toàn và linh hoạt nhất lại trả cao nhất**, nên MMF gửi vào ON RRP 2.339,6 tỷ, chiếm 91,6%."
+    },
+    {
+     "t": "key",
+     "x": "Nước chảy chỗ trũng, nhưng mỗi nhóm có chỗ trũng riêng, tùy họ được vào cửa nào."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Ngân hàng** chỉ gửi 1,5 tỷ, vì để tiền ở tài khoản dự trữ được hưởng IORB 4,40%.",
+      "**Doanh nghiệp, cá nhân** không vào được ON RRP, nên thường so với T-bill."
+     ]
+    },
+    {
+     "t": "trap",
+     "x": "Chỉ nhìn lãi. ON RRP thắng năm 2022 nhờ cả ba: lãi, độ an toàn và lấy lại tiền nhanh."
+    }
+   ],
+   "photo": {
+    "src": "content/anh/anh-2.jpg",
+    "cap": "Trang 1: lãi suất và ON RRP ngày 30/12/2022"
+   }
+  },
+  {
+   "id": "dao-chieu-2026",
+   "title": "Năm 2026: thứ tự lãi đảo chiều",
+   "lead": "ON RRP từ trả cao nhất thành thấp nhất. Có nên dồn hết vào cửa trả cao nhất không?",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Ngày 16/10/2026",
+      "Lãi"
+     ],
+     "r": [
+      [
+       "ON RRP",
+       "3,75%"
+      ],
+      [
+       "Repo (TGCR)",
+       "3,85%"
+      ],
+      [
+       "T-bill 4 tuần, quy về cùng cách tính",
+       "khoảng 3,96%"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Rủi ro khi khóa tiền 4 tuần"
+    },
+    {
+     "t": "p",
+     "x": "Cho vay qua đêm thì hôm sau được lãi mới. Mua T-bill thì lãi cố định 28 ngày. Nếu Fed tăng 0,25% từ ngày 29/10, repo bình quân 28 ngày là khoảng 3,98%, nhỉnh hơn T-bill. Thực tế Fed giữ nguyên, nên T-bill có lợi hơn."
+    },
+    {
+     "t": "h",
+     "x": "Luật 2a-7 nói gì?"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Quỹ phải giữ tối thiểu 25% tài sản thanh khoản ngày.",
+      "T-bill **được tính** vào phần này dù chưa đáo hạn, vì là nợ trực tiếp của Chính phủ Mỹ.",
+      "Kỳ hạn bình quân cả danh mục không quá 60 ngày. T-bill 28 ngày vẫn ổn."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Quỹ vẫn chia tiền vì lý do thực tế: cần tiền trả khách rút, và muốn giữ một phần qua đêm phòng khi lãi tăng."
+    },
+    {
+     "t": "trap",
+     "x": "So thẳng lãi T-bill với repo. Hai bên niêm yết theo cách tính khác nhau. Phải quy đổi trước: lãi chiết khấu 4,13% của T-bill 4 tuần tương đương khoảng 4,14% theo cách tính của repo."
+    }
+   ],
+   "photo": {
+    "src": "content/anh/anh-3.jpg",
+    "cap": "Trang 2: ngày 16/10/2026. TGCR trong ảnh có vẻ là 3,87%, trùng số ngày 15/10; số ngày 16/10 là 3,85%"
+   }
+  },
+  {
+   "id": "ai-cho-vay-repo",
+   "title": "Ai cho vay trong repo?",
+   "lead": "Cuối quý II/2026, tổng khoản cho vay qua Fed funds và repo khoảng 8.669 tỷ USD.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Nhóm",
+      "Tỷ USD",
+      "Tỷ trọng"
+     ],
+     "r": [
+      [
+       "MMF",
+       "3.075",
+       "35%"
+      ],
+      [
+       "Dealer",
+       "2.077",
+       "24%"
+      ],
+      [
+       "Nước ngoài",
+       "khoảng 1.725",
+       "19,9%"
+      ],
+      [
+       "Chi nhánh ngân hàng nước ngoài",
+       "448",
+       "5,2%"
+      ],
+      [
+       "Ngân hàng",
+       "354",
+       "4,1%"
+      ],
+      [
+       "GSE",
+       "298",
+       "3,4%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sáu nhóm này cộng lại khoảng 92%. Phần còn lại không rõ là của ai."
+    },
+    {
+     "t": "h",
+     "x": "Dealer là cây cầu"
+    },
+    {
+     "t": "p",
+     "x": "Dealer **tự đi vay** từ MMF, rồi cho quỹ phòng hộ vay lại bằng một hợp đồng khác. Họ ăn chênh lệch và chịu rủi ro nếu bên vay không trả."
+    },
+    {
+     "t": "key",
+     "x": "MMF (thừa tiền) → Dealer → Quỹ phòng hộ (cần tiền mua trái phiếu)"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "MMF cho dealer vay 100, dealer cho vay lại 100: bảng ghi 200, tiền gốc chỉ có 100.",
+      "Vậy 8.669 tỷ là **tổng khoản cho vay**, không phải lượng tiền thật."
+     ]
+    },
+    {
+     "t": "trap",
+     "x": "\"Ngân hàng đổ quá nhiều tiền vào repo, bóp nghẹt tín dụng.\" Ngân hàng chỉ chiếm 4,1%, nên câu này không khớp số liệu."
+    }
+   ],
+   "photo": {
+    "src": "content/anh/anh-4.jpg",
+    "cap": "Trang 3: tài sản Fed funds và repo, cuối quý II/2026"
+   }
+  },
+  {
+   "id": "san-va-tran",
+   "title": "Sàn, trần và IORB",
+   "lead": "Lãi repo di chuyển trong một hành lang do Fed dựng lên.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Mốc",
+      "Từ 10/12/2026",
+      "Vai trò"
+     ],
+     "r": [
+      [
+       "SRF",
+       "4,25%",
+       "Trần mềm: Fed cho vay repo"
+      ],
+      [
+       "IORB",
+       "4,15%",
+       "Lãi Fed trả cho dự trữ ngân hàng"
+      ],
+      [
+       "ON RRP",
+       "4,00%",
+       "Sàn mềm: nơi gửi tiền tại Fed"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Vì sao ON RRP là sàn?"
+    },
+    {
+     "t": "p",
+     "x": "Repo thấp hơn ON RRP thì MMF rút sang gửi Fed. Repo **thiếu người cho vay**, bên vay phải trả cao hơn, nên lãi repo bị kéo lên."
+    },
+    {
+     "t": "h",
+     "x": "Vì sao chỉ là sàn mềm?"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Không phải ai cũng vào được ON RRP.",
+      "Mỗi đối tác có hạn mức 160 tỷ USD một ngày.",
+      "Cuối 2022, TGCR 4,26% vẫn nằm dưới ON RRP 4,30%."
+     ]
+    },
+    {
+     "t": "key",
+     "x": "Đọc nhanh: TGCR sát sàn là tiền thừa. TGCR áp sát hoặc vượt IORB là tiền bớt dồi dào."
+    },
+    {
+     "t": "trap",
+     "x": "Lấy điểm giữa sàn và trần làm mốc. Mốc nên nhìn là IORB, vì khi repo vượt IORB, ngân hàng có lý do đem dự trữ ra cho vay."
+    }
+   ],
+   "photo": {
+    "src": "content/anh/anh-5.jpg",
+    "cap": "Trang 4: ai vào được Fed thì so TGCR với ON RRP"
+   }
+  },
+  {
+   "id": "be-du-phong",
+   "title": "ON RRP là bể nước dự phòng",
+   "lead": "Cùng một đợt phát hành T-bill, năm 2022 và 2026 cho kết quả khác hẳn nhau.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Kho bạc bán 300 tỷ T-bill, MMF mua",
+      "2022",
+      "10/2026"
+     ],
+     "r": [
+      [
+       "Tiền lấy từ",
+       "ON RRP",
+       "Chủ yếu là repo"
+      ],
+      [
+       "Dự trữ ngân hàng",
+       "Gần như không đổi",
+       "Giảm, khi tiền sang TGA"
+      ],
+      [
+       "Lãi repo",
+       "Ít bị ảnh hưởng",
+       "Bị đẩy lên"
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "x": "Bể đầy thì hút không ai thấy. Bể cạn thì mỗi đợt hút đều chạm vào thị trường."
+    },
+    {
+     "t": "p",
+     "x": "Khi Kho bạc chi tiêu, tiền quay lại hệ thống, nên áp lực có thể chỉ tạm thời."
+    },
+    {
+     "t": "trap",
+     "x": "Nghĩ T-bill bắt buộc trả cao hơn repo và ON RRP. Lợi suất do đấu giá quyết định. Cuối 2022, T-bill chỉ 3,95%, thấp hơn cả hai mà vẫn có người mua."
+    }
+   ],
+   "photo": {
+    "src": "content/anh/anh-6.jpg",
+    "cap": "Trang 5: ba cửa cho vay của MMF"
+   }
+  },
+  {
+   "id": "nam-o-tai-fed",
+   "title": "Năm ô tiền tại Fed",
+   "lead": "Nhìn từ trên cao: đô la tại Fed nằm trong năm ô thông nhau.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Ô",
+      "Là gì",
+      "16/12/2026 (tỷ USD)"
+     ],
+     "r": [
+      [
+       "Dự trữ",
+       "Tài khoản của ngân hàng tại Fed",
+       "2.919"
+      ],
+      [
+       "TGA",
+       "Tài khoản của Kho bạc",
+       "924"
+      ],
+      [
+       "Nước ngoài",
+       "Repo ngược của tổ chức chính thức nước ngoài",
+       "330"
+      ],
+      [
+       "ON RRP",
+       "Tiền MMF và đối tác gửi qua đêm",
+       "10"
+      ],
+      [
+       "Khác",
+       "Phần còn lại, lớn nhất thường là tiền mặt lưu hành",
+       "khoảng 2.567"
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "x": "Rời ô này thì hiện ra ở ô khác. Tổng năm ô chỉ đổi khi Fed thay đổi quy mô tài sản."
+    },
+    {
+     "t": "h",
+     "x": "Hai loại sự kiện"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Chuyển ô:** nộp thuế, Kho bạc chi tiêu, MMF đổi cửa. Tổng không đổi.",
+      "**Bơm hoặc hút:** Fed mua T-bill, cho vay SRF, hoặc để trái phiếu đáo hạn. Tổng thay đổi.",
+      "**Trong nội bộ dự trữ:** chuyển tiền giữa hai ngân hàng, repo giữa tư nhân. Không ô nào đổi."
+     ]
+    },
+    {
+     "t": "fi",
+     "f": "Trong một năm, T-bill Fed nắm tăng khoảng 394 tỷ, nhưng dự trữ chỉ tăng khoảng 37 tỷ.",
+     "i": "Các tài sản khác của Fed giảm, và một phần tiền vào ô Khác.",
+     "u": null
+    },
+    {
+     "t": "trap",
+     "x": "Thấy tin \"Fed mua T-bill\" rồi kết luận dự trữ tăng đúng bằng số đó."
+    }
+   ],
+   "photo": {
+    "src": "content/anh/anh-7.jpg",
+    "cap": "Đô la tại Fed: các ô thông nhau"
+   }
+  },
+  {
+   "id": "ngay-15-12",
+   "title": "Mổ xẻ ngày 15/12/2026",
+   "lead": "TGCR nhảy từ 4,12% lên 4,17%, vượt IORB 0,02%. Chuyện gì đã xảy ra?",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Ngày 15/12",
+      "Tỷ USD"
+     ],
+     "r": [
+      [
+       "Thuế doanh nghiệp nộp vào",
+       "51,8"
+      ],
+      [
+       "Bán nợ mới trừ trả nợ cũ",
+       "+49,7"
+      ],
+      [
+       "TGA cả ngày",
+       "847,8 → 935,7 (+88)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Các khoản thu chi khác bù trừ, nên hai dòng đầu không cộng đúng bằng 88."
+    },
+    {
+     "t": "h",
+     "x": "Repo bị ép từ hai phía"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Bớt người cho vay:** tiền rời ngân hàng sang TGA.",
+      "**Thêm người cần vay:** dealer nhận trái phiếu mới, thường vay repo để có tiền trả."
+     ]
+    },
+    {
+     "t": "fi",
+     "f": "TGA tăng 88 tỷ và TGCR tăng 0,05% trong cùng ngày.",
+     "i": "Thuế và phát hành nợ góp phần đẩy lãi repo lên.",
+     "u": "Mỗi nguyên nhân đóng góp bao nhiêu."
+    },
+    {
+     "t": "trap",
+     "x": "Lấy số ngày thứ Tư (924) trừ bình quân tuần (850) rồi gọi đó là mức tăng. Phải so ngày với ngày."
+    }
+   ]
+  },
+  {
+   "id": "cuoi-nam",
+   "title": "Cuối năm: cây cầu hẹp lại",
+   "lead": "Ngày cuối năm, nhiều dealer và ngân hàng thu nhỏ sổ sách nên bớt đứng trung gian repo.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "Ngày cuối năm so với phiên trước",
+      "ON RRP (tỷ USD)",
+      "TGCR"
+     ],
+     "r": [
+      [
+       "29/12/2023",
+       "830 → 1.018",
+       "5,35 → 5,33"
+      ],
+      [
+       "31/12/2024",
+       "261 → 473",
+       "4,35 → 4,45"
+      ],
+      [
+       "31/12/2025",
+       "13 → 106",
+       "3,69 → 3,82"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "x": [
+      "Tiền MMF **không qua được cầu** thì vào ON RRP: ON RRP tăng.",
+      "Bên vay **tranh nhau phần qua được cầu**: lãi repo thường tăng."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Thiếu tiền hay kẹt tiền?"
+    },
+    {
+     "t": "table",
+     "h": [
+      "",
+      "ON RRP",
+      "TGCR"
+     ],
+     "r": [
+      [
+       "Thiếu tiền thật",
+       "Thấp, gần cạn",
+       "Tăng"
+      ],
+      [
+       "Cầu hẹp, tiền bị kẹt",
+       "Tăng vọt",
+       "Tăng"
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "x": "Cùng là lãi repo tăng, nhưng ON RRP cho biết nguyên nhân."
+    },
+    {
+     "t": "p",
+     "x": "Ba lần là mẫu rất nhỏ. Năm 2023, khi tiền còn rất thừa, TGCR lại giảm nhẹ."
+    },
+    {
+     "t": "trap",
+     "x": "Thấy ON RRP tăng vọt cuối quý, cuối năm rồi kết luận \"tiền thừa trở lại\". Sau cuối 2025, nó rơi từ 106 xuống 5,7 tỷ ngay phiên kế tiếp."
+    }
+   ]
+  },
+  {
+   "id": "cach-doc-hang-thang",
+   "title": "Cách đọc bức tranh mỗi tháng",
+   "lead": "Bốn bước ghép lượng tiền và giá tiền.",
+   "date": "2026-12-23",
+   "blocks": [
+    {
+     "t": "ul",
+     "x": [
+      "**1. Tổng năm ô** tăng hay giảm? Fed đang bơm hay hút?",
+      "**2. Ô nào phình, ô nào xẹp?** Nhìn TGA và dự trữ trước.",
+      "**3. ON RRP còn đệm không?** Cạn thì TGA tăng sẽ lấy thẳng từ dự trữ.",
+      "**4. Lãi suất có xác nhận không?** So TGCR với IORB."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Bản đọc mẫu, giữa tháng 12/2026"
+    },
+    {
+     "t": "fi",
+     "f": "ON RRP gần cạn. TGCR 4,14%, sát IORB 4,15%. TGA cao, trên 900 tỷ. Fed gần như không phải cho vay repo.",
+     "i": "Tiền đủ dùng nhưng đệm mỏng. Mỗi cú hút tiền hiện ngay lên lãi suất.",
+     "u": "Liệu dự trữ có xuống mức gây căng kéo dài hay không."
+    },
+    {
+     "t": "key",
+     "x": "Luôn ghi sẵn điều khiến mình đổi ý. Ví dụ: TGCR vượt IORB nhiều ngày liền, hoặc SRF được vay nhiều."
+    }
+   ]
+  }
+ ]
+}
