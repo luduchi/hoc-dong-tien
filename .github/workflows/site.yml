@@ -22,16 +22,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Lấy số liệu
-        run: python3 scripts/fetch_data.py
+        run: |
+          python3 scripts/fetch_data.py
+          python3 scripts/fetch_flow.py || echo "App theo dõi: dùng số cũ"
       - name: Lưu số liệu
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/market.json
+          git add data/market.json theo-doi/data/flow.json
           git commit -m "Cập nhật số liệu" || exit 0
           git pull --rebase origin main && git push || echo "Chưa lưu được, lần sau thử lại"
       - name: Gom file
-        run: mkdir _site && cp -r index.html app.js style.css sw.js manifest.webmanifest icon-*.png content data _site/
+        run: mkdir _site && cp -r index.html app.js style.css sw.js manifest.webmanifest icon-*.png content data theo-doi _site/
       - uses: actions/upload-pages-artifact@v3
       - id: deploy
         uses: actions/deploy-pages@v4
