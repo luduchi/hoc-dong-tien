@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "lessons": [
   {
    "id": "luat-choi",
@@ -762,6 +762,133 @@
     {
      "t": "trap",
      "x": "Nghĩ Fed bơm tiền năm 2020 để có dự trữ phòng thân. Fed mua tài sản để cứu thị trường và kinh tế khi có Covid. Dự trữ phình ra là hệ quả."
+    }
+   ]
+  },
+  {
+   "id": "srf",
+   "title": "SRF: cửa vay khẩn cấp của Fed",
+   "lead": "Giống tiệm cầm đồ: mang trái phiếu tới, nhận tiền mặt, hôm sau trả lại.",
+   "date": "2026-12-24",
+   "blocks": [
+    {
+     "t": "table",
+     "h": [
+      "",
+      "Quy định, cuối 2026"
+     ],
+     "r": [
+      [
+       "Ai được vay",
+       "Dealer sơ cấp và ngân hàng đã đăng ký"
+      ],
+      [
+       "Cầm cái gì",
+       "Trái phiếu Kho bạc, nợ của cơ quan liên bang, MBS"
+      ],
+      [
+       "Lãi",
+       "4,25% từ 10/12/2026"
+      ],
+      [
+       "Giờ mở",
+       "Hai lần mỗi ngày làm việc"
+      ],
+      [
+       "Hạn mức",
+       "Không còn trần tổng, tối đa 40 tỷ mỗi lệnh"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Báo có thể ghi SRF, SRP hoặc SRO. Khi vay, dự trữ và tổng cùng tăng. Hôm sau trả, cả hai cùng giảm."
+    },
+    {
+     "t": "h",
+     "x": "Vì sao trần này mềm?"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Không có cửa vào:** quỹ phòng hộ không vay trực tiếp được.",
+      "**Lệch giờ:** cần tiền khi SRF chưa mở.",
+      "**Ngại lộ tên:** Fed công bố tên bên vay sau một thời gian.",
+      "**Phình sổ sách:** vay Fed 100 rồi cho vay lại 100 thì không bù trừ được.",
+      "**Thủ tục:** nhiều nơi cần lãnh đạo cấp cao duyệt."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Cùng tăng vọt, hai chuyện khác nhau"
+    },
+    {
+     "t": "table",
+     "h": [
+      "",
+      "31/12/2025",
+      "30/11/2026"
+     ],
+     "r": [
+      [
+       "Vay SRF",
+       "74,6 tỷ",
+       "41,67 tỷ"
+      ],
+      [
+       "Gửi ON RRP",
+       "106 tỷ",
+       "0,24 tỷ"
+      ],
+      [
+       "Nghiêng về",
+       "Kẹt tiền: Fed tạm làm cây cầu",
+       "Thiếu tiền tạm thời"
+      ]
+     ]
+    },
+    {
+     "t": "fi",
+     "f": "Từ 23/11 đến 30/11/2026, TGA tăng 133 tỷ, từ 899 lên 1.032 tỷ. SRF là 41,67 tỷ ngày 30/11, 34,01 tỷ ngày 1/12, gần 0 ngày 4/12. SOFR lên 4,03%, vượt trần 4,00%.",
+     "i": "Tiền sang TGA làm dự trữ vơi, bên thiếu phải vay Fed. Căng hết khi TGA giảm.",
+     "u": "Hiệu ứng cuối tháng góp bao nhiêu."
+    },
+    {
+     "t": "key",
+     "x": "Đừng đọc số SRF một mình. Đặt cạnh ON RRP, TGA và SOFR, rồi xem kéo dài bao lâu."
+    },
+    {
+     "t": "h",
+     "x": "Bảng đọc nhanh"
+    },
+    {
+     "t": "table",
+     "h": [
+      "SOFR so với trần",
+      "SRF",
+      "Nghĩa là"
+     ],
+     "r": [
+      [
+       "Dưới trần",
+       "Gần 0",
+       "Bình thường"
+      ],
+      [
+       "Quanh trần",
+       "Tăng",
+       "Trần đang làm việc"
+      ],
+      [
+       "Vượt xa trần",
+       "Gần 0",
+       "Trần không giữ được, đáng chú ý nhất"
+      ]
+     ]
+    },
+    {
+     "t": "trap",
+     "x": "Cộng số vay nhiều ngày lại. Vay qua đêm thì hôm sau trả rồi vay mới. 41,67 tỷ và 34,01 tỷ không phải là nợ Fed 75,68 tỷ. Mức cao nhất cùng lúc là 41,67 tỷ."
     }
    ]
   }

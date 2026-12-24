@@ -230,6 +230,50 @@
     "TGCR nhích lên trong ngày doanh nghiệp nộp thuế"
    ],
    "why": "Hai trường hợp kia có lý do tạm thời. Căng mà không có lý do tạm thời thì đáng lo hơn."
+  },
+  {
+   "id": "q22",
+   "lesson": "srf",
+   "q": "Ngày 30/11 vay SRF 41,67 tỷ, ngày 1/12 vay 34,01 tỷ, đều qua đêm. Cuối ngày 1/12 còn nợ Fed bao nhiêu?",
+   "o": [
+    "34,01 tỷ",
+    "75,68 tỷ",
+    "41,67 tỷ"
+   ],
+   "why": "Khoản ngày 30/11 đã trả vào 1/12. Không cộng dồn các khoản vay qua đêm."
+  },
+  {
+   "id": "q23",
+   "lesson": "srf",
+   "q": "SRF và ON RRP cùng tăng vọt trong một ngày cuối năm. Cách hiểu nào hợp lý nhất?",
+   "o": [
+    "Trung gian bị hẹp, Fed tạm làm cầu nối hai bên",
+    "Hệ thống cạn tiền nên ai cũng phải tìm đến Fed",
+    "Fed đang vừa bơm vừa hút để đổi chính sách lãi"
+   ],
+   "why": "Có người thừa tiền gửi Fed, có người thiếu tiền vay Fed. Hai bên không gặp nhau qua dealer."
+  },
+  {
+   "id": "q24",
+   "lesson": "srf",
+   "q": "SOFR vượt trần 0,10% nhưng SRF chỉ được vay 1 tỷ. Điều này cho thấy gì?",
+   "o": [
+    "Bên cần tiền không vào được hoặc ngại dùng SRF",
+    "Thị trường ổn vì gần như không ai cần vay Fed",
+    "Fed đã đóng cửa SRF nên số vay mới thấp như vậy"
+   ],
+   "why": "Nếu ai cần cũng dùng được SRF thì lãi khó vượt xa trần. SRF thấp mà lãi cao là trần không giữ được."
+  },
+  {
+   "id": "q25",
+   "lesson": "srf",
+   "q": "SOFR 4,03% nghĩa là gì?",
+   "o": [
+    "Khoảng một nửa lượng tiền vay có lãi từ 4,03% trở lên",
+    "Mọi khoản vay repo hôm đó đều trả đúng 4,03%",
+    "Đó là mức lãi cao nhất ghi nhận được trong ngày"
+   ],
+   "why": "SOFR là trung vị tính theo khối lượng giao dịch, không phải trung bình cộng hay mức cao nhất."
   }
  ],
  "write": [
@@ -324,6 +368,27 @@
     "TGCR nhiều khả năng vượt IORB.",
     "SRF là trần mềm, giúp hãm bớt đà tăng.",
     "Áp lực giảm khi Kho bạc chi tiền ra. Fed cũng có thể mua T-bill trước mùa thuế để bù."
+   ]
+  },
+  {
+   "id": "w10",
+   "lesson": "srf",
+   "q": "Một người nói: \"SRF gần 0, vậy thị trường ổn.\" Bạn phản biện thế nào khi SOFR đang vượt trần 0,10%?",
+   "a": [
+    "SOFR vượt trần cho thấy khoảng một nửa lượng tiền phải vay đắt hơn giá của Fed.",
+    "SRF thấp vì bên cần tiền không có cửa vào, lệch giờ, ngại lộ tên hoặc ngại phình sổ sách.",
+    "Trần không giữ được lãi, đáng chú ý hơn trường hợp SRF được vay nhiều.",
+    "Kiểm tra thêm ON RRP, TGA và xem có phải cuối tháng, cuối quý không."
+   ]
+  },
+  {
+   "id": "w11",
+   "lesson": "srf",
+   "q": "Làm sao phân biệt ngày 31/12/2025 với ngày 30/11/2026, khi SRF đều tăng vọt?",
+   "a": [
+    "31/12/2025: ON RRP 106 tỷ, lớn hơn số vay SRF, nên nghiêng về kẹt tiền.",
+    "30/11/2026: ON RRP 0,24 tỷ, TGA vừa tăng 133 tỷ, nên nghiêng về thiếu tiền.",
+    "Thiếu tạm thời, vì SRF về gần 0 ngày 4/12 khi TGA giảm."
    ]
   }
  ],
@@ -435,6 +500,14 @@
     "res": -1
    },
    "why": "Tiền rời hệ thống ngân hàng sang ON RRP."
+  },
+  {
+   "id": "b14",
+   "q": "Dealer trả lại Fed 40 tỷ đã vay qua SRF hôm trước.",
+   "a": {
+    "res": -1
+   },
+   "why": "Tiền trả Fed biến mất. Dự trữ và tổng cùng giảm."
   }
  ],
  "challenges": [
