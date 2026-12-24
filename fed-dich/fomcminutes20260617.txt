@@ -1,0 +1,72 @@
+tieu_de: Biên bản họp tháng 6/2026: tất cả giữ lãi, vài người thấy lý do để nâng
+ghi_chu: Họp 16–17/6/2026, công bố 8/7/2026
+them: 2026-12-24
+tom_tat: Tất cả người tham dự ủng hộ giữ lãi 3,50–3,75%. // Vài người nói đã có lý do để nâng lãi. Dăm người cho rằng lãi lúc đó chưa đủ cao để kìm kinh tế. // Phần lớn không muốn nhắc lại câu chữ gợi ý rằng Fed nghiêng về hạ lãi.
+cau_hoi: Tất cả giữ lãi. Vài người thấy lý do để nâng. Dăm người thấy lãi chưa kìm được kinh tế. Vậy Fed đang nghiêng về phía nào, và nghiêng mạnh hay nhẹ?
+goi_y: Hành động là giữ, và “all” cho thấy không ai phản đối ở cuộc họp này. // Hướng nghiêng là về phía nâng: có “a few” nói tới nâng, còn “a few” khác chỉ thấy lãi hơi thắt chặt. Đoạn quyết định không nhắc ai đòi hạ lãi. // Nhưng nghiêng còn nhẹ: “a few” và “several” là nhóm nhỏ. Phần nói về cuối năm có “many” ở cả hai phía. // Dấu hiệu mạnh hơn nằm ở chỗ khác: “most” muốn bỏ câu gợi ý hạ lãi. // Sau đó Fed đã nâng lãi vào tháng 9 và tháng 12/2026.
+---
+## Thị trường tiền tệ và dự trữ
+@13
+Người quản lý nhận thấy điều kiện thị trường tiền tệ nhìn chung ổn định, dù có lúc dịu đi rõ rệt vào đầu kỳ rồi hồi lại một phần.
+Cụ thể, lãi suất repo giảm xuống thấp hơn lãi trả cho số dư dự trữ 15 điểm cơ bản vào giữa tháng 5.
+Cùng với đợt giảm đó, lãi suất quỹ liên bang hiệu dụng giảm 2 điểm cơ bản, lần thay đổi đầu tiên như vậy kể từ tháng 11.
+Có một lượng tiền vừa phải gửi vào nghiệp vụ repo ngược qua đêm của Fed trong những ngày lãi repo đặc biệt thấp, xác nhận rằng các nghiệp vụ này có hiệu quả trong việc giữ vững sàn dưới lãi suất thị trường tiền tệ.
+Về việc lãi repo giảm đầu kỳ, người quản lý nêu một số yếu tố có khả năng là nguyên nhân: dự trữ tăng lên sau mức thấp theo mùa quanh ngày nộp thuế tháng 4 khi Tài khoản Chung của Kho bạc giảm, việc mua để quản lý dự trữ làm tăng dự trữ và giảm lượng tín phiếu còn cho công chúng, các ngân hàng Mỹ quan trọng toàn cầu có lẽ đã tăng năng lực trung gian sau những thay đổi quy định đầu năm, nhu cầu vay repo của nhà đầu tư dùng đòn bẩy giảm, và lượng tiền mặt đầu tư theo mùa của các doanh nghiệp được chính phủ bảo trợ tăng đúng lúc lãi suất thấp nhất trong kỳ.
+Người quản lý lưu ý rằng, dù có những diễn biến này, mức dự trữ trong hệ thống có vẻ vẫn nằm trong vùng phù hợp với nguồn cung dồi dào.
+## Lạm phát hiện tại
+@31
+Những người tham dự nhìn chung lưu ý rằng lạm phát đã tăng thêm và vẫn cao hơn nhiều so với mục tiêu dài hạn 2% của Ủy ban.
+Họ nhận thấy cả lạm phát lõi và lạm phát tổng thể đều đi lên, và nhìn chung quy cho tác động còn rơi rớt của thuế quan, gián đoạn chuỗi cung ứng liên quan đến việc đóng eo biển Hormuz, và nhu cầu mạnh đối với một số hàng hóa, dịch vụ bắt nguồn từ đầu tư sôi động liên quan đến AI.
+[[Dăm người tham dự|Several participants]] bình luận rằng áp lực giá đã lan rộng hơn, với một tỷ lệ lớn hàng hóa và dịch vụ, gồm vận tải, vé máy bay, sản phẩm hóa dầu và vật tư nông nghiệp, tăng giá đáng kể.
+[[Dăm người tham dự|Several participants]] nhận xét rằng lạm phát giá dịch vụ không tính nhà ở giảm rất ít và vẫn cao.
+## Kỳ vọng lạm phát
+@32
+[[Đa số người tham dự|The majority of participants]] bình luận rằng phần lớn thước đo kỳ vọng lạm phát trung và dài hạn vẫn ở mức phù hợp với mục tiêu 2% của Ủy ban.
+Những người tham dự lưu ý tầm quan trọng của kỳ vọng lạm phát dài hạn ổn định, và nhấn mạnh vai trò của Ủy ban trong việc giữ các kỳ vọng đó neo ở mức phù hợp với lạm phát 2%.
+## Lạm phát sắp tới
+@33
+Những người tham dự dự kiến lạm phát sẽ vẫn cao trong ngắn hạn rồi bắt đầu giảm, khi tác động của thuế quan và đợt tăng giá năng lượng phai dần và các gián đoạn nguồn cung khác liên quan đến việc đóng eo biển Hormuz giảm bớt.
+Những người tham dự cho rằng rủi ro với triển vọng lạm phát vẫn nghiêng về phía cao hơn.
+[[Nhiều người tham dự|Many participants]] lưu ý rằng giá hàng hóa cơ bản cao và gián đoạn nguồn cung có thể kéo dài hơn dự kiến hiện tại.
+[[Dăm người tham dự|Several participants]] kể rằng các đầu mối doanh nghiệp của họ đang chịu áp lực chi phí đáng kể.
+[[Một số người tham dự|Some participants]] nhận thấy đợt tăng mạnh của chi phí đầu vào trong các khảo sát doanh nghiệp làm dấy lên lo ngại rằng chi phí năng lượng và hàng hóa cơ bản cao hơn có thể truyền rộng hơn vào giá hàng hóa cuối cùng.
+Tuy nhiên, [[dăm người tham dự|Several participants]] lưu ý rằng doanh nghiệp trong khu vực của họ cho biết đã thận trọng khi tăng giá, vì lo giá cao hơn có thể làm giảm nhu cầu hoặc thị phần.
+[[Nhiều người tham dự|Many participants]] lưu ý rằng nhu cầu mạnh và liên tục đối với hạ tầng AI có lẽ sẽ duy trì áp lực tăng giá lên sản phẩm công nghệ và điện.
+[[Phần lớn người tham dự|Most participants]] nhận xét rằng hoạt động kinh tế tăng nhanh hơn mức tiềm năng, một phần do đầu tư mạnh của doanh nghiệp vào AI, có thể góp phần khiến áp lực lạm phát dai dẳng hơn.
+[[Một số người tham dự|Some participants]] nhận xét rằng năng suất tăng nhờ ứng dụng AI rồi sẽ giảm chi phí sản xuất và tăng tổng cung, điều này sẽ kéo lạm phát xuống, dù họ lưu ý rằng tác động này có lẽ cần thời gian mới thành hiện thực.
+[[Dăm người tham dự|Several participants]] lưu ý rằng việc giá dịch vụ nhà ở tăng chậm lại có lẽ sẽ tiếp tục là một nguồn kéo giảm lạm phát.
+[[Đa số người tham dự|The majority of participants]] nêu bật khả năng là, sau vài năm lạm phát trên 2%, lạm phát tiếp tục cao có thể bắt đầu ảnh hưởng tới kỳ vọng lạm phát và các quyết định về lương và giá.
+Những người tham dự nhấn mạnh rằng triển vọng lạm phát của họ có mức bất định đáng kể, và nhấn mạnh tầm quan trọng của việc theo dõi sát diễn biến lạm phát và kỳ vọng lạm phát.
+## Việc làm và tăng trưởng
+~ Nhìn chung, những người tham dự thấy thất nghiệp ổn định, việc làm tăng khớp với lực lượng lao động, và kinh tế mở rộng vững nhờ đầu tư AI và tiêu dùng. Nhiều người nhận xét thị trường lao động lúc đó không phải nguồn gây lạm phát, hoặc lương vẫn tăng ở mức phù hợp với lạm phát về 2%. Họ cũng lưu ý hộ thu nhập thấp ngày càng dựa vào tín dụng để giữ mức chi tiêu.
+## Bàn về lãi suất
+@38
+Khi xem xét chính sách tiền tệ tại cuộc họp này, [[tất cả người tham dự|all participants]] ủng hộ giữ nguyên khung mục tiêu hiện tại của lãi suất quỹ liên bang.
+Những người tham dự nhìn chung lưu ý rằng các chỉ báo gần đây cho thấy hoạt động kinh tế đang mở rộng vững và điều kiện thị trường lao động có vẻ ổn định.
+Những người tham dự nhận thấy lạm phát cao so với mục tiêu dài hạn 2% của Ủy ban, một phần phản ánh giá tăng do cú sốc nguồn cung ở một số lĩnh vực, trong đó có năng lượng.
+Những người tham dự nhìn chung đánh giá rằng thông tin nhận được trong kỳ cho thấy rủi ro giá cả tăng cao hơn vẫn lớn, còn rủi ro không đạt việc làm tối đa đã giảm bớt đôi chút.
+[[Vài người tham dự|A few participants]] bình luận rằng, xét những diễn biến này, đã có lý do để nâng khung mục tiêu của lãi suất quỹ liên bang, nhưng những người đó cho biết họ ủng hộ giữ nguyên khung mục tiêu hiện tại tại cuộc họp này.
+[[Dăm người tham dự|Several participants]] nhận xét rằng họ không thấy lập trường chính sách hiện tại là thắt chặt, trong khi [[vài người tham dự khác|a few other participants]] bình luận rằng họ thấy lập trường chính sách hiện tại hơi thắt chặt.
+## Sắp tới sẽ thế nào
+@39
+Về triển vọng chính sách tiền tệ, trong bối cảnh bất định được đánh giá là cao, [[nhiều người tham dự khác nhau|various participants]] đã thảo luận một loạt kịch bản về diễn biến của nền kinh tế và các hành động chính sách tiền tệ trong tương lai.
+[[Phần lớn người tham dự|Most participants]] nhắc tới những kịch bản mà áp lực lạm phát tan đi và lạm phát sớm bắt đầu trở lại 2%.
+Trong những kịch bản như vậy, [[gần như tất cả những người này|almost all of these participants]] lưu ý rằng có lẽ sẽ thích hợp nếu giữ nguyên hoặc sau cùng hạ khung mục tiêu của lãi suất quỹ liên bang.
+Tuy nhiên, [[phần lớn người tham dự|Most participants]] cũng chỉ ra những kịch bản mà trong điều kiện thị trường lao động ổn định, lạm phát vẫn cao do nhu cầu mạnh liên quan đến AI, xung đột ở Trung Đông, hoặc tác động của thuế quan.
+Trong những kịch bản như vậy, [[gần như tất cả những người này|almost all of these participants]] cho biết có lẽ sẽ cần thắt chặt chính sách phần nào để đưa lạm phát trở lại 2%.
+Về đánh giá riêng của từng người đối với chính sách tiền tệ thích hợp trong kịch bản mà họ cho là dễ xảy ra nhất với nền kinh tế, [[nhiều người tham dự|many participants]] cho biết mức lãi suất quỹ liên bang thích hợp vào cuối năm nay sẽ nằm trong hoặc thấp hơn một chút so với khung mục tiêu hiện tại.
+Tuy nhiên, [[nhiều người tham dự khác|Many other participants]] đánh giá mức lãi suất quỹ liên bang thích hợp vào cuối năm nay sẽ cao hơn khung mục tiêu hiện tại.
+Những người tham dự lưu ý rằng hành động chính sách của họ trong tương lai sẽ phụ thuộc vào thông tin sắp tới.
+## Đổi cách viết thông cáo
+@40
+[[Không ít người tham dự|A number of participants]] lưu ý rằng đây là thời điểm thuận lợi để xem xét những thay đổi đáng kể trong thông cáo sau họp của FOMC.
+[[Quá nửa người tham dự|A majority of participants]] nhận xét rằng họ thấy việc rút ngắn thông cáo có nhiều lợi ích.
+[[Phần lớn người tham dự|Most participants]] nhấn mạnh rằng họ không muốn lặp lại câu chữ trong thông cáo sau họp lần trước, vốn gợi ý thiên hướng nới lỏng về hướng đi có khả năng xảy ra của các quyết định lãi suất sắp tới.
+[[Nhiều người tham dự khác nhau|Various participants]] thảo luận về việc công chúng có thể nhìn nhận những thay đổi trong thông cáo ra sao.
+[[Một số người tham dự|Some participants]] bình luận rằng họ hoan nghênh cơ hội xem lại các công cụ và cách làm truyền thông của Ủy ban.
+## Bỏ phiếu
+@42 ^In support
+Nhằm thực hiện các mục tiêu trong nhiệm vụ kép của Ủy ban, [[tất cả thành viên|all members]] đồng ý giữ khung mục tiêu của lãi suất quỹ liên bang ở 3,5 đến 3,75% và tái khẳng định chính sách duy trì dự trữ dồi dào trong hệ thống ngân hàng của FOMC.
+Các thành viên cũng đồng ý rằng thông cáo sẽ không lặp lại câu chữ từng gợi ý thiên hướng nới lỏng về hướng đi có khả năng xảy ra của các quyết định lãi suất sắp tới.
+Các thành viên lưu ý rằng tỷ lệ thất nghiệp ít thay đổi và hoạt động kinh tế tăng vững, nhưng lạm phát vẫn cao so với mục tiêu 2% của Ủy ban.
+Trong bối cảnh đó, các thành viên nhất trí rằng thông cáo sau họp sẽ truyền đạt cam kết của Ủy ban về việc đạt các mục tiêu trong nhiệm vụ kép, và nhấn mạnh rằng Ủy ban sẽ mang lại ổn định giá cả.

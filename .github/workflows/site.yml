@@ -25,11 +25,12 @@ jobs:
         run: |
           python3 scripts/fetch_data.py
           python3 scripts/fetch_flow.py || echo "App theo dõi: dùng số cũ"
+          python3 scripts/fetch_fed.py || echo "Fed: chưa tải được"
       - name: Lưu số liệu
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/market.json theo-doi/data/flow.json
+          git add data/market.json theo-doi/data/flow.json fed-goc
           git commit -m "Cập nhật số liệu" || exit 0
           git pull --rebase origin main && git push || echo "Chưa lưu được, lần sau thử lại"
       - name: Gom file

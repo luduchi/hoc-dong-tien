@@ -1,0 +1,96 @@
+{
+"id": "monetary20261209a",
+"kind": "thong-cao",
+"date": "2026-12-09",
+"title": "Fed nâng lãi suất lên 4,00–4,25%",
+"en": "Federal Reserve issues FOMC statement",
+"who": "",
+"note": "Họp ngày 8–9/12/2026",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+"added": "2026-12-24",
+"sum": [
+"Fed nâng khung lãi suất thêm 0,25 điểm %, lên 4,00–4,25%, với tỷ lệ phiếu 12–0.",
+"Fed vẫn giữ chính sách duy trì dự trữ dồi dào trong hệ thống ngân hàng.",
+"Lý do chính là lạm phát còn cao, trong khi kinh tế và việc làm vẫn vững."
+],
+"q": "Fed nâng lãi suất nhưng vẫn nói giữ “dự trữ dồi dào”. Hai việc này có mâu thuẫn không, và dự trữ tại Fed sẽ ra sao?",
+"hint": [
+"Không mâu thuẫn. Lãi suất là giá của tiền, còn dự trữ là lượng tiền. Fed đổi giá bằng cách nâng IORB và ON RRP, không cần rút bớt dự trữ.",
+"Phiếu 12–0 cho thấy mọi thành viên có quyền bỏ phiếu đều đồng ý. Tháng 10 còn là 10–2.",
+"Câu cuối “sẽ mang lại ổn định giá cả” là lời cam kết mạnh, nhưng thông cáo không nói sẽ nâng tiếp khi nào. Muốn biết, xem bản dự phóng."
+],
+"parts": [
+{
+"t": "h",
+"x": "Quyết định"
+},
+{
+"t": "s",
+"s": [
+[
+"Ủy ban Thị trường Mở Liên bang đã thông qua thông cáo sau đây với tỷ lệ phiếu 12–0:",
+"The Federal Open Market Committee approved the following statement for release by a 12-0 vote:"
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Ủy ban quyết định nâng khung mục tiêu của lãi suất quỹ liên bang thêm 0,25 điểm phần trăm, lên 4 đến 4,25%, nhằm thực hiện nhiệm vụ kép của Fed.",
+"The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+],
+[
+"Ủy ban tiếp tục chính sách duy trì dự trữ dồi dào trong hệ thống ngân hàng.",
+"The Committee is continuing its policy of maintaining ample reserves in the banking system."
+]
+]
+},
+{
+"t": "h",
+"x": "Fed nhìn kinh tế thế nào"
+},
+{
+"t": "s",
+"s": [
+[
+"Hoạt động kinh tế đang mở rộng với tốc độ mạnh.",
+"Economic activity is expanding at a strong pace."
+],
+[
+"Dù mức độ bất định vẫn cao, một phần do các diễn biến địa chính trị, chi tiêu trong nước vẫn vững.",
+"While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient."
+],
+[
+"Năng suất tăng mạnh, và đầu tư vốn sôi động.",
+"Productivity growth is strong, and capital investment is robust."
+],
+[
+"Số việc làm tăng theo kịp lực lượng lao động, và tỷ lệ thất nghiệp ít thay đổi.",
+"Job gains have kept pace with the workforce, and the unemployment rate has changed little."
+]
+]
+},
+{
+"t": "h",
+"x": "Lạm phát"
+},
+{
+"t": "s",
+"s": [
+[
+"Lạm phát vẫn ở mức cao.",
+"Inflation remains elevated."
+],
+[
+"Hành động chính sách hôm nay sẽ giúp lạm phát trở lại mục tiêu 2% của Ủy ban một cách kịp thời.",
+"Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal."
+],
+[
+"Ủy ban sẽ mang lại ổn định giá cả.",
+"The Committee will deliver price stability."
+]
+]
+}
+]
+}

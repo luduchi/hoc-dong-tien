@@ -1,0 +1,148 @@
+{
+"id": "cook20261211a",
+"kind": "phat-bieu",
+"date": "2026-12-11",
+"title": "Cook: Fed cải tiến cách phân tích ổn định tài chính",
+"en": "Continuous Improvement in Financial Stability Analysis",
+"who": "Lisa D. Cook, Thống đốc",
+"note": "Hiệp hội Kinh tế Kinh doanh New York",
+"url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+"added": "2026-12-24",
+"sum": [
+"Bà đánh giá hệ thống tài chính vẫn vững, dù đang trong giai đoạn biến động cao.",
+"Fed sẽ dùng nhiều hơn cách phân tích theo kịch bản “nếu thì”, và mở hội nghị thường niên từ ngày 21/5/2027.",
+"Bà nêu vốn repo của dealer là một trong các biển báo cho biết căng thẳng có đang lan rộng không."
+],
+"q": "Bà Cook coi vốn repo của dealer là một “biển báo”. Trong app này, bạn sẽ nhìn những con số nào để theo dõi biển báo đó?",
+"hint": [
+"Ở mục Lãi suất: SOFR và TGCR so với IORB, và mức SOFR cao nhất 1%.",
+"Ở Sơ đồ tầng: lượng trái phiếu dealer giữ ròng và vay SRF.",
+"Bà nói rõ: kịch bản không phải dự báo và không phải quan điểm của Hội đồng Thống đốc."
+],
+"parts": [
+{
+"t": "h",
+"x": "Đánh giá hiện tại"
+},
+{
+"t": "s",
+"s": [
+[
+"Cho phép tôi mở đầu bằng việc nêu ngắn gọn đánh giá hiện tại của tôi về hệ thống tài chính.",
+"Allow me to start by briefly offering my current assessment of the financial system."
+],
+[
+"Dù chúng ta đang ở giai đoạn biến động cao, hệ thống tài chính vẫn vững.",
+"While we are in a period of elevated volatility, the financial system remains resilient."
+],
+[
+"Điều cốt yếu tạo nên sức chống chịu này là bảng cân đối vững mạnh của hộ gia đình và doanh nghiệp, cùng mức vốn cao trong toàn hệ thống ngân hàng.",
+"Essential to this resilience are strong balance sheets among households and businesses and high capital levels across the banking system."
+]
+]
+},
+{
+"t": "h",
+"x": "Fed theo dõi bốn điểm dễ tổn thương"
+},
+{
+"t": "tom",
+"x": "Bốn điểm gồm định giá tài sản, vay nợ của doanh nghiệp và hộ gia đình, đòn bẩy trong ngành tài chính, và rủi ro nguồn vốn. Trong khảo sát của Fed New York cho báo cáo mới nhất, AI là rủi ro được nhắc nhiều nhất."
+},
+{
+"t": "h",
+"x": "Kịch bản không phải dự báo"
+},
+{
+"t": "s",
+"s": [
+[
+"Tôi xin nói rõ phân tích kịch bản là gì và không phải là gì.",
+"Let me be clear about what scenario analysis is and is not."
+],
+[
+"Kịch bản không phải dự báo, và không phải quan điểm của Hội đồng Thống đốc.",
+"Scenarios are not forecasts, and they are not Board positions."
+],
+[
+"Chúng tôi không đưa ra ý kiến về việc một kịch bản có khả năng xảy ra đến đâu hay sẽ diễn ra thế nào.",
+"We take no view on how likely any scenario is or how it would be manifested."
+],
+[
+"Một kịch bản không cần phải “đúng” mới có ích.",
+"A scenario does not have to be \"right\" to be informative."
+],
+[
+"Mục đích của nó là soi sáng các điểm dễ tổn thương và mối liên kết.",
+"Its purpose is to shed light on vulnerabilities and interconnections."
+]
+]
+},
+{
+"t": "h",
+"x": "Kịch bản giá tài sản giảm mạnh"
+},
+{
+"t": "s",
+"s": [
+[
+"Biên bản cuộc họp FOMC tháng 10 đã thảo luận một kịch bản khác: giá tài sản giảm nhanh và mạnh ở mức hiếm thấy trong lịch sử.",
+"The October FOMC meeting minutes discussed another scenario: a historically large and rapid decline in asset prices."
+],
+[
+"Kịch bản này một phần xuất phát từ việc, qua nhiều năm, chúng tôi thường nghe rằng những đợt giảm như vậy là điều các thành viên thị trường luôn nghĩ tới.",
+"This scenario was motivated, in part, by the fact that over the years, we often hear that such declines are on market participants' minds."
+],
+[
+"Phân tích này chỉ ra vài cách mà hệ thống hiện nay có thể khuếch đại đợt giảm giá ban đầu: nhà đầu tư bán tài sản để giảm đòn bẩy; người quản lý quỹ bán để trả tiền cho khách rút vốn; và dealer gặp giới hạn về năng lực bảng cân đối.",
+"This analysis pointed to several ways that the current system could amplify an initial price decline: investors selling assets to deleverage; fund managers selling to meet redemptions; and dealers facing limitations in their balance sheet capacity."
+],
+[
+"Nó cũng chỉ ra các nguồn sức chống chịu, đáng chú ý là bảng cân đối nhìn chung vững của hộ gia đình và ngân hàng.",
+"It also pointed to sources of resilience, notably the generally solid balance sheets of households and banks."
+],
+[
+"Giá trị của bài tập này nằm ở việc vẽ ra một cú sốc có thể đi qua hệ thống thế nào, chứ không phải dự đoán nó có xảy ra hay không.",
+"The value of the exercise lies in mapping how a shock could move through the system, not in predicting whether it will."
+]
+]
+},
+{
+"t": "h",
+"x": "Những biển báo cần nhìn"
+},
+{
+"t": "s",
+"s": [
+[
+"Tổng thống Eisenhower có câu nói nổi tiếng: “kế hoạch thì vô giá trị, nhưng việc lập kế hoạch là tất cả”.",
+"President Eisenhower famously said that \"plans are worthless, but planning is everything.\""
+],
+[
+"Phân tích kịch bản là lập kế hoạch theo nghĩa đó, và nó cũng liên quan tới chính sách không kém gì việc theo dõi truyền thống của chúng tôi.",
+"Scenario analysis is planning in that sense, and it is just as policy-relevant as our traditional monitoring."
+],
+[
+"Trước khủng hoảng, nó cho chúng tôi biết khu vực nào sẽ căng thẳng nhất và căng thẳng có thể lan qua những kênh bất ngờ nào.",
+"Before a crisis, it tells us which sectors would be most strained and through which unexpected channels strain might spread."
+],
+[
+"Nó giúp làm quen với các bên chủ chốt, các công cụ tài chính mới lạ và động lực của thị trường.",
+"It builds familiarity with key players, novel financial instruments, and market dynamics."
+],
+[
+"Hơn nữa, nó chỉ cho chúng tôi những biển báo, như vốn repo của dealer, chênh lệch lãi hoán đổi, và việc rút vốn khỏi các quỹ giữ tài sản kém thanh khoản, cho thấy ngay lúc đó căng thẳng có đang lan rộng như chúng tôi dự đoán hay không.",
+"Moreover, it points us to signposts, such as dealer repo financing, swap spreads, and redemptions from funds holding illiquid assets, that show in real time whether stress is spreading as we expected."
+],
+[
+"Tất cả những điều này giúp người làm chính sách đi trước một bước trong việc xây dựng sức chống chịu từ trước và cân nhắc các cách ứng phó.",
+"All of this gives policymakers a headstart on building ex-ante resilience and weighing potential responses."
+],
+[
+"Quyết định trong khủng hoảng luôn phải đánh đổi, nhưng sẽ dễ đưa ra hơn nếu chúng tôi đã nhận diện và tìm hiểu các lựa chọn từ trước.",
+"Crisis decisions will always involve tradeoffs, but they are easier to make if we have identified and explored the options in advance."
+]
+]
+}
+]
+}

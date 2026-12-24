@@ -1,0 +1,57 @@
+tieu_de: Bowman: những dòng chảy ngược trong kinh tế Mỹ và triển vọng lãi suất
+nguoi: Michelle W. Bowman, Phó Chủ tịch phụ trách giám sát
+ghi_chu: Hội nghị CEO Yale, New York
+them: 2026-12-24
+tom_tat: Bà ủng hộ lần nâng lãi tuần trước, vì lạm phát cao và dai dẳng hơn bà dự kiến. // Bà để ngỏ việc đổi ý: giá năng lượng giảm hoặc làn sóng xây dựng siêu trí tuệ (SI) chậm lại có thể kéo lạm phát xuống. // Bà nói chính sách không theo lộ trình định sẵn.
+cau_hoi: Bà Bowman bỏ phiếu nâng lãi. Nhưng đọc cả bài, bà đang nghiêng về nâng tiếp hay dừng lại? Câu nào cho bạn biết?
+goi_y: Phần đầu nghiêng về nâng: ưu tiên của bà là kéo lạm phát xuống, và bà chú ý hơn tới rủi ro lạm phát tăng. // Phần sau mềm hơn: bà nói lương không gây lạm phát, giá xăng dầu đã giảm, điều kiện tài chính đã thắt lại. // Câu quan trọng: “I am prepared to adjust my views”, tức bà sẵn sàng đổi quan điểm. // Đây là ý kiến một người, không phải của cả Ủy ban.
+---
+## Vì sao bà ủng hộ nâng lãi
+@10 ^Beginning
+Về quyết định tại cuộc họp FOMC tuần trước, Ủy ban đã bỏ phiếu nâng khung mục tiêu của lãi suất quỹ liên bang thêm 0,25 điểm phần trăm, lên 4 đến 4,25%, và tôi ủng hộ quyết định này.
+Như tôi đã nhắc ở đầu bài, thị trường lao động đã cải thiện so với năm ngoái, nhưng lạm phát vẫn cao và dai dẳng hơn tôi dự kiến.
+Điều quan trọng là áp lực giá không mạnh lên hoặc lan rộng hơn trong nền kinh tế.
+@11
+Nhìn về phía trước, tôi sẽ chú ý sát sao tới diễn biến của áp lực lạm phát.
+Cụ thể, tôi sẽ theo dõi liệu đợt giảm giá năng lượng gần đây có tiếp tục và làm áp lực chi phí năng lượng tháo lui hay không.
+Trước những diễn biến gần đây, tôi cũng sẽ theo dõi liệu tốc độ chi đầu tư mạnh liên quan đến SI có duy trì được hay không.
+## Việc làm
+~ Tỷ lệ thất nghiệp xuống 4,0% trong tháng 11, nhưng bà cho rằng con số này làm thị trường lao động trông khỏe hơn thực tế, vì người mất việc khó tìm việc mới. Theo bà, chi phí lao động hiện không phải thứ đẩy lạm phát.
+## Lạm phát
+@16 ^Progress
+Tiến trình hạ lạm phát đã chững lại trong hai năm qua.
+Số liệu giá tiêu dùng và giá sản xuất mới nhất cho thấy lạm phát chi tiêu tiêu dùng cá nhân (PCE) lõi 12 tháng tăng thêm lên 3,4% trong tháng 11, còn lạm phát tổng thể ở 3,7%.
+Ngoài phần sai lệch tăng 0,2 điểm do đợt chính phủ đóng cửa năm ngoái, mức tăng của lạm phát PCE năm nay tính đến tháng 11 phần lớn có thể được giải thích bằng hai yếu tố: giá năng lượng cao hơn và giá đầu vào cho làn sóng xây dựng SI cao hơn.
+Do gián đoạn trên thị trường năng lượng kéo dài, chi phí năng lượng cao hơn có vẻ đang truyền sang giá của những hàng hóa và dịch vụ chịu ảnh hưởng nhiều nhất.
+@18
+Tôi cho rằng tác động của thuế quan phần lớn đã qua, dù sang năm có thể còn truyền thêm một ít vào giá tiêu dùng.
+Áp lực lạm phát liên quan đến làn sóng xây dựng SI có vẻ còn dai dẳng, dù có vài dấu hiệu sớm cho thấy đang chậm lại.
+Và áp lực giá năng lượng đã lùi bớt trong những tuần gần đây, nhưng chỉ tan hẳn sau khi thị trường năng lượng toàn cầu trở lại bình thường.
+Dù vậy, do không có áp lực lạm phát nào nổi lên từ thị trường lao động, tôi dự kiến lạm phát PCE lõi sẽ dịu lại trong năm tới khi các yếu tố đặc biệt này phai dần hoặc đảo ngược.
+## Điều kiện tài chính
+@19 ^Amid $going forward.
+Giữa lúc thị trường tài chính tiếp tục biến động, điều kiện tài chính đã thắt lại đáng kể trong những tháng gần đây do giá cổ phiếu thấp hơn, lãi suất khu vực tư nhân cao hơn và đồng đô la mạnh hơn.
+Chênh lệch lãi suất trái phiếu doanh nghiệp và vay mua nhà đã giãn ra đáng kể, và định giá cổ phiếu ngành công nghệ đã giảm, khi nhà đầu tư có vẻ đang đánh giá lại lợi nhuận kỳ vọng và rủi ro của các dự án đầu tư SI.
+Sau khi tạo lực đẩy đáng kể cho hoạt động kinh tế năm nay, điều kiện tài chính có vẻ không còn là làn gió thuận cho tăng trưởng kinh tế về sau.
+## Rủi ro hai phía
+@21
+Về rủi ro đối với triển vọng, do thị trường lao động đã cải thiện từ năm ngoái, tôi tập trung hơn vào rủi ro lạm phát đi lên.
+Áp lực chuỗi cung ứng kéo dài từ làn sóng xây dựng SI hoặc gián đoạn tiếp diễn trên thị trường năng lượng có thể khiến áp lực lạm phát dai dẳng.
+Như những năm trước, số liệu lạm phát hằng tháng có thể nhích lên vào đầu năm tới do khó hiệu chỉnh số liệu theo mùa vụ.
+Có khả năng doanh nghiệp sẽ tìm cách tăng giá nhiều hơn thường lệ trước áp lực lạm phát, nhưng cũng có khả năng đợt giảm mạnh gần đây của giá năng lượng khiến họ không đi theo hướng này.
+~ Bà cũng thấy khả năng lạm phát giảm nhanh trong năm tới, vì giá dầu và xăng đã giảm. Theo bà, nếu giá năng lượng tiếp tục giảm về mức trước xung đột, lạm phát có thể sớm trở lại mục tiêu. Bà lo thêm về rủi ro từ các dự án trung tâm dữ liệu vay nợ nhiều và khó nhìn rõ ai chịu rủi ro.
+## Lãi suất sắp tới
+@31
+Về làn sóng xây dựng SI, tôi đang theo dõi việc chính sách thắt chặt hơn có thể ảnh hưởng ra sao tới các ngành dùng nhiều SI, nhất là những công ty phải trả chi phí vốn cao hơn.
+Do cấu trúc đầu tư và vay vốn liên quan đến SI có những điểm dễ tổn thương, lập trường chính sách thắt chặt hơn có thể làm tăng khả năng định giá tiếp tục giảm và tín dụng khó tiếp cận hơn.
+Những diễn biến này có lẽ sẽ làm chậm làn sóng xây dựng SI và làm dịu cả hoạt động kinh tế lẫn lạm phát.
+@32
+Vì những rủi ro này hoàn toàn có thể xảy ra, tôi sẵn sàng điều chỉnh quan điểm của mình về đường đi thích hợp của chính sách khi tình hình đòi hỏi.
+Trước cuộc họp tháng 1, chúng tôi sẽ nhận được báo cáo việc làm và lạm phát tháng 12.
+Trước biến động thị trường gần đây, tôi cũng sẽ tiếp tục theo dõi sát việc diễn biến của điều kiện tài chính ảnh hưởng thế nào tới triển vọng kinh tế.
+Trong lúc đó, tôi sẽ tiếp tục gặp gỡ nhiều đầu mối khác nhau để có thêm cơ sở đánh giá tình hình kinh tế và lập trường chính sách thích hợp.
+@33
+Điều quan trọng cần nhớ là chính sách tiền tệ không theo một lộ trình định sẵn.
+Tại mỗi cuộc họp FOMC, các đồng nghiệp và tôi sẽ đánh giá số liệu sắp tới, triển vọng đang thay đổi, và rủi ro đối với các mục tiêu trong nhiệm vụ kép là việc làm tối đa và ổn định giá cả.
+## Ngân hàng
+~ Bà cho rằng hệ thống ngân hàng vẫn mạnh: phần lớn ngân hàng có lãi và đủ vốn, nợ quá hạn thấp. Tiền gửi tăng, còn tỷ trọng tài sản thanh khoản tiếp tục giảm dần từ đỉnh năm 2022.

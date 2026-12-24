@@ -1,0 +1,38 @@
+tieu_de: Cook: Fed cải tiến cách phân tích ổn định tài chính
+nguoi: Lisa D. Cook, Thống đốc
+ghi_chu: Hiệp hội Kinh tế Kinh doanh New York
+them: 2026-12-24
+tom_tat: Bà đánh giá hệ thống tài chính vẫn vững, dù đang trong giai đoạn biến động cao. // Fed sẽ dùng nhiều hơn cách phân tích theo kịch bản “nếu thì”, và mở hội nghị thường niên từ ngày 21/5/2027. // Bà nêu vốn repo của dealer là một trong các biển báo cho biết căng thẳng có đang lan rộng không.
+cau_hoi: Bà Cook coi vốn repo của dealer là một “biển báo”. Trong app này, bạn sẽ nhìn những con số nào để theo dõi biển báo đó?
+goi_y: Ở mục Lãi suất: SOFR và TGCR so với IORB, và mức SOFR cao nhất 1%. // Ở Sơ đồ tầng: lượng trái phiếu dealer giữ ròng và vay SRF. // Bà nói rõ: kịch bản không phải dự báo và không phải quan điểm của Hội đồng Thống đốc.
+---
+## Đánh giá hiện tại
+@12
+Cho phép tôi mở đầu bằng việc nêu ngắn gọn đánh giá hiện tại của tôi về hệ thống tài chính.
+Dù chúng ta đang ở giai đoạn biến động cao, hệ thống tài chính vẫn vững.
+Điều cốt yếu tạo nên sức chống chịu này là bảng cân đối vững mạnh của hộ gia đình và doanh nghiệp, cùng mức vốn cao trong toàn hệ thống ngân hàng.
+## Fed theo dõi bốn điểm dễ tổn thương
+~ Bốn điểm gồm định giá tài sản, vay nợ của doanh nghiệp và hộ gia đình, đòn bẩy trong ngành tài chính, và rủi ro nguồn vốn. Trong khảo sát của Fed New York cho báo cáo mới nhất, AI là rủi ro được nhắc nhiều nhất.
+## Kịch bản không phải dự báo
+@24
+Tôi xin nói rõ phân tích kịch bản là gì và không phải là gì.
+Kịch bản không phải dự báo, và không phải quan điểm của Hội đồng Thống đốc.
+Chúng tôi không đưa ra ý kiến về việc một kịch bản có khả năng xảy ra đến đâu hay sẽ diễn ra thế nào.
+Một kịch bản không cần phải “đúng” mới có ích.
+Mục đích của nó là soi sáng các điểm dễ tổn thương và mối liên kết.
+## Kịch bản giá tài sản giảm mạnh
+@26
+Biên bản cuộc họp FOMC tháng 10 đã thảo luận một kịch bản khác: giá tài sản giảm nhanh và mạnh ở mức hiếm thấy trong lịch sử.
+Kịch bản này một phần xuất phát từ việc, qua nhiều năm, chúng tôi thường nghe rằng những đợt giảm như vậy là điều các thành viên thị trường luôn nghĩ tới.
+Phân tích này chỉ ra vài cách mà hệ thống hiện nay có thể khuếch đại đợt giảm giá ban đầu: nhà đầu tư bán tài sản để giảm đòn bẩy; người quản lý quỹ bán để trả tiền cho khách rút vốn; và dealer gặp giới hạn về năng lực bảng cân đối.
+Nó cũng chỉ ra các nguồn sức chống chịu, đáng chú ý là bảng cân đối nhìn chung vững của hộ gia đình và ngân hàng.
+Giá trị của bài tập này nằm ở việc vẽ ra một cú sốc có thể đi qua hệ thống thế nào, chứ không phải dự đoán nó có xảy ra hay không.
+## Những biển báo cần nhìn
+@31
+Tổng thống Eisenhower có câu nói nổi tiếng: “kế hoạch thì vô giá trị, nhưng việc lập kế hoạch là tất cả”.
+Phân tích kịch bản là lập kế hoạch theo nghĩa đó, và nó cũng liên quan tới chính sách không kém gì việc theo dõi truyền thống của chúng tôi.
+Trước khủng hoảng, nó cho chúng tôi biết khu vực nào sẽ căng thẳng nhất và căng thẳng có thể lan qua những kênh bất ngờ nào.
+Nó giúp làm quen với các bên chủ chốt, các công cụ tài chính mới lạ và động lực của thị trường.
+Hơn nữa, nó chỉ cho chúng tôi những biển báo, như vốn repo của dealer, chênh lệch lãi hoán đổi, và việc rút vốn khỏi các quỹ giữ tài sản kém thanh khoản, cho thấy ngay lúc đó căng thẳng có đang lan rộng như chúng tôi dự đoán hay không.
+Tất cả những điều này giúp người làm chính sách đi trước một bước trong việc xây dựng sức chống chịu từ trước và cân nhắc các cách ứng phó.
+Quyết định trong khủng hoảng luôn phải đánh đổi, nhưng sẽ dễ đưa ra hơn nếu chúng tôi đã nhận diện và tìm hiểu các lựa chọn từ trước.

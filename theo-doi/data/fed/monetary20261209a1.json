@@ -1,0 +1,135 @@
+{
+"id": "monetary20261209a1",
+"kind": "thuc-thi",
+"date": "2026-12-09",
+"title": "Ghi chú thực thi: Fed chỉnh các mức lãi ra sao",
+"en": "Implementation Note",
+"who": "",
+"note": "Kèm quyết định ngày 9/12/2026",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+"added": "2026-12-24",
+"sum": [
+"IORB lên 4,15%, SRF lên 4,25%, ON RRP lên 4,00%, có hiệu lực từ 10/12/2026.",
+"Mỗi đối tác được gửi ON RRP tối đa 160 tỷ USD một ngày.",
+"Fed gia hạn toàn bộ trái phiếu Kho bạc đáo hạn, và đổi tiền gốc từ chứng khoán nhà ở sang T-bill."
+],
+"q": "Trong các dòng dưới đây, dòng nào làm đổi tổng năm ô tiền tại Fed, dòng nào chỉ đổi giá của tiền?",
+"hint": [
+"Đổi giá: IORB, SRF, ON RRP, lãi tín dụng sơ cấp và khung mục tiêu.",
+"Có thể làm tổng tăng: câu cho phép mua thêm T-bill khi cần để giữ dự trữ dồi dào.",
+"Giữ tổng gần như không đổi: gia hạn trái phiếu Kho bạc và tái đầu tư tiền gốc chứng khoán nhà ở vào T-bill. Đây không phải QT.",
+"Vay SRF cũng làm tổng tăng, nhưng chỉ khi có người vay."
+],
+"parts": [
+{
+"t": "h",
+"x": "Lãi trả cho dự trữ"
+},
+{
+"t": "s",
+"s": [
+[
+"Fed đã đưa ra các quyết định sau để thực thi lập trường chính sách tiền tệ mà Ủy ban Thị trường Mở Liên bang công bố trong thông cáo ngày 9/12/2026:",
+"The Federal Reserve has made the following decisions to implement the monetary policy stance announced by the Federal Open Market Committee in its statement on December 9, 2026:"
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Hội đồng Thống đốc Fed nhất trí bỏ phiếu nâng lãi suất trả cho số dư dự trữ lên 4,15%, có hiệu lực từ ngày 10/12/2026.",
+"The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026."
+]
+]
+},
+{
+"t": "h",
+"x": "Chỉ thị cho Bàn giao dịch New York"
+},
+{
+"t": "s",
+"s": [
+[
+"Trong khuôn khổ quyết định chính sách, Ủy ban bỏ phiếu chỉ thị Bàn Thị trường Mở tại Fed New York thực hiện các giao dịch trong Tài khoản Thị trường Mở của Hệ thống theo chỉ thị chính sách trong nước dưới đây, cho đến khi có chỉ thị khác:",
+"As part of its policy decision, the Federal Open Market Committee voted to direct the Open Market Desk at the Federal Reserve Bank of New York, until instructed otherwise, to execute transactions in the System Open Market Account in accordance with the following domestic policy directive:"
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"“Có hiệu lực từ ngày 10/12/2026, Ủy ban Thị trường Mở Liên bang chỉ thị Bàn giao dịch:",
+"\"Effective December 10, 2026, the Federal Open Market Committee directs the Desk to:"
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Tiến hành các nghiệp vụ thị trường mở khi cần để giữ lãi suất quỹ liên bang trong khung mục tiêu 4 đến 4,25%.",
+"Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4 to 4-1/4 percent."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Thực hiện nghiệp vụ repo qua đêm thường trực với lãi suất 4,25%.",
+"Conduct standing overnight repurchase agreement operations at a rate of 4.25 percent."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Thực hiện nghiệp vụ repo ngược qua đêm thường trực với lãi suất chào 4,0% và hạn mức 160 tỷ USD mỗi ngày cho một đối tác.",
+"Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.0 percent and with a per-counterparty limit of $160 billion per day."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Khi thích hợp, tăng lượng chứng khoán trong Tài khoản Thị trường Mở của Hệ thống bằng cách mua tín phiếu Kho bạc và, nếu cần, các chứng khoán Kho bạc khác có kỳ hạn còn lại từ 3 năm trở xuống, để duy trì mức dự trữ dồi dào.",
+"When appropriate, increase the System Open Market Account holdings of securities through purchases of Treasury bills and, if needed, other Treasury securities with remaining maturities of 3 years or less to maintain an ample level of reserves."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Gia hạn qua đấu giá toàn bộ tiền gốc thu về từ chứng khoán Kho bạc mà Fed nắm giữ.",
+"Roll over at auction all principal payments from the Federal Reserve's holdings of Treasury securities."
+],
+[
+"Tái đầu tư toàn bộ tiền gốc thu về từ chứng khoán của các cơ quan nhà ở mà Fed nắm giữ vào tín phiếu Kho bạc.”",
+"Reinvest all principal payments from the Federal Reserve's holdings of agency securities into Treasury bills.\""
+]
+]
+},
+{
+"t": "h",
+"x": "Lãi cho vay trực tiếp"
+},
+{
+"t": "s",
+"s": [
+[
+"Trong một hành động liên quan, Hội đồng Thống đốc nhất trí thông qua việc nâng lãi suất tín dụng sơ cấp thêm 0,25 điểm phần trăm, lên 4,25%, có hiệu lực từ ngày 10/12/2026.",
+"In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.25 percent, effective December 10, 2026."
+],
+[
+"Khi thực hiện việc này, Hội đồng đã chấp thuận đề nghị áp dụng mức lãi đó của Hội đồng Quản trị các Ngân hàng Dự trữ Liên bang Boston, New York, Philadelphia, Cleveland, Richmond, Atlanta, Chicago, St. Louis, Kansas City, Dallas và San Francisco.",
+"In taking this action, the Board approved requests to establish that rate submitted by the Board of Directors of the Federal Reserve Banks of Boston, New York, Philadelphia, Cleveland, Richmond, Atlanta, Chicago, St. Louis, Kansas City, Dallas, and San Francisco."
+]
+]
+}
+]
+}

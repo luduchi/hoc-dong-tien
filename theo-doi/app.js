@@ -2,7 +2,7 @@
 const app = document.getElementById("app"), dlg = document.getElementById("dlg");
 const KEY = "theo-doi-dong-tien";
 let S, META, WED;
-let mem = { log: [], cases: {} };
+let mem = { log: [], cases: {}, fed: {} };
 try { mem = Object.assign(mem, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(mem)); return true; } catch (e) { return false; } };
 const $ = s => app.querySelector(s), $$ = s => [...app.querySelectorAll(s)];
@@ -247,19 +247,20 @@ function pageHanh() {
       if (!good) throw 0;
       const have = new Set(mem.log.map(e => e.id)); mem.log = [...mem.log, ...x.log.filter(e => !have.has(e.id))].sort((a, b) => a.id - b.id);
       for (const i of CASE.keys()) if (x.cases && x.cases[i] === 1) mem.cases[i] = 1;
+      for (const [k, v] of Object.entries(x.fed || {})) if (v && typeof v === "object" && !(mem.fed[k] && mem.fed[k].text)) mem.fed[k] = { read: 1, text: String(v.text || "") };
       save(); pageHanh();
     } catch (e) { $("#bm").textContent = "Đoạn này không đúng định dạng sao lưu."; }
   };
 }
 
 /* ---------- Chạy ---------- */
-const PAGES = { o: pageO, tang: pageTang, lai: pageLai, hanh: pageHanh };
+const PAGES = { o: pageO, tang: pageTang, lai: pageLai, hanh: pageHanh, fed: pageFed };
 function route() {
-  const k = location.hash.replace(/^#\//, ""), p = PAGES[k] ? k : "o";
+  const [k, sub] = location.hash.replace(/^#\//, "").split("/"), p = PAGES[k] ? k : "o";
   document.querySelectorAll("nav a").forEach(a => a.dataset.tab === p ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (dlg.open) dlg.close();
-  PAGES[p](); scrollTo(0, 0);
+  PAGES[p](sub); scrollTo(0, 0);
 }
 fetch("data/flow.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { S = j.series; META = j; WED = S.total.map(r => r[0]).filter(d => ["res_w", "tga_w", "rrp_w", "for_w"].every(k => at(k, d) && at(k, d)[0] === d)); })
-  .then(() => { addEventListener("hashchange", route); route(); }, () => { app.innerHTML = `<h1>Chưa tải được số liệu</h1><p>Kiểm tra mạng rồi thử lại.</p><button class="btn" onclick="location.reload()">Thử lại</button>`; });
+  .then(() => { addEventListener("hashchange", route); route(); fedDot(); }, () => { app.innerHTML = `<h1>Chưa tải được số liệu</h1><p>Kiểm tra mạng rồi thử lại.</p><button class="btn" onclick="location.reload()">Thử lại</button>`; });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
