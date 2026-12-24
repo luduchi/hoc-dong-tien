@@ -891,6 +891,502 @@
      "x": "Cộng số vay nhiều ngày lại. Vay qua đêm thì hôm sau trả rồi vay mới. 41,67 tỷ và 34,01 tỷ không phải là nợ Fed 75,68 tỷ. Mức cao nhất cùng lúc là 41,67 tỷ."
     }
    ]
+  },
+  {
+   "id": "trai-phieu",
+   "title": "Trái phiếu Kho bạc Mỹ là gì?",
+   "lead": "Một tờ giấy vay nợ bán lại được. Người vay là chính phủ Mỹ.",
+   "date": "2026-12-24",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bạn đưa tiền hôm nay, Kho bạc trả lãi định kỳ rồi trả gốc khi đáo hạn. Không muốn chờ thì bán lại cho người khác."
+    },
+    {
+     "t": "key",
+     "x": "Giá và lợi suất đi ngược nhau. Kỳ hạn càng dài, giá càng nhạy."
+    },
+    {
+     "t": "h",
+     "x": "Vì sao ngược nhau?"
+    },
+    {
+     "t": "p",
+     "x": "Bạn giữ tờ giấy trả lãi 5%. Hôm nay tờ mới trả 6%. Không ai mua tờ của bạn với giá cũ nữa, nên bạn phải giảm giá."
+    },
+    {
+     "t": "table",
+     "h": [
+      "Coupon 5%, giá gốc 100",
+      "Lãi lên 6%",
+      "Lãi xuống 4%"
+     ],
+     "r": [
+      [
+       "2 năm",
+       "98,1",
+       "101,9"
+      ],
+      [
+       "10 năm",
+       "92,6",
+       "108,2"
+      ],
+      [
+       "30 năm",
+       "86,2",
+       "117,4"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Năm loại mua bán được"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Loại",
+      "Kỳ hạn",
+      "Trả lãi",
+      "Dư nợ 30/11/2026"
+     ],
+     "r": [
+      [
+       "T-bill",
+       "4–52 tuần",
+       "Bán dưới mệnh giá, không coupon",
+       "7,61 nghìn tỷ"
+      ],
+      [
+       "T-note",
+       "2, 3, 5, 7, 10 năm",
+       "6 tháng một lần",
+       "16,42 nghìn tỷ"
+      ],
+      [
+       "T-bond",
+       "20, 30 năm",
+       "6 tháng một lần",
+       "5,59 nghìn tỷ"
+      ],
+      [
+       "TIPS",
+       "5, 10, 30 năm",
+       "Gốc chạy theo lạm phát CPI",
+       "2,19 nghìn tỷ"
+      ],
+      [
+       "FRN",
+       "2 năm",
+       "Thả nổi theo T-bill 13 tuần",
+       "0,68 nghìn tỷ"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Luật chính"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Trần nợ:** Quốc hội giới hạn tổng nợ, mức cuối 2026 là 41,1 nghìn tỷ.",
+      "**Thuế:** lãi chịu thuế liên bang, miễn thuế thu nhập tiểu bang và địa phương.",
+      "**Fed:** không được mua trực tiếp để cấp tiền mới cho Kho bạc. Khi trái phiếu cũ đáo hạn, Fed được đổi sang loại mới.",
+      "**Bù trừ tập trung:** theo lịch của SEC, từ 31/12/2026 với mua bán đủ điều kiện và 30/6/2027 với repo."
+     ]
+    },
+    {
+     "t": "trap",
+     "x": "Nghĩ \"an toàn\" là không thể lỗ. An toàn nói về khả năng được trả nợ. Bán trước hạn khi lãi đã tăng thì vẫn lỗ."
+    }
+   ]
+  },
+  {
+   "id": "thuat-ngu-trai-phieu",
+   "title": "Từ điển trái phiếu",
+   "lead": "Các chữ hay gặp khi đọc tin, giải thích bằng chuyện đời thường.",
+   "date": "2026-12-24",
+   "blocks": [
+    {
+     "t": "h",
+     "x": "Trên tờ trái phiếu"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Từ",
+      "Nghĩa dễ hiểu"
+     ],
+     "r": [
+      [
+       "Mệnh giá (par)",
+       "Số tiền gốc nhận lại khi đáo hạn, quy ước là 100"
+      ],
+      [
+       "Coupon",
+       "Tiền lãi in sẵn, không đổi suốt đời tờ giấy"
+      ],
+      [
+       "Đáo hạn (maturity)",
+       "Ngày trả hết gốc"
+      ],
+      [
+       "Giá",
+       "Số tiền phải trả hôm nay để mua tờ giấy đó"
+      ],
+      [
+       "Lợi suất (yield)",
+       "Lãi thật mỗi năm nếu mua ở giá hôm nay và giữ đến hạn"
+      ],
+      [
+       "Điểm cơ bản (bp)",
+       "0,01%. Từ 4,95% lên 4,97% là 2 điểm"
+      ]
+     ]
+    },
+    {
+     "t": "key",
+     "x": "Coupon đứng yên, giá chạy, lợi suất chạy theo chiều ngược lại."
+    },
+    {
+     "t": "h",
+     "x": "Trong phiên đấu giá"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Từ",
+      "Nghĩa dễ hiểu"
+     ],
+     "r": [
+      [
+       "When-issued (WI)",
+       "Chợ đặt trước: mua bán trái phiếu mới khi nó chưa phát hành. Lãi WI là mức thị trường đang chờ"
+      ],
+      [
+       "High yield",
+       "Mức lãi cao nhất Kho bạc phải chấp nhận để vay đủ tiền. Ai trúng cũng hưởng mức này"
+      ],
+      [
+       "Tail",
+       "High yield cao hơn WI: phải trả thêm lãi mới bán hết, cầu yếu"
+      ],
+      [
+       "Stop-through",
+       "High yield thấp hơn WI: người mua tranh nhau, cầu mạnh"
+      ],
+      [
+       "Bid-to-cover",
+       "Tổng tiền đặt mua chia cho lượng bán"
+      ],
+      [
+       "Phân bổ (allotment)",
+       "Đặt đúng ở mức high yield thì có khi chỉ được mua một phần"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ngoài thị trường"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Từ",
+      "Nghĩa dễ hiểu"
+     ],
+     "r": [
+      [
+       "Thị trường sơ cấp",
+       "Mua hàng mới từ Kho bạc, qua đấu giá"
+      ],
+      [
+       "Thị trường thứ cấp",
+       "Mua bán lại giữa các nhà đầu tư"
+      ],
+      [
+       "Reopening",
+       "Bán thêm tờ đã có, giữ nguyên coupon và ngày đáo hạn"
+      ],
+      [
+       "On-the-run",
+       "Tờ mới nhất của mỗi kỳ hạn, dễ mua bán nhất"
+      ],
+      [
+       "Off-the-run",
+       "Các tờ cũ hơn, khó mua bán hơn một chút"
+      ],
+      [
+       "Ngày thanh toán",
+       "Ngày tiền và trái phiếu thật sự đổi chủ"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ghép lại bằng một phiên thật"
+    },
+    {
+     "t": "p",
+     "x": "Phiên 10 năm ngày 8/12/2026 là một đợt reopening, coupon 5,000%. High yield là 4,977%, thấp hơn coupon một chút, nên người mua trả **hơn 100 một chút** cho mỗi 100 mệnh giá."
+    },
+    {
+     "t": "trap",
+     "x": "Lẫn coupon với lợi suất. Coupon là số in trên giấy. Lợi suất là số người mua hôm nay thật sự nhận."
+    }
+   ]
+  },
+  {
+   "id": "dau-gia",
+   "title": "Một phiên đấu giá chạy thế nào?",
+   "lead": "Đấu giá ngược: ai chịu nhận lãi thấp nhất thì được cho Kho bạc vay trước.",
+   "date": "2026-12-24",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bốn bước: **công bố → nhận thầu → chốt kết quả → thanh toán**."
+    },
+    {
+     "t": "h",
+     "x": "Hai kiểu đặt"
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Không cạnh tranh:** lãi bao nhiêu cũng nhận, chắc chắn được mua, tối đa 10 triệu đô.",
+      "**Cạnh tranh:** tự ghi mức lãi mình muốn, có thể trượt. Mỗi người nhận tối đa 35% đợt bán, trừ lượng đang nắm."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Ví dụ: bán 100 tỷ, WI là 4,95%"
+    },
+    {
+     "t": "p",
+     "x": "Phần không cạnh tranh 10 tỷ được nhận trước. Còn 90 tỷ, lấy từ lãi thấp lên cao:"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Lãi đặt",
+      "Số đặt",
+      "Được nhận"
+     ],
+     "r": [
+      [
+       "4,95%",
+       "30 tỷ",
+       "30 tỷ"
+      ],
+      [
+       "4,96%",
+       "40 tỷ",
+       "40 tỷ"
+      ],
+      [
+       "4,97%",
+       "40 tỷ",
+       "20 tỷ, tức 50%"
+      ],
+      [
+       "4,98%",
+       "50 tỷ",
+       "0"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "x": [
+      "High yield là 4,97%. Người đặt 4,95% cũng hưởng 4,97%.",
+      "Tail 2 điểm cơ bản, vì 4,97% cao hơn WI 4,95%.",
+      "Bid-to-cover: (10 + 160) / 100 = 1,7."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Đọc phiên thật: 10 năm, 8/12/2026, 39 tỷ"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Chỉ số",
+      "Kết quả",
+      "Bình quân"
+     ],
+     "r": [
+      [
+       "High yield so với WI",
+       "4,977% so với 4,986%: thấp hơn 0,9 điểm",
+       "Thấp hơn 0,5 điểm"
+      ],
+      [
+       "Bid-to-cover",
+       "2,64",
+       "2,60"
+      ],
+      [
+       "Dealer sơ cấp nhận",
+       "4,0%",
+       "7,08%"
+      ],
+      [
+       "Direct nhận",
+       "22,59%",
+       "16,72%"
+      ],
+      [
+       "Indirect nhận",
+       "73,41%",
+       "76,20%"
+      ]
+     ]
+    },
+    {
+     "t": "fi",
+     "f": "Lãi chốt thấp hơn WI, dealer nhận ít.",
+     "i": "Cầu khá tốt, vì người mua chịu nhận lãi thấp hơn thị trường.",
+     "u": "Cụ thể ai mua. Ba nhóm chỉ cho biết đặt bằng đường nào."
+    },
+    {
+     "t": "h",
+     "x": "Nối với dòng tiền"
+    },
+    {
+     "t": "key",
+     "x": "Đấu giá chốt giá. Ngày thanh toán mới chuyển tiền, và phải tính số ròng: bán mới trừ gốc cũ đáo hạn."
+    },
+    {
+     "t": "p",
+     "x": "Ví dụ bán mới 207 tỷ, trả gốc cũ 150 tỷ, chi tiêu 100 tỷ. TGA giảm 43 tỷ, dự trữ tăng 43 tỷ. Nhưng thị trường phải ôm thêm 57 tỷ trái phiếu, nên lãi repo chưa chắc giảm."
+    },
+    {
+     "t": "trap",
+     "x": "Thấy lãi cao thì bảo phiên xấu. Lãi cao có thể do cả thị trường đang cao. Hãy so high yield với WI."
+    }
+   ]
+  },
+  {
+   "id": "ba-nhom-mua",
+   "title": "Ba nhóm mua trong đấu giá",
+   "lead": "Giống bán sỉ: đại lý bắt buộc lấy hàng, khách quen tự đến lấy, và khách nhờ người mua hộ.",
+   "date": "2026-12-24",
+   "blocks": [
+    {
+     "t": "key",
+     "x": "Ba nhóm được chia theo đường đặt thầu, không chia theo quốc tịch hay loại hình."
+    },
+    {
+     "t": "table",
+     "h": [
+      "Nhóm",
+      "Đặt thế nào",
+      "Có bắt buộc?"
+     ],
+     "r": [
+      [
+       "Dealer sơ cấp",
+       "Đặt cho chính mình",
+       "Có"
+      ],
+      [
+       "Direct",
+       "Tự đặt thẳng cho chính mình, không phải dealer sơ cấp",
+       "Không"
+      ],
+      [
+       "Indirect",
+       "Nhờ dealer hoặc bên khác đặt hộ",
+       "Không"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Dealer sơ cấp: đại lý phân phối"
+    },
+    {
+     "t": "p",
+     "x": "Khoảng 25 ngân hàng và công ty chứng khoán được Fed New York chọn làm đối tác. Đổi lại, họ phải đặt mua ở **mọi** phiên, mỗi bên một phần chia đều, với giá đủ cạnh tranh."
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Trước phiên:** nhận đơn của khách, thường bán trước trên chợ WI.",
+      "**Trong phiên:** đặt thầu cho mình và gửi thầu hộ khách.",
+      "**Sau phiên:** bán dần phần mình ôm. Trong lúc chờ, họ cầm trái phiếu đi vay repo để có tiền trả."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Họ kiếm chênh lệch mua bán chứ thường không định giữ lâu. Vì vậy dealer nhận nhiều là dấu hiệu khách thật mua ít."
+    },
+    {
+     "t": "h",
+     "x": "Direct: khách tự đến lấy"
+    },
+    {
+     "t": "p",
+     "x": "Có thể là quỹ, công ty bảo hiểm, ngân hàng hay công ty chứng khoán không phải dealer sơ cấp. Họ mua vì muốn mua, và không để lộ ý định cho dealer."
+    },
+    {
+     "t": "h",
+     "x": "Indirect: khách nhờ mua hộ"
+    },
+    {
+     "t": "p",
+     "x": "Gồm quỹ đầu tư và nhiều khách khác đặt qua dealer. Ngân hàng trung ương nước ngoài đặt qua Fed New York cũng nằm ở đây."
+    },
+    {
+     "t": "h",
+     "x": "Đọc tỷ lệ"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Thấy",
+      "Thường nghĩa là"
+     ],
+     "r": [
+      [
+       "Dealer thấp hơn bình quân",
+       "Khách thật mua khỏe"
+      ],
+      [
+       "Dealer cao hơn bình quân, kèm tail",
+       "Ế hàng, dealer phải ôm"
+      ],
+      [
+       "Direct tăng, Indirect giảm",
+       "Có thể chỉ là đổi đường đặt"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Nối với repo"
+    },
+    {
+     "t": "p",
+     "x": "Dealer ôm nhiều trái phiếu thì phải vay repo nhiều hơn. Nếu trùng ngày cuối quý, khi sổ sách bị thu hẹp, TGCR và SOFR dễ bị đẩy lên."
+    },
+    {
+     "t": "fi",
+     "f": "Phiên 8/12/2026: dealer 4,0%, Direct 22,59%, Indirect 73,41%.",
+     "i": "Khách thật lấy gần hết, dealer ít phải vay repo để ôm hàng.",
+     "u": "Bao nhiêu trong Indirect là nước ngoài. Kho bạc công bố riêng số liệu theo loại nhà đầu tư, ra sau."
+    },
+    {
+     "t": "trap",
+     "x": "Coi Indirect là nước ngoài. Cả Direct lẫn Indirect đều có thể là người Mỹ hoặc người nước ngoài."
+    },
+    {
+     "t": "trap",
+     "x": "Mừng vì bid-to-cover trên 1. Dealer bắt buộc phải đặt nên gần như lúc nào cũng trên 1. Phải so với bình quân các phiên cùng loại."
+    }
+   ]
   }
  ]
 }

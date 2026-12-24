@@ -274,6 +274,83 @@
     "Đó là mức lãi cao nhất ghi nhận được trong ngày"
    ],
    "why": "SOFR là trung vị tính theo khối lượng giao dịch, không phải trung bình cộng hay mức cao nhất."
+  },
+  {
+   "id": "q26",
+   "lesson": "trai-phieu",
+   "q": "Lãi thị trường tăng 1%. Tờ nào mất giá nhiều nhất?",
+   "o": [
+    "Trái phiếu 30 năm",
+    "Trái phiếu 10 năm",
+    "Trái phiếu 2 năm"
+   ],
+   "why": "Kỳ hạn càng dài càng bị kẹt lâu với coupon cũ, nên giá giảm mạnh hơn: tờ 30 năm từ 100 còn khoảng 86."
+  },
+  {
+   "id": "q27",
+   "lesson": "thuat-ngu-trai-phieu",
+   "q": "Trái phiếu coupon 5%, đang bán ở giá 95. Lợi suất của người mua hôm nay thế nào?",
+   "o": [
+    "Cao hơn 5%, vì trả ít mà vẫn nhận đủ gốc lãi",
+    "Đúng bằng 5%, vì coupon không bao giờ thay đổi",
+    "Thấp hơn 5%, vì tờ trái phiếu này đã mất giá"
+   ],
+   "why": "Coupon đứng yên. Mua rẻ hơn mệnh giá thì lãi thật cao hơn coupon."
+  },
+  {
+   "id": "q28",
+   "lesson": "dau-gia",
+   "q": "High yield 5,30%, WI ngay trước giờ chốt là 5,28%. Phiên này là gì?",
+   "o": [
+    "Tail 2 điểm cơ bản, cầu yếu hơn thị trường chờ đợi",
+    "Stop-through 2 điểm, cầu mạnh hơn thị trường chờ đợi",
+    "Phiên bình thường, vì lãi 5,30% vẫn là mức hấp dẫn"
+   ],
+   "why": "High yield cao hơn WI nghĩa là phải trả thêm lãi mới bán hết."
+  },
+  {
+   "id": "q29",
+   "lesson": "dau-gia",
+   "q": "Bạn đặt 4,95% và trúng, high yield là 4,97%. Bạn hưởng lãi nào?",
+   "o": [
+    "4,97%, vì mọi người trúng hưởng chung một mức",
+    "4,95%, vì đó là mức bạn đã tự ghi khi đặt thầu",
+    "4,96%, vì Kho bạc lấy trung bình của hai mức"
+   ],
+   "why": "Đấu giá một giá: ai trúng cũng hưởng high yield."
+  },
+  {
+   "id": "q30",
+   "lesson": "ba-nhom-mua",
+   "q": "Dealer sơ cấp nhận 25%, trong khi bình quân là 7%. Nghiêng về điều gì?",
+   "o": [
+    "Khách thật mua ít nên dealer phải ôm phần còn lại",
+    "Dealer rất thích đợt này nên giành mua với khách",
+    "Kho bạc ưu tiên bán cho dealer trước khách khác"
+   ],
+   "why": "Dealer bắt buộc phải đặt ở mọi phiên. Họ nhận nhiều thường vì khách đặt ít hoặc đòi lãi cao hơn."
+  },
+  {
+   "id": "q31",
+   "lesson": "ba-nhom-mua",
+   "q": "Indirect chiếm 73%. Kết luận nào chắc chắn đúng?",
+   "o": [
+    "73% phần thầu cạnh tranh được đặt qua trung gian",
+    "73% đợt bán đã được nhà đầu tư nước ngoài mua",
+    "73% đợt bán đã được ngân hàng trung ương mua"
+   ],
+   "why": "Nhóm Indirect chỉ nói về đường đặt thầu, không nói về quốc tịch."
+  },
+  {
+   "id": "q32",
+   "lesson": "dau-gia",
+   "q": "Kho bạc bán mới 125 tỷ, cùng ngày trả gốc cũ 97 tỷ. Thị trường bị hút ròng bao nhiêu?",
+   "o": [
+    "28 tỷ",
+    "125 tỷ",
+    "222 tỷ"
+   ],
+   "why": "Số ròng là bán mới trừ gốc cũ: 125 − 97 = 28 tỷ."
   }
  ],
  "write": [
@@ -389,6 +466,28 @@
     "31/12/2025: ON RRP 106 tỷ, lớn hơn số vay SRF, nên nghiêng về kẹt tiền.",
     "30/11/2026: ON RRP 0,24 tỷ, TGA vừa tăng 133 tỷ, nên nghiêng về thiếu tiền.",
     "Thiếu tạm thời, vì SRF về gần 0 ngày 4/12 khi TGA giảm."
+   ]
+  },
+  {
+   "id": "w12",
+   "lesson": "ba-nhom-mua",
+   "q": "Một người nói: \"Indirect giảm, vậy nước ngoài đang bỏ trái phiếu Mỹ.\" Bạn phản biện thế nào?",
+   "a": [
+    "Indirect là người đặt qua trung gian, gồm cả quỹ trong nước Mỹ.",
+    "Người mua có thể chuyển từ Indirect sang Direct, tức chỉ đổi đường đặt.",
+    "Một phiên chưa đủ, phải so với bình quân các phiên cùng loại.",
+    "Muốn biết nước ngoài mua bao nhiêu thì xem số liệu theo loại nhà đầu tư của Kho bạc."
+   ]
+  },
+  {
+   "id": "w13",
+   "lesson": "dau-gia",
+   "q": "Vì sao một phiên đấu giá ế có thể làm lãi repo tăng?",
+   "a": [
+    "Khách mua ít nên dealer sơ cấp phải ôm nhiều.",
+    "Dealer thường vay repo, dùng chính trái phiếu đó làm tài sản cầm cố.",
+    "Nhu cầu vay repo tăng thì TGCR và SOFR bị đẩy lên.",
+    "Tác động bắt đầu từ ngày thanh toán, mạnh hơn nếu trùng cuối quý."
    ]
   }
  ],
@@ -508,6 +607,21 @@
     "res": -1
    },
    "why": "Tiền trả Fed biến mất. Dự trữ và tổng cùng giảm."
+  },
+  {
+   "id": "b15",
+   "q": "Ngày thanh toán, Kho bạc thu 207 tỷ từ trái phiếu mới và trả 150 tỷ gốc cũ. Người mua và người nhận gốc đều dùng tài khoản ngân hàng.",
+   "a": {
+    "tga": 1,
+    "res": -1
+   },
+   "why": "Tính số ròng: TGA tăng 57 tỷ, dự trữ giảm 57 tỷ."
+  },
+  {
+   "id": "b16",
+   "q": "Hôm nay đấu giá xong 39 tỷ trái phiếu 10 năm. Một tuần nữa mới thanh toán.",
+   "a": {},
+   "why": "Đấu giá chỉ chốt giá. Tiền chưa chuyển nên chưa ô nào đổi."
   }
  ],
  "challenges": [

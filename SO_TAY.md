@@ -11,6 +11,7 @@ Chi tiết từng bài nằm trong `content/lessons.json`.
 | 23/12/2026 | Tách số liệu và suy luận; ba cửa của MMF; vì sao tiền rời ON RRP; ai cho vay repo; sàn, trần và IORB; ON RRP là bể dự phòng; năm ô tiền tại Fed; mổ xẻ ngày 15/12; hiệu ứng cuối năm; cách đọc hằng tháng |
 | 23/12/2026 (buổi 2) | QT lấy tiền ở ô nào; dư thừa, đủ và khan hiếm; vì sao mức đủ cao lên; hai thước ước lượng; dấu hiệu thiếu thật |
 | 24/12/2026 | SRF: ai được vay, vì sao trần mềm, đọc SRF cùng ON RRP, TGA và SOFR; so 31/12/2025 với 30/11/2026 |
+| 24/12/2026 (buổi 2) | Trái phiếu Kho bạc: năm loại, giá và lợi suất, luật chính; từ điển thuật ngữ; đấu giá, tail và stop-through; ba nhóm mua; số ròng ngày thanh toán |
 
 Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng làm repo căng, năm ô bù trừ nhau, Fed mua T-bill làm tổng tăng, ON RRP đỡ đòn cho dự trữ trong QT, tiền mặt và TGA phình thì dự trữ xẹp, SRF và ON RRP cùng tăng là do trung gian hẹp.
 
@@ -28,14 +29,18 @@ Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng
 - Tránh kết luận "chỉ có một lý do". SOFR cao mà SRF thấp còn do không có cửa vào và ngại dùng.
 - SOFR là trung vị theo khối lượng, không phải trung bình.
 - So TGCR với IORB, không phải với điểm giữa sàn và trần.
+- Dòng tiền từ trái phiếu phải tính số ròng: bán mới trừ gốc cũ đáo hạn.
+- ON RRP tăng chưa đủ để kết luận TGCR tăng. Xem thêm khoảng cách SOFR − TGCR.
+- Nhìn cả lượng tiền (dự trữ) lẫn lượng trái phiếu cần vay repo để giữ.
+- Phân biệt coupon với lợi suất; Indirect không đồng nghĩa với nước ngoài.
 
 ## Đang chờ
 
-- Dự đoán ngày 31/12/2026: người học đoán TGCR tăng, ON RRP tăng. Claude đoán TGCR tăng 0,10–0,15%, ON RRP lên vài chục đến hơn 100 tỷ. TGCR ngày đó dự kiến công bố 4/1/2027. Có số thì chấm, rồi thêm kết quả vào bài `cuoi-nam`.
+- Dự đoán ngày 31/12/2026: người học đoán TGCR tăng, ON RRP tăng. Claude đoán TGCR tăng 0,10–0,15%, ON RRP lên vài chục đến hơn 100 tỷ. Mức người học đoán cho TGCR là 4,20% (ngày 22/12 là 4,15%). Cách chấm Claude đề xuất: từ 4,20% là đúng, 4,18–4,19% là đúng hướng nhưng yếu, từ 4,17% trở xuống là sai. TGCR ngày đó dự kiến công bố 4/1/2027. Có số thì chấm, rồi thêm kết quả vào bài `cuoi-nam`.
 
 ## Chủ đề gợi ý
 
-Đấu giá trái phiếu; basis trade của quỹ phòng hộ; đọc báo cáo H.4.1; đô la ngoài nước Mỹ.
+Basis trade của quỹ phòng hộ (nối tiếp bài đấu giá và SOFR); đọc báo cáo H.4.1; đô la ngoài nước Mỹ.
 
 ## Cách dạy
 
