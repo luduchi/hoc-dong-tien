@@ -10,10 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/fetch_flow.py | tee theo-doi/data/log.txt
-      - run: |
-          curl -s https://markets.newyorkfed.org/api/pd/list/timeseries.json | python3 -c "import json,sys;d=json.load(sys.stdin)['pd']['timeseries'];[print(r['seriesbreak'],r['keyid'],r['description'][:110]) for r in d if 'POSGS' in r['keyid']]" >> theo-doi/data/log.txt || true
-          for q in TOT RP T_; do curl -s "https://data.financialresearch.gov/v1/metadata/search?query=MMF-MMF_$q*" | head -c 3000 >> theo-doi/data/log.txt; echo >> theo-doi/data/log.txt; done
+      - run: python3 scripts/fetch_flow.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
