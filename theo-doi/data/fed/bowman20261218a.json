@@ -1,0 +1,60 @@
+{
+"id": "bowman20261218a",
+"kind": "phat-bieu",
+"date": "2026-12-18",
+"title": "Bowman: lời khai mạc tại Little Rock về ngân hàng cộng đồng",
+"en": "Opening Remarks",
+"who": "Michelle W. Bowman, Phó Chủ tịch phụ trách giám sát",
+"note": "Little Rock, Arkansas",
+"url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+"added": "2026-12-24",
+"sum": [
+"Bài ngắn về ngân hàng cộng đồng, không nói về lãi suất.",
+"Fed cho biết tuần trước đã thông qua cập nhật quy định vốn cho ngân hàng mọi quy mô."
+],
+"q": "Quy định vốn nhẹ hơn hoặc sát rủi ro hơn có thể ảnh hưởng thế nào tới khả năng ngân hàng cho vay và làm trung gian repo?",
+"hint": [
+"Fed nói mục tiêu là khuyến khích ngân hàng cho vay doanh nghiệp và mua nhà.",
+"Bài không nhắc tới repo. Việc quy định vốn ảnh hưởng tới năng lực trung gian repo là suy luận, cần đọc thêm quy định cụ thể."
+],
+"parts": [
+{
+"t": "h",
+"x": "Điểm chính"
+},
+{
+"t": "tom",
+"x": "Bà khen kinh tế Arkansas và ngân hàng cộng đồng trong bang, rồi điểm lại những thay đổi về giám sát."
+},
+{
+"t": "s",
+"s": [
+[
+"Fed đang tập trung hoạt động kiểm tra vào những rủi ro trọng yếu có thể ảnh hưởng tới tình hình tài chính của ngân hàng, trong đó có rủi ro mạng.",
+"The Fed is focusing our examination practices on material risks that could impact a bank's financial condition, including cyber risks."
+],
+[
+"Chúng tôi đã cập nhật tỷ lệ đòn bẩy dành cho ngân hàng cộng đồng để cân bằng tốt hơn giữa chuẩn vốn vững chắc và sự linh hoạt giúp ngân hàng cộng đồng hỗ trợ tốt hơn cho cộng đồng của mình, gồm doanh nghiệp và khách hàng địa phương.",
+"We updated the community bank leverage ratio to strike a better balance between robust capital standards and flexibility for community banks to better support their communities—including local businesses and customers."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Tuần trước, ở bước cuối cùng của việc hiện đại hóa khuôn khổ vốn ngân hàng, các cơ quan quản lý ngân hàng liên bang đã thông qua những cập nhật đối với quy định vốn cho ngân hàng mọi quy mô.",
+"Last week, as a final step in modernizing the bank capital framework, the federal banking agencies approved updates to the capital regulations for banks of all sizes."
+],
+[
+"Các yêu cầu này nay dựa trên rủi ro và ghi nhận phù hợp rủi ro thực tế gắn với hoạt động ngân hàng truyền thống, đồng thời bảo đảm an toàn và lành mạnh.",
+"These requirements are now risk-based and appropriately recognize the actual risk associated with traditional banking activities while ensuring safety and soundness."
+],
+[
+"Chúng tôi hy vọng cách tiếp cận này sẽ khuyến khích ngân hàng cung cấp các dịch vụ hỗ trợ hoạt động kinh tế, gồm cho vay doanh nghiệp, cấp khoản vay mua nhà và quản lý khoản vay.",
+"We hope this approach will encourage banks to offer the services that support economic activity, including business lending, mortgage origination, and servicing."
+]
+]
+}
+]
+}

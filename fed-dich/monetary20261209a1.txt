@@ -1,0 +1,32 @@
+tieu_de: Ghi chú thực thi: Fed chỉnh các mức lãi ra sao
+ghi_chu: Kèm quyết định ngày 9/12/2026
+them: 2026-12-24
+tom_tat: IORB lên 4,15%, SRF lên 4,25%, ON RRP lên 4,00%, có hiệu lực từ 10/12/2026. // Mỗi đối tác được gửi ON RRP tối đa 160 tỷ USD một ngày. // Fed gia hạn toàn bộ trái phiếu Kho bạc đáo hạn, và đổi tiền gốc từ chứng khoán nhà ở sang T-bill.
+cau_hoi: Trong các dòng dưới đây, dòng nào làm đổi tổng năm ô tiền tại Fed, dòng nào chỉ đổi giá của tiền?
+goi_y: Đổi giá: IORB, SRF, ON RRP, lãi tín dụng sơ cấp và khung mục tiêu. // Có thể làm tổng tăng: câu cho phép mua thêm T-bill khi cần để giữ dự trữ dồi dào. // Giữ tổng gần như không đổi: gia hạn trái phiếu Kho bạc và tái đầu tư tiền gốc chứng khoán nhà ở vào T-bill. Đây không phải QT. // Vay SRF cũng làm tổng tăng, nhưng chỉ khi có người vay.
+---
+## Lãi trả cho dự trữ
+@4
+Fed đã đưa ra các quyết định sau để thực thi lập trường chính sách tiền tệ mà Ủy ban Thị trường Mở Liên bang công bố trong thông cáo ngày 9/12/2026:
+@5
+Hội đồng Thống đốc Fed nhất trí bỏ phiếu nâng lãi suất trả cho số dư dự trữ lên 4,15%, có hiệu lực từ ngày 10/12/2026.
+## Chỉ thị cho Bàn giao dịch New York
+@6
+Trong khuôn khổ quyết định chính sách, Ủy ban bỏ phiếu chỉ thị Bàn Thị trường Mở tại Fed New York thực hiện các giao dịch trong Tài khoản Thị trường Mở của Hệ thống theo chỉ thị chính sách trong nước dưới đây, cho đến khi có chỉ thị khác:
+@7
+“Có hiệu lực từ ngày 10/12/2026, Ủy ban Thị trường Mở Liên bang chỉ thị Bàn giao dịch:
+@8
+Tiến hành các nghiệp vụ thị trường mở khi cần để giữ lãi suất quỹ liên bang trong khung mục tiêu 4 đến 4,25%.
+@9
+Thực hiện nghiệp vụ repo qua đêm thường trực với lãi suất 4,25%.
+@10
+Thực hiện nghiệp vụ repo ngược qua đêm thường trực với lãi suất chào 4,0% và hạn mức 160 tỷ USD mỗi ngày cho một đối tác.
+@11
+Khi thích hợp, tăng lượng chứng khoán trong Tài khoản Thị trường Mở của Hệ thống bằng cách mua tín phiếu Kho bạc và, nếu cần, các chứng khoán Kho bạc khác có kỳ hạn còn lại từ 3 năm trở xuống, để duy trì mức dự trữ dồi dào.
+@12
+Gia hạn qua đấu giá toàn bộ tiền gốc thu về từ chứng khoán Kho bạc mà Fed nắm giữ.
+Tái đầu tư toàn bộ tiền gốc thu về từ chứng khoán của các cơ quan nhà ở mà Fed nắm giữ vào tín phiếu Kho bạc.”
+## Lãi cho vay trực tiếp
+@13
+Trong một hành động liên quan, Hội đồng Thống đốc nhất trí thông qua việc nâng lãi suất tín dụng sơ cấp thêm 0,25 điểm phần trăm, lên 4,25%, có hiệu lực từ ngày 10/12/2026.
+Khi thực hiện việc này, Hội đồng đã chấp thuận đề nghị áp dụng mức lãi đó của Hội đồng Quản trị các Ngân hàng Dự trữ Liên bang Boston, New York, Philadelphia, Cleveland, Richmond, Atlanta, Chicago, St. Louis, Kansas City, Dallas và San Francisco.

@@ -1,0 +1,92 @@
+[
+{
+"id": "bowman20261218a",
+"kind": "phat-bieu",
+"date": "2026-12-18",
+"title": "Bowman: lời khai mạc tại Little Rock về ngân hàng cộng đồng",
+"who": "Michelle W. Bowman, Phó Chủ tịch phụ trách giám sát",
+"note": "Little Rock, Arkansas",
+"added": "2026-12-24",
+"lead": "Bài ngắn về ngân hàng cộng đồng, không nói về lãi suất."
+},
+{
+"id": "bowman20261216a",
+"kind": "phat-bieu",
+"date": "2026-12-16",
+"title": "Bowman: những dòng chảy ngược trong kinh tế Mỹ và triển vọng lãi suất",
+"who": "Michelle W. Bowman, Phó Chủ tịch phụ trách giám sát",
+"note": "Hội nghị CEO Yale, New York",
+"added": "2026-12-24",
+"lead": "Bà ủng hộ lần nâng lãi tuần trước, vì lạm phát cao và dai dẳng hơn bà dự kiến."
+},
+{
+"id": "bowman20261215a",
+"kind": "phat-bieu",
+"date": "2026-12-15",
+"title": "Bowman: hiện đại hóa quy định và giám sát tài chính",
+"who": "Michelle W. Bowman, Phó Chủ tịch phụ trách giám sát",
+"note": "Sự kiện trực tuyến của Hội đồng Ổn định Tài chính (FSB)",
+"added": "2026-12-24",
+"lead": "Bài về nguyên tắc giám sát tài chính quốc tế, không nói về lãi suất."
+},
+{
+"id": "cook20261211a",
+"kind": "phat-bieu",
+"date": "2026-12-11",
+"title": "Cook: Fed cải tiến cách phân tích ổn định tài chính",
+"who": "Lisa D. Cook, Thống đốc",
+"note": "Hiệp hội Kinh tế Kinh doanh New York",
+"added": "2026-12-24",
+"lead": "Bà đánh giá hệ thống tài chính vẫn vững, dù đang trong giai đoạn biến động cao."
+},
+{
+"id": "fomcprojtabl20261209",
+"kind": "du-phong",
+"date": "2026-12-09",
+"title": "Dự phóng tháng 12: lãi suất 2027 cao hơn hẳn",
+"who": "",
+"note": "Họp ngày 8–9/12/2026",
+"added": "2026-12-24",
+"lead": "Mức giữa của dự phóng lãi suất cuối 2027 là 4,6%, tăng từ 4,1% hồi tháng 9."
+},
+{
+"id": "monetary20261209a",
+"kind": "thong-cao",
+"date": "2026-12-09",
+"title": "Fed nâng lãi suất lên 4,00–4,25%",
+"who": "",
+"note": "Họp ngày 8–9/12/2026",
+"added": "2026-12-24",
+"lead": "Fed nâng khung lãi suất thêm 0,25 điểm %, lên 4,00–4,25%, với tỷ lệ phiếu 12–0."
+},
+{
+"id": "monetary20261209a1",
+"kind": "thuc-thi",
+"date": "2026-12-09",
+"title": "Ghi chú thực thi: Fed chỉnh các mức lãi ra sao",
+"who": "",
+"note": "Kèm quyết định ngày 9/12/2026",
+"added": "2026-12-24",
+"lead": "IORB lên 4,15%, SRF lên 4,25%, ON RRP lên 4,00%, có hiệu lực từ 10/12/2026."
+},
+{
+"id": "fomcminutes20261028",
+"kind": "bien-ban",
+"date": "2026-10-28",
+"title": "Biên bản họp tháng 10/2026: giữ lãi, nhưng nghiêng về nâng",
+"who": "",
+"note": "Họp 27–28/10/2026, công bố 18/11/2026",
+"added": "2026-12-24",
+"lead": "Phần lớn người tham dự ủng hộ giữ lãi 3,75–4,00%, một số người muốn nâng ngay. Phiếu là 10–2."
+},
+{
+"id": "fomcminutes20260617",
+"kind": "bien-ban",
+"date": "2026-06-17",
+"title": "Biên bản họp tháng 6/2026: tất cả giữ lãi, vài người thấy lý do để nâng",
+"who": "",
+"note": "Họp 16–17/6/2026, công bố 8/7/2026",
+"added": "2026-12-24",
+"lead": "Tất cả người tham dự ủng hộ giữ lãi 3,50–3,75%."
+}
+]

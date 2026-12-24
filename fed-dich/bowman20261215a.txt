@@ -1,0 +1,20 @@
+tieu_de: Bowman: hiện đại hóa quy định và giám sát tài chính
+nguoi: Michelle W. Bowman, Phó Chủ tịch phụ trách giám sát
+ghi_chu: Sự kiện trực tuyến của Hội đồng Ổn định Tài chính (FSB)
+them: 2026-12-24
+tom_tat: Bài về nguyên tắc giám sát tài chính quốc tế, không nói về lãi suất. // Bốn ý chính: tập trung rủi ro trọng yếu, quản lý tương xứng với quy mô, nhìn về phía trước, minh bạch khi làm chính sách.
+cau_hoi: Vì sao cùng một bộ quy định không phù hợp cho cả ngân hàng lớn và ngân hàng nhỏ?
+goi_y: Bà nói các tổ chức khác nhau về quy mô, độ phức tạp và rủi ro. // Quản lý tương xứng không có nghĩa là giám sát yếu hơn. // Bài này chỉ là phần giới thiệu, chưa phải quy định mới.
+---
+## Điểm chính
+@19 ^In the FSB's work
+Trong công việc của FSB, hiện đại hóa là việc bảo đảm các khuôn khổ quy định và giám sát theo kịp những phát triển của hệ thống tài chính.
+Đó là việc làm cho các khuôn khổ hiệu lực hơn, hiệu quả hơn, tập trung vào rủi ro hơn và nhìn về phía trước hơn.
+Điều này cần thiết vì hệ thống tài chính luôn vận động, và thị trường, sản phẩm, công nghệ, mô hình kinh doanh tài chính đều thay đổi.
+Rủi ro cũng vậy.
+Nếu không xem lại cái gì hiệu quả, cái gì không, và hiện đại hóa để thích ứng với thay đổi, hệ thống tài chính của chúng ta sẽ kém hiệu quả hơn và kém khả năng hỗ trợ tăng trưởng kinh tế bền vững trong khi vẫn giữ được an toàn, lành mạnh và ổn định tài chính.
+@26
+Tính tương xứng và may đo không có nghĩa là giám sát hay quy định yếu hơn.
+Giám sát và quy định được may đo phù hợp sẽ tính tới rủi ro do từng tổ chức cụ thể gây ra.
+Theo báo cáo tham vấn của FSB, khi may đo giám sát và quy định, các cơ quan tài chính xem xét nhiều yếu tố, gồm tác động có thể có đối với sân chơi bình đẳng, việc lách khe hở quy định, và hệ quả về nguồn lực.
+~ Thời gian lấy ý kiến kết thúc ngày 8/1. FSB dự kiến hoàn thiện các nguyên tắc trong năm tới.

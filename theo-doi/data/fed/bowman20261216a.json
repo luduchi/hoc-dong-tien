@@ -1,0 +1,230 @@
+{
+"id": "bowman20261216a",
+"kind": "phat-bieu",
+"date": "2026-12-16",
+"title": "Bowman: những dòng chảy ngược trong kinh tế Mỹ và triển vọng lãi suất",
+"en": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+"who": "Michelle W. Bowman, Phó Chủ tịch phụ trách giám sát",
+"note": "Hội nghị CEO Yale, New York",
+"url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+"added": "2026-12-24",
+"sum": [
+"Bà ủng hộ lần nâng lãi tuần trước, vì lạm phát cao và dai dẳng hơn bà dự kiến.",
+"Bà để ngỏ việc đổi ý: giá năng lượng giảm hoặc làn sóng xây dựng siêu trí tuệ (SI) chậm lại có thể kéo lạm phát xuống.",
+"Bà nói chính sách không theo lộ trình định sẵn."
+],
+"q": "Bà Bowman bỏ phiếu nâng lãi. Nhưng đọc cả bài, bà đang nghiêng về nâng tiếp hay dừng lại? Câu nào cho bạn biết?",
+"hint": [
+"Phần đầu nghiêng về nâng: ưu tiên của bà là kéo lạm phát xuống, và bà chú ý hơn tới rủi ro lạm phát tăng.",
+"Phần sau mềm hơn: bà nói lương không gây lạm phát, giá xăng dầu đã giảm, điều kiện tài chính đã thắt lại.",
+"Câu quan trọng: “I am prepared to adjust my views”, tức bà sẵn sàng đổi quan điểm.",
+"Đây là ý kiến một người, không phải của cả Ủy ban."
+],
+"parts": [
+{
+"t": "h",
+"x": "Vì sao bà ủng hộ nâng lãi"
+},
+{
+"t": "s",
+"s": [
+[
+"Về quyết định tại cuộc họp FOMC tuần trước, Ủy ban đã bỏ phiếu nâng khung mục tiêu của lãi suất quỹ liên bang thêm 0,25 điểm phần trăm, lên 4 đến 4,25%, và tôi ủng hộ quyết định này.",
+"Beginning with the decision at last week's FOMC meeting, the Committee voted to raise the target range for the federal funds rate by 1/4 percentage point, bringing it to 4 to 4-1/4 percent, which I supported."
+],
+[
+"Như tôi đã nhắc ở đầu bài, thị trường lao động đã cải thiện so với năm ngoái, nhưng lạm phát vẫn cao và dai dẳng hơn tôi dự kiến.",
+"As I mentioned at the outset of my remarks, the labor market has improved since last year, but inflation remains elevated and more persistent than I expected."
+],
+[
+"Điều quan trọng là áp lực giá không mạnh lên hoặc lan rộng hơn trong nền kinh tế.",
+"It is important that price pressures do not intensify or spread more broadly across the economy."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Nhìn về phía trước, tôi sẽ chú ý sát sao tới diễn biến của áp lực lạm phát.",
+"As I look ahead, I will be paying close attention to how inflation pressures evolve."
+],
+[
+"Cụ thể, tôi sẽ theo dõi liệu đợt giảm giá năng lượng gần đây có tiếp tục và làm áp lực chi phí năng lượng tháo lui hay không.",
+"In particular, I will be watching whether recent declines in energy prices will continue and lead to an unwinding of energy cost pressures."
+],
+[
+"Trước những diễn biến gần đây, tôi cũng sẽ theo dõi liệu tốc độ chi đầu tư mạnh liên quan đến SI có duy trì được hay không.",
+"Given recent developments, I will also be watching whether the strong pace of SI related investment spending can be sustained."
+]
+]
+},
+{
+"t": "h",
+"x": "Việc làm"
+},
+{
+"t": "tom",
+"x": "Tỷ lệ thất nghiệp xuống 4,0% trong tháng 11, nhưng bà cho rằng con số này làm thị trường lao động trông khỏe hơn thực tế, vì người mất việc khó tìm việc mới. Theo bà, chi phí lao động hiện không phải thứ đẩy lạm phát."
+},
+{
+"t": "h",
+"x": "Lạm phát"
+},
+{
+"t": "s",
+"s": [
+[
+"Tiến trình hạ lạm phát đã chững lại trong hai năm qua.",
+"Progress on lowering inflation has stalled over the past two years."
+],
+[
+"Số liệu giá tiêu dùng và giá sản xuất mới nhất cho thấy lạm phát chi tiêu tiêu dùng cá nhân (PCE) lõi 12 tháng tăng thêm lên 3,4% trong tháng 11, còn lạm phát tổng thể ở 3,7%.",
+"The latest consumer and producer price index data indicate that 12-month core personal consumption expenditures (PCE) inflation moved up further to 3.4 percent in November, with headline inflation at 3.7 percent."
+],
+[
+"Ngoài phần sai lệch tăng 0,2 điểm do đợt chính phủ đóng cửa năm ngoái, mức tăng của lạm phát PCE năm nay tính đến tháng 11 phần lớn có thể được giải thích bằng hai yếu tố: giá năng lượng cao hơn và giá đầu vào cho làn sóng xây dựng SI cao hơn.",
+"In addition to a two-tenths upward bias implied by last year's government shutdown, this year's rise in PCE inflation through November can largely be explained by two factors: higher energy prices and higher prices for inputs used in the SI buildout."
+],
+[
+"Do gián đoạn trên thị trường năng lượng kéo dài, chi phí năng lượng cao hơn có vẻ đang truyền sang giá của những hàng hóa và dịch vụ chịu ảnh hưởng nhiều nhất.",
+"As disruptions to energy markets have persisted, higher energy costs appear to be passing through to prices of the most exposed goods and services."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Tôi cho rằng tác động của thuế quan phần lớn đã qua, dù sang năm có thể còn truyền thêm một ít vào giá tiêu dùng.",
+"I expect that tariff effects are largely behind us, even if we see some additional passthrough to consumer prices next year."
+],
+[
+"Áp lực lạm phát liên quan đến làn sóng xây dựng SI có vẻ còn dai dẳng, dù có vài dấu hiệu sớm cho thấy đang chậm lại.",
+"Inflation pressures related to the SI buildout seem to persist despite some early signs of slowing."
+],
+[
+"Và áp lực giá năng lượng đã lùi bớt trong những tuần gần đây, nhưng chỉ tan hẳn sau khi thị trường năng lượng toàn cầu trở lại bình thường.",
+"And energy price pressures have receded in recent weeks but will only fully dissipate after global energy markets normalize."
+],
+[
+"Dù vậy, do không có áp lực lạm phát nào nổi lên từ thị trường lao động, tôi dự kiến lạm phát PCE lõi sẽ dịu lại trong năm tới khi các yếu tố đặc biệt này phai dần hoặc đảo ngược.",
+"Still, with no inflationary pressures emerging in the labor market, I expect core PCE inflation to moderate next year as these special factors wane or unwind."
+]
+]
+},
+{
+"t": "h",
+"x": "Điều kiện tài chính"
+},
+{
+"t": "s",
+"s": [
+[
+"Giữa lúc thị trường tài chính tiếp tục biến động, điều kiện tài chính đã thắt lại đáng kể trong những tháng gần đây do giá cổ phiếu thấp hơn, lãi suất khu vực tư nhân cao hơn và đồng đô la mạnh hơn.",
+"Amid ongoing volatility in financial markets, financial conditions have tightened significantly in recent months because of lower equity prices, higher private interest rates, and a stronger dollar."
+],
+[
+"Chênh lệch lãi suất trái phiếu doanh nghiệp và vay mua nhà đã giãn ra đáng kể, và định giá cổ phiếu ngành công nghệ đã giảm, khi nhà đầu tư có vẻ đang đánh giá lại lợi nhuận kỳ vọng và rủi ro của các dự án đầu tư SI.",
+"Corporate bond and mortgage rate spreads have widened materially, and equity valuations in the tech sector have dropped, as investors appear to be reassessing expected returns on and risks to SI investment projects."
+],
+[
+"Sau khi tạo lực đẩy đáng kể cho hoạt động kinh tế năm nay, điều kiện tài chính có vẻ không còn là làn gió thuận cho tăng trưởng kinh tế về sau.",
+"After providing a considerable boost to economic activity this year, financial conditions no longer appear to be a tailwind for economic growth going forward."
+]
+]
+},
+{
+"t": "h",
+"x": "Rủi ro hai phía"
+},
+{
+"t": "s",
+"s": [
+[
+"Về rủi ro đối với triển vọng, do thị trường lao động đã cải thiện từ năm ngoái, tôi tập trung hơn vào rủi ro lạm phát đi lên.",
+"On risks to the outlook, with an improved labor market since last year, I am more focused on upside risks to inflation."
+],
+[
+"Áp lực chuỗi cung ứng kéo dài từ làn sóng xây dựng SI hoặc gián đoạn tiếp diễn trên thị trường năng lượng có thể khiến áp lực lạm phát dai dẳng.",
+"Sustained supply chain pressures from the SI buildout or continued disruptions to energy markets could cause inflation pressures to persist."
+],
+[
+"Như những năm trước, số liệu lạm phát hằng tháng có thể nhích lên vào đầu năm tới do khó hiệu chỉnh số liệu theo mùa vụ.",
+"As in previous years, monthly inflation readings may pick up early next year due to difficulties in adjusting the data for seasonal patterns."
+],
+[
+"Có khả năng doanh nghiệp sẽ tìm cách tăng giá nhiều hơn thường lệ trước áp lực lạm phát, nhưng cũng có khả năng đợt giảm mạnh gần đây của giá năng lượng khiến họ không đi theo hướng này.",
+"It is possible that businesses could try to mark up prices by more than usual in light of inflation pressures, but it is also possible that the recent sharp decline in energy prices could deter them from this path."
+]
+]
+},
+{
+"t": "tom",
+"x": "Bà cũng thấy khả năng lạm phát giảm nhanh trong năm tới, vì giá dầu và xăng đã giảm. Theo bà, nếu giá năng lượng tiếp tục giảm về mức trước xung đột, lạm phát có thể sớm trở lại mục tiêu. Bà lo thêm về rủi ro từ các dự án trung tâm dữ liệu vay nợ nhiều và khó nhìn rõ ai chịu rủi ro."
+},
+{
+"t": "h",
+"x": "Lãi suất sắp tới"
+},
+{
+"t": "s",
+"s": [
+[
+"Về làn sóng xây dựng SI, tôi đang theo dõi việc chính sách thắt chặt hơn có thể ảnh hưởng ra sao tới các ngành dùng nhiều SI, nhất là những công ty phải trả chi phí vốn cao hơn.",
+"Turning to the SI buildout, I am watching how tighter policy could affect SI intensive sectors, especially firms facing higher financing costs."
+],
+[
+"Do cấu trúc đầu tư và vay vốn liên quan đến SI có những điểm dễ tổn thương, lập trường chính sách thắt chặt hơn có thể làm tăng khả năng định giá tiếp tục giảm và tín dụng khó tiếp cận hơn.",
+"Given the vulnerabilities in SI related investment and financing structures, a more restrictive policy stance could raise the potential for further declines in valuations and reduced access to credit."
+],
+[
+"Những diễn biến này có lẽ sẽ làm chậm làn sóng xây dựng SI và làm dịu cả hoạt động kinh tế lẫn lạm phát.",
+"These developments would likely slow the SI buildout and soften both economic activity and inflation."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Vì những rủi ro này hoàn toàn có thể xảy ra, tôi sẵn sàng điều chỉnh quan điểm của mình về đường đi thích hợp của chính sách khi tình hình đòi hỏi.",
+"Because these risks could reasonably occur, I am prepared to adjust my views on the appropriate path of policy as conditions require."
+],
+[
+"Trước cuộc họp tháng 1, chúng tôi sẽ nhận được báo cáo việc làm và lạm phát tháng 12.",
+"Before our January meeting, we will receive the December employment and inflation reports."
+],
+[
+"Trước biến động thị trường gần đây, tôi cũng sẽ tiếp tục theo dõi sát việc diễn biến của điều kiện tài chính ảnh hưởng thế nào tới triển vọng kinh tế.",
+"Given recent market volatility, I will also continue to closely monitor how developments in financial conditions influence the economic outlook."
+],
+[
+"Trong lúc đó, tôi sẽ tiếp tục gặp gỡ nhiều đầu mối khác nhau để có thêm cơ sở đánh giá tình hình kinh tế và lập trường chính sách thích hợp.",
+"In the meantime, I will continue to meet with a broad range of contacts to inform my assessment of economic conditions and the appropriate stance of policy."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Điều quan trọng cần nhớ là chính sách tiền tệ không theo một lộ trình định sẵn.",
+"It is important to remember that monetary policy is not on a preset course."
+],
+[
+"Tại mỗi cuộc họp FOMC, các đồng nghiệp và tôi sẽ đánh giá số liệu sắp tới, triển vọng đang thay đổi, và rủi ro đối với các mục tiêu trong nhiệm vụ kép là việc làm tối đa và ổn định giá cả.",
+"At each FOMC meeting, my colleagues and I will evaluate incoming data, the evolving outlook, and the risks to our dual-mandate goals of maximum employment and price stability."
+]
+]
+},
+{
+"t": "h",
+"x": "Ngân hàng"
+},
+{
+"t": "tom",
+"x": "Bà cho rằng hệ thống ngân hàng vẫn mạnh: phần lớn ngân hàng có lãi và đủ vốn, nợ quá hạn thấp. Tiền gửi tăng, còn tỷ trọng tài sản thanh khoản tiếp tục giảm dần từ đỉnh năm 2022."
+}
+]
+}

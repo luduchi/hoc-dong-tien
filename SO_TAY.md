@@ -85,11 +85,17 @@ Dùng `**chữ**` để in đậm. Ảnh đặt trong `content/anh/`, khai báo 
 
 App riêng nằm trong `theo-doi/`, link https://luduchi.github.io/hoc-dong-tien/theo-doi/
 
-- Bốn mục: 5 ô tiền, Sơ đồ tầng, Lãi suất, Thực hành.
+- Năm mục: 5 ô tiền, Sơ đồ tầng, Lãi suất, Thực hành, Fed Phát Biểu.
 - Số liệu: `scripts/fetch_flow.py` ghi vào `theo-doi/data/flow.json`, từ 1/6/2022, chạy cùng lịch với app học. Không sửa tay file này.
 - Năm ô dùng **số ngày thứ Tư** (H.4.1), nên cộng lại đúng bằng tổng tài sản Fed. Ô Khác là phép trừ. Đừng trộn với số bình quân tuần trong `data/market.json`.
 - Mũi tên giữa các ô là cách ghép theo tỷ lệ, chỉ là suy luận.
 - Lời giải thích và tình huống nằm trong `theo-doi/noi-dung.js`. Tình huống mới thêm vào **cuối** `CASE`, vì tiến độ lưu theo thứ tự.
+
+### Mục Fed Phát Biểu
+
+- `scripts/fetch_fed.py` tải nguyên văn từ trang chủ Fed vào `fed-goc/` mỗi khi GitHub chạy. Bản dịch viết trong `fed-dich/`, rồi `scripts/fed.py dung` ghép thành file cho app.
+- Cách dịch và bảng từ chỉ số người: đọc `fed-dich/HUONG_DAN.md` trước khi dịch.
+- Claude kiểm tra và dịch bài mới mỗi sáng theo lịch, chỉ báo khi có bài mới. Phạm vi: họp FOMC, chính sách tiền tệ, mọi bài phát biểu và điều trần. Không lấy tin xử phạt và quy định ngân hàng.
 
 ## Lưu ý
 

@@ -1,0 +1,70 @@
+tieu_de: Biên bản họp tháng 10/2026: giữ lãi, nhưng nghiêng về nâng
+ghi_chu: Họp 27–28/10/2026, công bố 18/11/2026
+them: 2026-12-24
+tom_tat: Phần lớn người tham dự ủng hộ giữ lãi 3,75–4,00%, một số người muốn nâng ngay. Phiếu là 10–2. // Gần như tất cả cho rằng sắp tới có lẽ cần nâng tiếp. // Về thanh khoản, dự trữ vẫn được coi là dồi dào và Fed giữ mức mua quản lý dự trữ bằng 0.
+cau_hoi: Nếu chỉ đọc biên bản này, bạn đoán cuộc họp tháng 12 sẽ ra sao? Từ chỉ số người nào làm bạn tin nhất?
+goi_y: Từ mạnh nhất là “almost all participants”: gần như tất cả cho rằng nâng tiếp có lẽ là thích hợp. // Nhóm muốn nâng ngay là “some”, đông hơn “several” và “a few” theo bảng từ vựng. // Trong nhóm ủng hộ giữ, “a few” nói đây là quyết định sát nút, và “some” thấy thị trường đang chờ nâng vào tháng 12 là hợp lý. // Thực tế ngày 9/12, Fed nâng 0,25 điểm % với phiếu 12–0.
+---
+## Thị trường tiền tệ và dự trữ
+@18
+Tiếp đó, người quản lý chuyển sang thị trường tiền tệ.
+Điều kiện thị trường tiền tệ vẫn ổn định trong kỳ, với lãi suất quỹ liên bang hiệu dụng giữ ở mức thấp hơn lãi trả cho dự trữ (IORB) 2 điểm cơ bản, và lãi repo bình quân cũng thấp hơn IORB một chút.
+Ngày nộp thuế doanh nghiệp tháng 9 và ngày cuối quý tháng 9 trôi qua êm ả.
+@19
+Người quản lý nhận định mức dự trữ có vẻ vẫn nằm trong vùng phù hợp với nguồn cung dồi dào.
+Do điều kiện thị trường tiền tệ trật tự và kỳ vọng rằng triển vọng dự trữ trong ngắn hạn sẽ nhìn chung giống các điều kiện quan sát được gần đây, Bàn giao dịch quyết định giữ lượng mua để quản lý dự trữ (RMP) bằng không trong kỳ mua hiện tại.
+Người quản lý lưu ý rằng tốc độ RMP không theo lộ trình định sẵn, và Bàn giao dịch sẽ tiếp tục quyết định từng tháng để theo đuổi mục tiêu giữ số dư dự trữ trong vùng dồi dào.
+Người quản lý cũng lưu ý rằng, theo Khảo sát Giám đốc Tài chính Cấp cao mới nhất, nhu cầu dự trữ có vẻ không thay đổi nhiều gần đây, dù đã tăng theo thời gian, nhất là sau giai đoạn căng thẳng ngân hàng tháng 3/2023.
+## Lạm phát hiện tại
+@37 ^Participants acknowledged
+Những người tham dự thừa nhận lạm phát vẫn ở mức cao.
+[[Dăm người tham dự|Several participants]] lưu ý rằng đợt điều chỉnh hằng năm của tài khoản quốc gia đã làm giảm con số lạm phát đo được của năm nay, dù [[một hai người|a couple]] nhấn mạnh rằng đợt điều chỉnh này không cho thấy triển vọng lạm phát cơ bản được cải thiện.
+[[Dăm người tham dự|Several participants]] nhận thấy tác động của thuế quan lên giá có vẻ đang giảm dần; tuy nhiên, [[phần lớn|most]] nhận xét rằng áp lực lạm phát trong nền kinh tế có tính lan rộng.
+[[Đại đa số|The vast majority]] lưu ý rằng giá năng lượng cao tiếp tục góp phần vào áp lực lạm phát hiện nay.
+[[Nhiều người tham dự|Many participants]] nhận thấy nhu cầu đối với các sản phẩm gắn với làn sóng xây dựng AI tiếp tục gây căng thẳng nguồn cung và đẩy giá hàng tiêu dùng liên quan đến công nghệ, và [[dăm người|several]] cho rằng áp lực giá ngày càng lan ra ngoài các ngành chịu ảnh hưởng trực tiếp từ việc xây trung tâm dữ liệu.
+[[Không ít người tham dự|A number of participants]] cũng chỉ ra lạm phát cao ở nhóm dịch vụ lõi ngoài nhà ở tính theo giá thị trường, và các thước đo lạm phát cơ bản vẫn trên 2%.
+## Kỳ vọng lạm phát
+@38
+Những người tham dự đánh giá kỳ vọng lạm phát trung và dài hạn vẫn phù hợp với mục tiêu 2% của Ủy ban.
+Tuy nhiên, [[vài người|A few]] lưu ý rằng các thước đo kỳ vọng lạm phát ngắn hạn dựa trên thị trường và khảo sát đã tăng, hoặc cảnh báo rằng các thước đo dựa trên thị trường, vốn suy ra từ giá của chứng khoán gắn với CPI, có thể khó diễn giải trong hoàn cảnh hiện nay, khi lạm phát CPI và PCE chênh nhau bất thường.
+[[Một số người tham dự|Some participants]] lo ngại rằng áp lực giá lan rộng hơn, trong bối cảnh lạm phát đã cao hơn mục tiêu suốt thời gian dài, có thể làm tăng nguy cơ lạm phát cao ăn sâu vào kỳ vọng của hộ gia đình và doanh nghiệp.
+## Lạm phát sắp tới
+@39
+[[Phần lớn người tham dự|Most participants]] dự kiến lạm phát vẫn cao trong ngắn hạn nhưng sẽ giảm dần về 2%, phản ánh tác động giá của thuế quan phai dần, mức đóng góp của giá năng lượng giảm, và áp lực gắn với làn sóng xây dựng AI dịu lại.
+[[Đại đa số|The vast majority]] thấy rủi ro nghiêng về phía lạm phát cao hơn dự kiến, viện dẫn giá năng lượng cao hơn và nguồn cung nhiên liệu tinh chế tiếp tục bị hạn chế.
+[[Nhiều người tham dự|Many participants]] coi làn sóng xây dựng AI là một nguồn rủi ro lạm phát đáng kể.
+[[Một số người|Some]] cho rằng làn sóng đầu tư hiện nay có thể đẩy tổng cầu lên cao hơn so với cung, nếu năng lực sản xuất mở rộng chậm hơn dự kiến.
+[[Quá nửa|A majority]] lưu ý khả năng chi phí cao hơn sẽ được chuyển sang giá bán cho người tiêu dùng và doanh nghiệp một cách rộng hơn và dai dẳng hơn.
+Tuy nhiên, [[vài người|A few]] nhận thấy áp lực giá có thể giảm khi năng lực sản xuất và năng suất tăng lên.
+[[Không ít người tham dự|A number of participants]] nhận xét rằng việc soi xét kỹ hơn lợi nhuận và nguồn vốn của ngành này có thể làm chi tiêu liên quan đến AI chậm lại, qua đó có xu hướng giảm áp lực lạm phát.
+## Việc làm, tài chính và tăng trưởng
+~ Những người tham dự coi thị trường lao động ổn định và gần mức việc làm tối đa. Quá nửa thấy điều kiện tài chính đã thắt lại từ sau cuộc họp tháng 9, do lãi vay mua nhà cao hơn và doanh nghiệp rủi ro phải trả thêm lãi. Nhìn chung họ thấy kinh tế vẫn mở rộng mạnh nhưng không đều: AI, sản xuất và trung tâm dữ liệu mạnh, nhà ở yếu.
+## Bàn về lãi suất: nhóm ủng hộ giữ
+@45
+Khi xem xét chính sách tiền tệ tại cuộc họp này, [[phần lớn người tham dự|most participants]] ủng hộ giữ nguyên khung mục tiêu của lãi suất quỹ liên bang.
+[[Nhiều người trong số này|Many of these participants]] nêu lợi ích của việc tích lũy thêm thông tin, giúp xác định lập trường chính sách thích hợp để bảo đảm lạm phát trở lại mục tiêu 2% của Ủy ban một cách kịp thời.
+Những người này viện dẫn nhu cầu đánh giá độ bền của nhu cầu đầu tư liên quan đến AI, diễn biến của điều kiện vay vốn, mức độ truyền dẫn của lần nâng lãi tháng 9 vào nền kinh tế, hoặc các diễn biến địa chính trị.
+[[Một hai người tham dự|A couple of participants]] lưu ý rằng ở thời điểm hiện nay, cách tiếp cận từ từ khi thắt chặt chính sách sẽ cho doanh nghiệp và hộ gia đình thời gian để thích nghi với lãi suất cao hơn.
+[[Dăm người tham dự|Several participants]] nhấn mạnh rằng nên đánh giá lập trường chính sách tiền tệ và tác động của nó theo cả đường đi của lãi suất quỹ liên bang qua thời gian, thay vì theo hành động ở từng cuộc họp.
+[[Một số người tham dự|Some participants]] nhận thấy kỳ vọng của thị trường về các bước thắt chặt vào tháng 12 và năm sau nhìn chung khớp với đánh giá của họ về đường đi thích hợp của lãi suất, và [[dăm người|several]] cho rằng sự ăn khớp này làm giảm rủi ro của việc giữ nguyên khung mục tiêu tại cuộc họp này.
+[[Vài người tham dự|A few participants]], dù ủng hộ giữ nguyên khung mục tiêu hiện tại, cho biết họ coi đây là một quyết định sát nút.
+[[Nhiều người tham dự|Many participants]] nhấn mạnh tầm quan trọng của việc truyền đạt rõ rằng quyết định giữ nguyên khung mục tiêu không phản ánh sự suy yếu trong cam kết của Ủy ban về việc đưa lạm phát trở lại 2% một cách kịp thời.
+## Bàn về lãi suất: nhóm muốn nâng ngay
+@46
+[[Một số người tham dự|Some participants]] muốn nâng khung mục tiêu 25 điểm cơ bản ngay tại cuộc họp này, nhấn mạnh rằng lạm phát vẫn quá cao và họ thấy ít dấu hiệu lạm phát dịu đi.
+Họ cho rằng lập trường chính sách hiện tại chưa đủ thắt chặt, và [[vài người trong số họ|a few of them]] cảnh báo rằng trì hoãn thêm có nguy cơ để lạm phát cao ăn sâu, hoặc buộc phải thắt chặt mạnh hơn và gây xáo trộn hơn về sau.
+[[Vài người tham dự|A few participants]] nhận thấy trong những tuần tới chỉ có thêm một lượng số liệu hạn chế, bất định địa chính trị khó được giải quyết đáng kể trong tương lai gần, hoặc báo cáo lạm phát kế tiếp nhiều khả năng sẽ bất lợi.
+[[Vài người tham dự|A few participants]] thuộc nhóm muốn nâng khung mục tiêu cho biết họ đã có thể ủng hộ giữ nguyên lãi suất, với điều kiện thị trường hiểu rõ rằng nhiều khả năng sẽ thắt chặt thêm.
+## Sắp tới sẽ thế nào
+@47
+Về triển vọng chính sách tiền tệ trong những tháng tới, [[gần như tất cả người tham dự|almost all participants]] cho rằng, theo kịch bản cơ sở của họ về lạm phát và thị trường lao động, việc nâng thêm khung mục tiêu của lãi suất quỹ liên bang, nhìn chung phù hợp với Bản tóm tắt Dự phóng Kinh tế tháng 9, có lẽ sẽ là thích hợp để bảo đảm lạm phát trở lại mục tiêu 2% một cách kịp thời.
+[[Một hai người tham dự|A couple of participants]] lưu ý rằng mức nâng hơn 25 điểm cơ bản có thể đáng được xem xét tại cuộc họp tới nếu số liệu lạm phát sắp công bố bất lợi.
+[[Vài người tham dự|A few participants]] nhận thấy lạm phát có thể dai dẳng hơn dự kiến, và trong trường hợp đó có thể cần chuyển sang lập trường chính sách thắt chặt hơn.
+Những người tham dự nhận xét rằng các quyết định chính sách trong tương lai sẽ phụ thuộc vào số liệu sắp tới, triển vọng đang thay đổi và cán cân rủi ro.
+## Bỏ phiếu
+@48 ^In support
+Nhằm thực hiện các mục tiêu trong nhiệm vụ kép của Ủy ban, [[10 thành viên|10 members]] đồng ý giữ khung mục tiêu của lãi suất quỹ liên bang ở 3,75 đến 4%, và tái khẳng định chính sách duy trì dự trữ dồi dào trong hệ thống ngân hàng của FOMC.
+Các thành viên đồng ý rằng tỷ lệ thất nghiệp hầu như không đổi và hoạt động kinh tế đang mở rộng mạnh nhờ chi tiêu trong nước vững, trong khi lạm phát vẫn cao so với mục tiêu 2% của Ủy ban.
+Các thành viên lưu ý rằng việc tích lũy thêm thông tin sẽ giúp Ủy ban xác định lập trường chính sách thích hợp để bảo đảm lạm phát trở lại mục tiêu 2% của Ủy ban một cách kịp thời.
+Ủy ban nhấn mạnh quyết tâm đạt các mục tiêu trong nhiệm vụ kép bằng cách nêu trong thông cáo sau họp rằng Ủy ban “sẽ mang lại ổn định giá cả”.
+[[Hai thành viên|Two members]] bỏ phiếu chống quyết định giữ nguyên khung mục tiêu của lãi suất quỹ liên bang, vì muốn nâng khung mục tiêu 25 điểm cơ bản tại cuộc họp này.

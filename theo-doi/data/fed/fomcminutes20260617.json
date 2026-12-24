@@ -1,0 +1,294 @@
+{
+"id": "fomcminutes20260617",
+"kind": "bien-ban",
+"date": "2026-06-17",
+"title": "Biên bản họp tháng 6/2026: tất cả giữ lãi, vài người thấy lý do để nâng",
+"en": "Minutes of the Federal Open Market Committee",
+"who": "",
+"note": "Họp 16–17/6/2026, công bố 8/7/2026",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm",
+"added": "2026-12-24",
+"sum": [
+"Tất cả người tham dự ủng hộ giữ lãi 3,50–3,75%.",
+"Vài người nói đã có lý do để nâng lãi. Dăm người cho rằng lãi lúc đó chưa đủ cao để kìm kinh tế.",
+"Phần lớn không muốn nhắc lại câu chữ gợi ý rằng Fed nghiêng về hạ lãi."
+],
+"q": "Tất cả giữ lãi. Vài người thấy lý do để nâng. Dăm người thấy lãi chưa kìm được kinh tế. Vậy Fed đang nghiêng về phía nào, và nghiêng mạnh hay nhẹ?",
+"hint": [
+"Hành động là giữ, và “all” cho thấy không ai phản đối ở cuộc họp này.",
+"Hướng nghiêng là về phía nâng: có “a few” nói tới nâng, còn “a few” khác chỉ thấy lãi hơi thắt chặt. Đoạn quyết định không nhắc ai đòi hạ lãi.",
+"Nhưng nghiêng còn nhẹ: “a few” và “several” là nhóm nhỏ. Phần nói về cuối năm có “many” ở cả hai phía.",
+"Dấu hiệu mạnh hơn nằm ở chỗ khác: “most” muốn bỏ câu gợi ý hạ lãi.",
+"Sau đó Fed đã nâng lãi vào tháng 9 và tháng 12/2026."
+],
+"parts": [
+{
+"t": "h",
+"x": "Thị trường tiền tệ và dự trữ"
+},
+{
+"t": "s",
+"s": [
+[
+"Người quản lý nhận thấy điều kiện thị trường tiền tệ nhìn chung ổn định, dù có lúc dịu đi rõ rệt vào đầu kỳ rồi hồi lại một phần.",
+"The manager observed that money market conditions were generally stable, although conditions softened notably early in the intermeeting period before they partially rebounded."
+],
+[
+"Cụ thể, lãi suất repo giảm xuống thấp hơn lãi trả cho số dư dự trữ 15 điểm cơ bản vào giữa tháng 5.",
+"In particular, repurchase agreement (repo) rates dropped to 15 basis points below the interest rate on reserve balances in mid-May."
+],
+[
+"Cùng với đợt giảm đó, lãi suất quỹ liên bang hiệu dụng giảm 2 điểm cơ bản, lần thay đổi đầu tiên như vậy kể từ tháng 11.",
+"Consistent with that drop, the effective federal funds rate declined 2 basis points, the first such change since November."
+],
+[
+"Có một lượng tiền vừa phải gửi vào nghiệp vụ repo ngược qua đêm của Fed trong những ngày lãi repo đặc biệt thấp, xác nhận rằng các nghiệp vụ này có hiệu quả trong việc giữ vững sàn dưới lãi suất thị trường tiền tệ.",
+"There was modest take-up of the Federal Reserve's overnight reverse repurchase agreement operations on days when repo rates were especially low, confirming that those operations were effective in firming the floor under money market rates."
+],
+[
+"Về việc lãi repo giảm đầu kỳ, người quản lý nêu một số yếu tố có khả năng là nguyên nhân: dự trữ tăng lên sau mức thấp theo mùa quanh ngày nộp thuế tháng 4 khi Tài khoản Chung của Kho bạc giảm, việc mua để quản lý dự trữ làm tăng dự trữ và giảm lượng tín phiếu còn cho công chúng, các ngân hàng Mỹ quan trọng toàn cầu có lẽ đã tăng năng lực trung gian sau những thay đổi quy định đầu năm, nhu cầu vay repo của nhà đầu tư dùng đòn bẩy giảm, và lượng tiền mặt đầu tư theo mùa của các doanh nghiệp được chính phủ bảo trợ tăng đúng lúc lãi suất thấp nhất trong kỳ.",
+"Regarding the decline in repo rates early in the period, the manager noted several likely driving factors: Reserves increased following the seasonal low around the April tax date as the Treasury General Account dropped, reserve management purchases added reserves and reduced the bill supply available to the public, U.S. global systemically important banks likely increased intermediation capacity in response to regulatory changes earlier in the year, the demand for repo financing on the part of levered investors declined, and seasonal increases in cash investments of government-sponsored enterprises coincided with the lowest rates seen over the intermeeting period."
+],
+[
+"Người quản lý lưu ý rằng, dù có những diễn biến này, mức dự trữ trong hệ thống có vẻ vẫn nằm trong vùng phù hợp với nguồn cung dồi dào.",
+"The manager noted that, these developments notwithstanding, the level of reserves in the system appeared to remain within a range consistent with an ample supply."
+]
+]
+},
+{
+"t": "h",
+"x": "Lạm phát hiện tại"
+},
+{
+"t": "s",
+"s": [
+[
+"Những người tham dự nhìn chung lưu ý rằng lạm phát đã tăng thêm và vẫn cao hơn nhiều so với mục tiêu dài hạn 2% của Ủy ban.",
+"Participants generally noted that inflation had increased further and remained well above the Committee's 2 percent longer-run objective."
+],
+[
+"Họ nhận thấy cả lạm phát lõi và lạm phát tổng thể đều đi lên, và nhìn chung quy cho tác động còn rơi rớt của thuế quan, gián đoạn chuỗi cung ứng liên quan đến việc đóng eo biển Hormuz, và nhu cầu mạnh đối với một số hàng hóa, dịch vụ bắt nguồn từ đầu tư sôi động liên quan đến AI.",
+"They observed that both core and total inflation had moved higher and generally attributed these increases to the lingering effects of tariffs, supply chain disruptions related to the closure of the Strait of Hormuz, and strength in demand for some goods and services stemming from robust AI-related investment."
+],
+[
+"[[Dăm người tham dự|Several participants]] bình luận rằng áp lực giá đã lan rộng hơn, với một tỷ lệ lớn hàng hóa và dịch vụ, gồm vận tải, vé máy bay, sản phẩm hóa dầu và vật tư nông nghiệp, tăng giá đáng kể.",
+"Several participants commented that price pressures had become more broad based, with a large share of goods and services—including transportation, airfares, petrochemical products, and agricultural inputs—experiencing substantial increases."
+],
+[
+"[[Dăm người tham dự|Several participants]] nhận xét rằng lạm phát giá dịch vụ không tính nhà ở giảm rất ít và vẫn cao.",
+"Several participants remarked that services price inflation excluding housing had declined little and remained high."
+]
+]
+},
+{
+"t": "h",
+"x": "Kỳ vọng lạm phát"
+},
+{
+"t": "s",
+"s": [
+[
+"[[Đa số người tham dự|The majority of participants]] bình luận rằng phần lớn thước đo kỳ vọng lạm phát trung và dài hạn vẫn ở mức phù hợp với mục tiêu 2% của Ủy ban.",
+"The majority of participants commented that most measures of medium- and longer-term inflation expectations remained at levels consistent with the Committee's 2 percent objective."
+],
+[
+"Những người tham dự lưu ý tầm quan trọng của kỳ vọng lạm phát dài hạn ổn định, và nhấn mạnh vai trò của Ủy ban trong việc giữ các kỳ vọng đó neo ở mức phù hợp với lạm phát 2%.",
+"Participants noted the importance of stable longer-term inflation expectations and emphasized the Committee's role in keeping those expectations anchored at levels consistent with 2 percent inflation."
+]
+]
+},
+{
+"t": "h",
+"x": "Lạm phát sắp tới"
+},
+{
+"t": "s",
+"s": [
+[
+"Những người tham dự dự kiến lạm phát sẽ vẫn cao trong ngắn hạn rồi bắt đầu giảm, khi tác động của thuế quan và đợt tăng giá năng lượng phai dần và các gián đoạn nguồn cung khác liên quan đến việc đóng eo biển Hormuz giảm bớt.",
+"Participants anticipated that inflation would remain elevated in the near term and then begin to decline as the effects of tariffs and energy price increases wane and other supply disruptions related to the closure of the Strait of Hormuz diminish."
+],
+[
+"Những người tham dự cho rằng rủi ro với triển vọng lạm phát vẫn nghiêng về phía cao hơn.",
+"Participants judged that the risks to the inflation outlook were still tilted to the upside."
+],
+[
+"[[Nhiều người tham dự|Many participants]] lưu ý rằng giá hàng hóa cơ bản cao và gián đoạn nguồn cung có thể kéo dài hơn dự kiến hiện tại.",
+"Many participants noted that elevated commodity prices and supply disruptions could persist longer than currently anticipated."
+],
+[
+"[[Dăm người tham dự|Several participants]] kể rằng các đầu mối doanh nghiệp của họ đang chịu áp lực chi phí đáng kể.",
+"Several participants reported that their business contacts were facing notable cost pressures."
+],
+[
+"[[Một số người tham dự|Some participants]] nhận thấy đợt tăng mạnh của chi phí đầu vào trong các khảo sát doanh nghiệp làm dấy lên lo ngại rằng chi phí năng lượng và hàng hóa cơ bản cao hơn có thể truyền rộng hơn vào giá hàng hóa cuối cùng.",
+"Some participants observed that the sharp rise in input costs reported in business surveys raised concerns about the potential for higher energy and commodity costs to pass through more broadly to final goods prices."
+],
+[
+"Tuy nhiên, [[dăm người tham dự|Several participants]] lưu ý rằng doanh nghiệp trong khu vực của họ cho biết đã thận trọng khi tăng giá, vì lo giá cao hơn có thể làm giảm nhu cầu hoặc thị phần.",
+"Several participants noted, however, that firms in their Districts reported that they had been cautious about increasing prices, citing concerns that higher prices could reduce demand or their market shares."
+],
+[
+"[[Nhiều người tham dự|Many participants]] lưu ý rằng nhu cầu mạnh và liên tục đối với hạ tầng AI có lẽ sẽ duy trì áp lực tăng giá lên sản phẩm công nghệ và điện.",
+"Many participants noted that ongoing strong demand for AI infrastructure would likely sustain upward pressure on prices for technology products and electricity."
+],
+[
+"[[Phần lớn người tham dự|Most participants]] nhận xét rằng hoạt động kinh tế tăng nhanh hơn mức tiềm năng, một phần do đầu tư mạnh của doanh nghiệp vào AI, có thể góp phần khiến áp lực lạm phát dai dẳng hơn.",
+"Most participants remarked that growth in economic activity that exceeded that of potential output, owing in part to strong AI business investment, could contribute to more persistent inflationary pressures."
+],
+[
+"[[Một số người tham dự|Some participants]] nhận xét rằng năng suất tăng nhờ ứng dụng AI rồi sẽ giảm chi phí sản xuất và tăng tổng cung, điều này sẽ kéo lạm phát xuống, dù họ lưu ý rằng tác động này có lẽ cần thời gian mới thành hiện thực.",
+"Some participants remarked that productivity gains associated with AI adoption would eventually reduce production costs and increase aggregate supply, which should put downward pressure on inflation, though they noted this effect would likely take time to materialize."
+],
+[
+"[[Dăm người tham dự|Several participants]] lưu ý rằng việc giá dịch vụ nhà ở tăng chậm lại có lẽ sẽ tiếp tục là một nguồn kéo giảm lạm phát.",
+"Several participants noted that the deceleration in housing services prices was likely to continue to be a source of disinflationary pressure."
+],
+[
+"[[Đa số người tham dự|The majority of participants]] nêu bật khả năng là, sau vài năm lạm phát trên 2%, lạm phát tiếp tục cao có thể bắt đầu ảnh hưởng tới kỳ vọng lạm phát và các quyết định về lương và giá.",
+"The majority of participants highlighted the possibility that, after several years of inflation above 2 percent, continued elevated inflation rates could begin to affect inflation expectations and wage- and price-setting decisions."
+],
+[
+"Những người tham dự nhấn mạnh rằng triển vọng lạm phát của họ có mức bất định đáng kể, và nhấn mạnh tầm quan trọng của việc theo dõi sát diễn biến lạm phát và kỳ vọng lạm phát.",
+"Participants emphasized that considerable uncertainty surrounded their inflation outlook and stressed the importance of closely monitoring inflation developments and inflation expectations."
+]
+]
+},
+{
+"t": "h",
+"x": "Việc làm và tăng trưởng"
+},
+{
+"t": "tom",
+"x": "Nhìn chung, những người tham dự thấy thất nghiệp ổn định, việc làm tăng khớp với lực lượng lao động, và kinh tế mở rộng vững nhờ đầu tư AI và tiêu dùng. Nhiều người nhận xét thị trường lao động lúc đó không phải nguồn gây lạm phát, hoặc lương vẫn tăng ở mức phù hợp với lạm phát về 2%. Họ cũng lưu ý hộ thu nhập thấp ngày càng dựa vào tín dụng để giữ mức chi tiêu."
+},
+{
+"t": "h",
+"x": "Bàn về lãi suất"
+},
+{
+"t": "s",
+"s": [
+[
+"Khi xem xét chính sách tiền tệ tại cuộc họp này, [[tất cả người tham dự|all participants]] ủng hộ giữ nguyên khung mục tiêu hiện tại của lãi suất quỹ liên bang.",
+"In their consideration of monetary policy at this meeting, all participants supported maintaining the current target range for the federal funds rate."
+],
+[
+"Những người tham dự nhìn chung lưu ý rằng các chỉ báo gần đây cho thấy hoạt động kinh tế đang mở rộng vững và điều kiện thị trường lao động có vẻ ổn định.",
+"Participants generally noted that recent indicators suggested that economic activity had been expanding at a solid pace and that labor market conditions had appeared stable."
+],
+[
+"Những người tham dự nhận thấy lạm phát cao so với mục tiêu dài hạn 2% của Ủy ban, một phần phản ánh giá tăng do cú sốc nguồn cung ở một số lĩnh vực, trong đó có năng lượng.",
+"Participants observed that inflation was elevated relative to the Committee's 2 percent longer-run objective, in part reflecting price increases from supply shocks in certain sectors, including energy."
+],
+[
+"Những người tham dự nhìn chung đánh giá rằng thông tin nhận được trong kỳ cho thấy rủi ro giá cả tăng cao hơn vẫn lớn, còn rủi ro không đạt việc làm tối đa đã giảm bớt đôi chút.",
+"Participants generally assessed that information received over the intermeeting period suggested that upside risks to price stability remained elevated while downside risks to achieving maximum employment had moderated a bit."
+],
+[
+"[[Vài người tham dự|A few participants]] bình luận rằng, xét những diễn biến này, đã có lý do để nâng khung mục tiêu của lãi suất quỹ liên bang, nhưng những người đó cho biết họ ủng hộ giữ nguyên khung mục tiêu hiện tại tại cuộc họp này.",
+"A few participants commented that, in light of these developments, there was a case for raising the target range for the federal funds rate, but those participants indicated that they supported maintaining the current target range at this meeting."
+],
+[
+"[[Dăm người tham dự|Several participants]] nhận xét rằng họ không thấy lập trường chính sách hiện tại là thắt chặt, trong khi [[vài người tham dự khác|a few other participants]] bình luận rằng họ thấy lập trường chính sách hiện tại hơi thắt chặt.",
+"Several participants remarked that they did not see the current policy stance as restrictive, while a few other participants commented that they saw the current policy stance as slightly restrictive."
+]
+]
+},
+{
+"t": "h",
+"x": "Sắp tới sẽ thế nào"
+},
+{
+"t": "s",
+"s": [
+[
+"Về triển vọng chính sách tiền tệ, trong bối cảnh bất định được đánh giá là cao, [[nhiều người tham dự khác nhau|various participants]] đã thảo luận một loạt kịch bản về diễn biến của nền kinh tế và các hành động chính sách tiền tệ trong tương lai.",
+"With regard to the outlook for monetary policy, amid high assessed uncertainty, various participants discussed a range of scenarios for the evolution of the economy and for future monetary policy actions."
+],
+[
+"[[Phần lớn người tham dự|Most participants]] nhắc tới những kịch bản mà áp lực lạm phát tan đi và lạm phát sớm bắt đầu trở lại 2%.",
+"Most participants remarked on scenarios in which inflationary pressures would dissipate and inflation would soon begin to return to 2 percent."
+],
+[
+"Trong những kịch bản như vậy, [[gần như tất cả những người này|almost all of these participants]] lưu ý rằng có lẽ sẽ thích hợp nếu giữ nguyên hoặc sau cùng hạ khung mục tiêu của lãi suất quỹ liên bang.",
+"In such scenarios, almost all of these participants noted that it would likely be appropriate to maintain or eventually lower the target range for the federal funds rate."
+],
+[
+"Tuy nhiên, [[phần lớn người tham dự|Most participants]] cũng chỉ ra những kịch bản mà trong điều kiện thị trường lao động ổn định, lạm phát vẫn cao do nhu cầu mạnh liên quan đến AI, xung đột ở Trung Đông, hoặc tác động của thuế quan.",
+"Most participants, however, also pointed to scenarios in which, in the context of stable labor market conditions, inflation would remain elevated due to strong AI-related demand, the conflict in the Middle East, or the effects of tariffs."
+],
+[
+"Trong những kịch bản như vậy, [[gần như tất cả những người này|almost all of these participants]] cho biết có lẽ sẽ cần thắt chặt chính sách phần nào để đưa lạm phát trở lại 2%.",
+"In such scenarios, almost all of these participants indicated that some policy firming would likely be warranted to return inflation to 2 percent."
+],
+[
+"Về đánh giá riêng của từng người đối với chính sách tiền tệ thích hợp trong kịch bản mà họ cho là dễ xảy ra nhất với nền kinh tế, [[nhiều người tham dự|many participants]] cho biết mức lãi suất quỹ liên bang thích hợp vào cuối năm nay sẽ nằm trong hoặc thấp hơn một chút so với khung mục tiêu hiện tại.",
+"Regarding participants' individual assessments of appropriate monetary policy under what each participant judged to be the most likely scenario for the economy, many participants indicated that the appropriate level of the federal funds rate would be within or slightly below the current target range at the end of this year."
+],
+[
+"Tuy nhiên, [[nhiều người tham dự khác|Many other participants]] đánh giá mức lãi suất quỹ liên bang thích hợp vào cuối năm nay sẽ cao hơn khung mục tiêu hiện tại.",
+"Many other participants, however, assessed that the appropriate level of the federal funds rate would be above the current target range at the end of this year."
+],
+[
+"Những người tham dự lưu ý rằng hành động chính sách của họ trong tương lai sẽ phụ thuộc vào thông tin sắp tới.",
+"Participants noted that their future policy actions would depend on incoming information."
+]
+]
+},
+{
+"t": "h",
+"x": "Đổi cách viết thông cáo"
+},
+{
+"t": "s",
+"s": [
+[
+"[[Không ít người tham dự|A number of participants]] lưu ý rằng đây là thời điểm thuận lợi để xem xét những thay đổi đáng kể trong thông cáo sau họp của FOMC.",
+"A number of participants noted that it was an opportune time to consider significant changes to the FOMC's postmeeting statement."
+],
+[
+"[[Quá nửa người tham dự|A majority of participants]] nhận xét rằng họ thấy việc rút ngắn thông cáo có nhiều lợi ích.",
+"A majority of participants remarked that they saw advantages in shortening the statement."
+],
+[
+"[[Phần lớn người tham dự|Most participants]] nhấn mạnh rằng họ không muốn lặp lại câu chữ trong thông cáo sau họp lần trước, vốn gợi ý thiên hướng nới lỏng về hướng đi có khả năng xảy ra của các quyết định lãi suất sắp tới.",
+"Most participants emphasized that they preferred not to repeat the language in the previous postmeeting statement that had suggested an easing bias regarding the likely direction of the Committee's future interest rate decisions."
+],
+[
+"[[Nhiều người tham dự khác nhau|Various participants]] thảo luận về việc công chúng có thể nhìn nhận những thay đổi trong thông cáo ra sao.",
+"Various participants discussed how the public could perceive the changes to the postmeeting statement."
+],
+[
+"[[Một số người tham dự|Some participants]] bình luận rằng họ hoan nghênh cơ hội xem lại các công cụ và cách làm truyền thông của Ủy ban.",
+"Some participants commented that they welcomed the opportunity to review the Committee's communications tools and practices."
+]
+]
+},
+{
+"t": "h",
+"x": "Bỏ phiếu"
+},
+{
+"t": "s",
+"s": [
+[
+"Nhằm thực hiện các mục tiêu trong nhiệm vụ kép của Ủy ban, [[tất cả thành viên|all members]] đồng ý giữ khung mục tiêu của lãi suất quỹ liên bang ở 3,5 đến 3,75% và tái khẳng định chính sách duy trì dự trữ dồi dào trong hệ thống ngân hàng của FOMC.",
+"In support of the Committee's dual-mandate goals, all members agreed to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent and to reaffirm the FOMC's policy of maintaining ample reserves in the banking system."
+],
+[
+"Các thành viên cũng đồng ý rằng thông cáo sẽ không lặp lại câu chữ từng gợi ý thiên hướng nới lỏng về hướng đi có khả năng xảy ra của các quyết định lãi suất sắp tới.",
+"Members also agreed that the statement would not repeat the language that had suggested an easing bias regarding the likely direction of the Committee's future interest rate decisions."
+],
+[
+"Các thành viên lưu ý rằng tỷ lệ thất nghiệp ít thay đổi và hoạt động kinh tế tăng vững, nhưng lạm phát vẫn cao so với mục tiêu 2% của Ủy ban.",
+"Members noted that there had been little change in the unemployment rate and solid growth in economic activity, but that inflation remained elevated relative to the Committee's 2 percent goal."
+],
+[
+"Trong bối cảnh đó, các thành viên nhất trí rằng thông cáo sau họp sẽ truyền đạt cam kết của Ủy ban về việc đạt các mục tiêu trong nhiệm vụ kép, và nhấn mạnh rằng Ủy ban sẽ mang lại ổn định giá cả.",
+"Against this backdrop, members concurred that the postmeeting statement would convey the Committee's commitment to achieving its dual-mandate goals and emphasize that the Committee will deliver price stability."
+]
+]
+}
+]
+}
