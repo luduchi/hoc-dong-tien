@@ -88,14 +88,14 @@ def bill(start):
 
 def dealer(start):
     d = json.loads(get(f"{NYFED}/pd/get/PDPOSGST-TOT.json"))
-    return [[r["asofdate"], round(float(r["value"]) / 1000, 1)] for r in d["pd"]["timeseries"]
+    return [[r["asofdate"], round(float(r["value"]) / 1000, 3)] for r in d["pd"]["timeseries"]
             if r["asofdate"] >= start and r["value"] not in ("*", "", None)]
 
 
 def ofr(name):
     def run(start):
         d = json.loads(get(f"https://data.financialresearch.gov/v1/series/timeseries?mnemonic={name}&start_date={start}"))
-        return [[a, round(float(b) / 1e9, 1)] for a, b in d if b is not None]
+        return [[a, round(float(b) / 1e9, 3)] for a, b in d if b is not None]
     return run
 
 

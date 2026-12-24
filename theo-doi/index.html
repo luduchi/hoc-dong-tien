@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Theo dõi dòng tiền</title>
+<meta name="description" content="Theo dõi năm ô tiền tại Fed và các mức lãi suất ngắn hạn của Mỹ">
+<meta name="theme-color" content="#0b3445">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Theo dõi tiền">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" tabindex="-1"><p>Đang tải số liệu…</p></main>
+<nav aria-label="Mục chính">
+<a href="#/o" data-tab="o"><svg viewBox="0 0 24 24"><rect x="8.500" y="2.500" width="7" height="6" rx="1"/><rect x="2.500" y="10" width="6" height="5" rx="1"/><rect x="15.500" y="10" width="6" height="5" rx="1"/><rect x="8.500" y="16.500" width="7" height="5" rx="1"/></svg>5 ô tiền</a>
+<a href="#/tang" data-tab="tang"><svg viewBox="0 0 24 24"><path d="M4 4h16v4H4zM4 16h16v4H4zM12 8v7M9 12.500l3 3 3-3"/></svg>Sơ đồ tầng</a>
+<a href="#/lai" data-tab="lai"><svg viewBox="0 0 24 24"><path d="M3 20h18M4 15l5-5 4 3 7-8"/></svg>Lãi suất</a>
+<a href="#/hanh" data-tab="hanh"><svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5zM8.500 9h7M8.500 13h7M8.500 17h4"/></svg>Thực hành</a>
+</nav>
+<dialog id="dlg"></dialog>
+<script src="noi-dung.js"></script>
+<script src="bieu-do.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

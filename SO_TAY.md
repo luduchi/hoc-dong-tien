@@ -81,6 +81,16 @@ Dùng `**chữ**` để in đậm. Ảnh đặt trong `content/anh/`, khai báo 
 - `boxes`: `a` ghi ô thay đổi, 1 là tăng, -1 là giảm. Ô gồm `res` dự trữ, `tga`, `rrp`, `for` nước ngoài, `oth` khác. Không ô nào đổi thì để `{}`.
 - `challenges`: dự đoán cho một ngày, app tự chấm khi có số.
 
+## App theo dõi dòng tiền
+
+App riêng nằm trong `theo-doi/`, link https://luduchi.github.io/hoc-dong-tien/theo-doi/
+
+- Bốn mục: 5 ô tiền, Sơ đồ tầng, Lãi suất, Thực hành.
+- Số liệu: `scripts/fetch_flow.py` ghi vào `theo-doi/data/flow.json`, từ 1/6/2022, chạy cùng lịch với app học. Không sửa tay file này.
+- Năm ô dùng **số ngày thứ Tư** (H.4.1), nên cộng lại đúng bằng tổng tài sản Fed. Ô Khác là phép trừ. Đừng trộn với số bình quân tuần trong `data/market.json`.
+- Mũi tên giữa các ô là cách ghép theo tỷ lệ, chỉ là suy luận.
+- Lời giải thích và tình huống nằm trong `theo-doi/noi-dung.js`. Tình huống mới thêm vào **cuối** `CASE`, vì tiến độ lưu theo thứ tự.
+
 ## Lưu ý
 
 - Kho này công khai: không ghi thông tin cá nhân hay công việc của người học.
