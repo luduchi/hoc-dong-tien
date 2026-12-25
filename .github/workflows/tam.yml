@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           python3 - <<'P'
-          import json,sys
+          import json,sys,os; os.makedirs('tam',exist_ok=True)
           sys.path.insert(0,'scripts')
           from fetch_data import get
           B='https://data.financialresearch.gov/v1/'
