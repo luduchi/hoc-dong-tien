@@ -1,0 +1,55 @@
+{
+"id": "other20261120a",
+"kind": "khac",
+"date": "2026-11-20",
+"title": "Fed công bố khảo sát cách các ngân hàng quản lý dự trữ",
+"en": "Survey of senior financial officers on reserve balance management",
+"who": "",
+"note": "Công bố ngày 20/11/2026, khảo sát từ 18/9 đến 28/9/2026",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+"added": "2026-12-25",
+"sum": [
+"Fed hỏi giám đốc tài chính cấp cao của các ngân hàng về cách họ quản lý dự trữ.",
+"Các ngân hàng trả lời nắm khoảng ba phần tư tổng dự trữ của hệ thống.",
+"Thông cáo chỉ giới thiệu khảo sát. Kết quả chi tiết nằm trong file PDF trên trang Fed, chưa có trong bài này."
+],
+"q": "Vì sao Fed phải đi hỏi ngân hàng về dự trữ, trong khi đã biết chính xác tổng số dự trữ mỗi ngày?",
+"hint": [
+"Suy luận: Fed thấy lượng dự trữ đang có, nhưng không thấy được lượng mà ngân hàng muốn giữ. Mức “đủ” phụ thuộc vào điều thứ hai.",
+"Nối với bài đã học: khảo sát là một cách ước lượng ranh giới giữa đủ và khan hiếm, bên cạnh việc nhìn lãi suất.",
+"Nhóm trả lời nắm khoảng ba phần tư dự trữ, nên tiêu biểu theo lượng tiền, nhưng chưa chắc tiêu biểu cho các ngân hàng nhỏ.",
+"Thông cáo không cho biết ngân hàng muốn giữ bao nhiêu. Muốn biết phải mở file PDF từ bản gốc."
+],
+"parts": [
+{
+"t": "h",
+"x": "Khảo sát này là gì"
+},
+{
+"t": "s",
+"s": [
+[
+"Hội đồng Thống đốc Fed hôm thứ Sáu công bố kết quả một khảo sát các giám đốc tài chính cấp cao tại ngân hàng về chiến lược và cách thức quản lý số dư dự trữ của họ.",
+"The Federal Reserve Board on Friday released results from a survey of senior financial officers at banks about their strategies and practices for managing reserve balances."
+],
+[
+"Hội đồng dùng Khảo sát Giám đốc Tài chính Cấp cao để thu thập thông tin về chiến lược và cách thức quản lý số dư dự trữ của các ngân hàng, kỳ vọng của họ về quy mô bảng cân đối và số dư tiền gửi, hoạt động của họ trên thị trường tiền tệ, và quan điểm của họ về các vấn đề khác, chẳng hạn việc vận hành vào cuối tuần và ngày lễ.",
+"The Senior Financial Officer Survey is used by the Board to obtain information about banks' reserve balance management strategies and practices, their expectations around the size of their balance sheets and deposit balances their activity in money markets, and their views on other matters, such as operations on weekends and holidays."
+]
+]
+},
+{
+"t": "h",
+"x": "Ai trả lời"
+},
+{
+"t": "s",
+"s": [
+[
+"Khảo sát được thực hiện cùng với Fed New York từ ngày 18/9/2026 đến ngày 28/9/2026, và gồm câu trả lời của các ngân hàng nắm khoảng ba phần tư tổng số dư dự trữ của hệ thống ngân hàng tại thời điểm khảo sát.",
+"The survey was conducted in collaboration with the Federal Reserve Bank of New York between September 18, 2026, and September 28, 2026, and includes responses from banks that held around three-fourths of total banking system reserve balances at the time of the survey."
+]
+]
+}
+]
+}

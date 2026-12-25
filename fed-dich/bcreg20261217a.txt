@@ -1,0 +1,22 @@
+tieu_de: Fed đề xuất cập nhật hơn 20 ngưỡng tiền cố định trong quy định ngân hàng
+ghi_chu: Công bố ngày 17/12/2026, mới là đề xuất, đang lấy ý kiến
+them: 2026-12-25
+tom_tat: Fed đề xuất cập nhật hơn 20 ngưỡng tiền cố định trong các quy định ngân hàng để phản ánh thay đổi của nền kinh tế. // Các ngưỡng sẽ tự điều chỉnh năm năm một lần. // Đây mới là đề xuất, hạn góp ý là 60 ngày sau khi đăng Công báo Liên bang.
+cau_hoi: Khi nền kinh tế lớn lên mà ngưỡng tính bằng đô la đứng yên, chuyện gì xảy ra với các ngân hàng cỡ nhỏ và vừa?
+goi_y: Lời bà Bowman: theo thời gian, ngân hàng nhỏ và ngân hàng khu vực đã phải theo những yêu cầu vốn đặt ra cho ngân hàng lớn hơn. // Suy luận: nếu ngưỡng được nâng, một số ngân hàng có thể ra khỏi diện áp dụng của vài yêu cầu. Thông cáo không nói cụ thể ngưỡng nào hay ngân hàng nào. // Với dòng tiền: thông cáo không nói gì về dự trữ, repo hay lãi suất, nên tin này ít liên quan. Chờ bản cuối cùng.
+---
+## Đề xuất
+@5
+Hội đồng Thống đốc Fed hôm thứ Năm đã mời góp ý về đề xuất cập nhật hơn 20 ngưỡng tiền cố định trong các quy định ngân hàng của mình để phản ánh những thay đổi của nền kinh tế.
+Đề xuất này sẽ duy trì tương quan tỷ lệ giữa các ngưỡng và tổng hoạt động kinh tế Mỹ, và sẽ lập một cơ chế tự động điều chỉnh các ngưỡng này năm năm một lần.
+## Vì sao
+@6
+Nhiều quy định của Hội đồng có các ngưỡng tiền cố định để xác định phạm vi và mức độ của những yêu cầu khác nhau đối với các tổ chức ngân hàng.
+Dù các ngưỡng này là một cơ chế đơn giản và minh bạch để đặt ra quy định, việc cập nhật định kỳ giúp khôi phục mức độ chặt chẽ dự định ban đầu của các yêu cầu trong điều kiện kinh tế hiện nay.
+@7
+“Theo thời gian, các ngân hàng nhỏ và ngân hàng khu vực đã phải chịu những yêu cầu được thiết kế cho ngân hàng lớn hơn,” Phó Chủ tịch phụ trách giám sát Michelle W. Bowman nói.
+“Với mọi quy định, điều quan trọng là xem lại và cập nhật định kỳ để bảo đảm chúng vẫn phù hợp với mục đích.
+Đề xuất này lập ra một khuôn khổ bền vững, giữ cho các quy định của chúng ta có quy mô phù hợp khi nền kinh tế thay đổi.”
+## Hạn góp ý
+@8
+Hạn góp ý cho đề xuất là 60 ngày sau khi đề xuất được đăng trên Công báo Liên bang.

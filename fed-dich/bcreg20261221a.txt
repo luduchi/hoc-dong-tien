@@ -1,0 +1,12 @@
+tieu_de: Fed giữ yêu cầu vốn bổ sung của các ngân hàng lớn nhất ở mức năm 2026 đến hết 2027
+ghi_chu: Công bố ngày 21/12/2026
+them: 2026-12-25
+tom_tat: Yêu cầu vốn bổ sung đối với các ngân hàng lớn và phức tạp nhất được giữ ở mức năm 2026 đến hết ngày 31/12/2027. // Cách tính mới đã hoàn tất đầu tháng 12, nhưng tới 1/1/2028 mới có hiệu lực. // Fed nói việc này sẽ tránh những biến động không cần thiết trong yêu cầu vốn.
+cau_hoi: Giữ nguyên mức vốn bổ sung trong năm 2027 thì các ngân hàng lớn được gì, và vì sao Fed không để cách tính cũ tiếp tục chạy?
+goi_y: Lời Fed: để tránh biến động không cần thiết trong yêu cầu vốn. // Suy luận: nếu cứ tính theo cách cũ, mức của năm 2027 có thể đổi, rồi năm 2028 lại đổi lần nữa theo cách mới. Giữ nguyên thì chỉ đổi một lần. // Đây là giữ nguyên, không phải giảm hay tăng. Riêng tin này không tạo ra dòng tiền mới. // Để theo dõi cuối năm: phần vốn bổ sung này gắn với thước đo rủi ro hệ thống của từng ngân hàng, nên có thể ảnh hưởng tới việc họ thu hẹp hoạt động trung gian. Đây là suy luận, thông cáo không nói tới.
+---
+## Quyết định
+@5
+Hội đồng Thống đốc Fed hôm thứ Hai thông báo rằng yêu cầu vốn bổ sung của Hội đồng đối với các ngân hàng lớn và phức tạp nhất sẽ được giữ ở mức của năm 2026 đến hết ngày 31/12/2027, cho tới khi quy định cuối cùng sửa đổi yêu cầu này có hiệu lực.
+Dù các thay đổi đối với yêu cầu vốn bổ sung này đã được hoàn tất hồi đầu tháng, chúng sẽ có hiệu lực vào ngày 1/1/2028.
+Hành động này sẽ ngăn những biến động không cần thiết trong yêu cầu vốn.

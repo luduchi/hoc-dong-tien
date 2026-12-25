@@ -1,0 +1,19 @@
+tieu_de: FedNow cho phép chuyển tiền qua ngân hàng trung gian
+ghi_chu: Công bố ngày 1/12/2026
+them: 2026-12-25
+tom_tat: Ngân hàng và hiệp hội tín dụng Mỹ sẽ được dùng bên trung gian khi chuyển tiền qua FedNow, hạ tầng thanh toán tức thời của Fed. // Trước đây một lệnh chuyển qua FedNow chỉ có thể gồm hai ngân hàng Mỹ. // Quy định có hiệu lực 30 ngày sau khi đăng Công báo Liên bang.
+cau_hoi: Khi một lệnh chuyển tiền đi từ ngân hàng A sang ngân hàng B qua FedNow, tổng dự trữ của hệ thống có đổi không?
+goi_y: Kiến thức nền, không có trong thông cáo: thanh toán giữa hai ngân hàng chỉ chuyển dự trữ từ tài khoản ngân hàng này sang ngân hàng kia. Tổng không đổi. // Vì vậy tin này ít liên quan tới năm ô tiền. Nó nói về đường đi của tiền, không phải lượng tiền. // Suy luận: thanh toán tức thời chạy cả ngoài giờ có thể khiến ngân hàng muốn giữ sẵn thêm một ít dự trữ. Thông cáo không nói điều này.
+---
+## Quy định mới
+@5
+Hội đồng Thống đốc Fed hôm thứ Ba đã hoàn tất một quy định cho phép các ngân hàng và hiệp hội tín dụng Mỹ dùng bên trung gian để chuyển tiền qua Dịch vụ FedNow, hạ tầng thanh toán tức thời của Fed.
+Quy định cuối cùng nhất quán với đề xuất đưa ra vào tháng 4/2026.
+## Dùng để làm gì
+@6
+Sự linh hoạt thêm này sẽ hỗ trợ những cách dùng mới của khu vực tư nhân đối với Dịch vụ FedNow.
+Chẳng hạn, quy định cuối cùng sẽ cho phép các bên tham gia FedNow dùng FedNow để giao dịch với ngân hàng đại lý, nhằm hỗ trợ phần quốc tế của một khoản thanh toán xuyên biên giới.
+Trước các sửa đổi này, một lệnh chuyển tiền gửi qua Dịch vụ FedNow chỉ có thể gồm hai ngân hàng Mỹ.
+## Hiệu lực
+@7
+Quy định cuối cùng sẽ có hiệu lực 30 ngày sau khi đăng trên Công báo Liên bang.

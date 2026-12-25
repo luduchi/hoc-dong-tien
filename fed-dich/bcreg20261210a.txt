@@ -1,0 +1,29 @@
+tieu_de: Hoàn tất quy định vốn ngân hàng mới, áp dụng từ 1/1/2028
+ghi_chu: Fed, FDIC và OCC cùng công bố ngày 10/12/2026
+them: 2026-12-25
+tom_tat: Ba cơ quan hoàn tất quy định vốn mới cho ngân hàng mọi quy mô, có hiệu lực từ 1/1/2028. // Các cơ quan dự kiến yêu cầu vốn giảm nhẹ với ngân hàng lớn và giảm vừa phải với ngân hàng nhỏ hơn. // Fed ra thêm một quy định riêng, sửa cách đo rủi ro hệ thống để tính phần vốn bổ sung của các ngân hàng lớn và phức tạp nhất.
+cau_hoi: Yêu cầu vốn của ngân hàng lớn dự kiến giảm nhẹ. Điều đó có thể ảnh hưởng thế nào tới việc họ làm trung gian trên thị trường repo, và khi nào?
+goi_y: Lời Fed: vốn giảm nhẹ với ngân hàng lớn, hiệu lực từ 1/1/2028. Thông cáo không nhắc tới repo. // Suy luận: vốn đòi hỏi ít hơn thì ngân hàng có thể có thêm chỗ để làm trung gian, tức bớt cảnh “trung gian bị hẹp”. Nhưng có thêm chỗ không có nghĩa là họ sẽ dùng cho repo. // Còn chưa biết: phần nào của quy định chạm tới repo và trái phiếu Kho bạc. Muốn biết phải đọc văn bản đầy đủ. // Đừng nhầm vốn với dự trữ. Vốn là tiền của cổ đông, dự trữ là tiền gửi tại Fed. Quy định này không làm dự trữ tăng hay giảm trực tiếp.
+---
+## Quy định mới
+@8
+Các cơ quan quản lý ngân hàng liên bang hôm nay đã hoàn tất một quy định nhằm hiện đại hóa khung vốn pháp định cho ngân hàng mọi quy mô.
+Quy định này tinh gọn các yêu cầu vốn và gắn chúng sát hơn với rủi ro, trong khi vẫn duy trì sự an toàn và lành mạnh của hệ thống ngân hàng.
+Quy định nhìn chung tương tự các đề xuất đưa ra hồi tháng 3, với một số thay đổi phần lớn nhằm tăng độ nhạy với rủi ro của quy định.
+@9
+Quy định cuối cùng cải thiện khung vốn dựa trên rủi ro bằng cách tăng độ nhạy với rủi ro, giảm phức tạp, cải thiện tính minh bạch và nhất quán giữa các ngân hàng, đồng thời thực hiện những phần cuối cùng của chuẩn Basel III.
+Quy định tinh gọn yêu cầu vốn dựa trên rủi ro đối với các ngân hàng lớn nhất, hoạt động quốc tế nhiều nhất, bằng cách để họ dùng một bộ tính toán thay vì hai.
+Quy định cải thiện việc hiệu chỉnh khung vốn để phản ánh tốt hơn rủi ro tín dụng, rủi ro thị trường và rủi ro hoạt động.
+Quy định cũng giảm bớt những yếu tố làm ngân hàng ngại cho vay mua nhà, bằng cách sửa yêu cầu vốn đối với việc cấp và quản lý các khoản vay mua nhà.
+@10
+Với các ngân hàng có tài sản từ 100 tỷ đô la trở lên, quy định yêu cầu phản ánh lãi và lỗ chưa thực hiện của một số chứng khoán vào vốn pháp định, có giai đoạn chuyển tiếp cho những ngân hàng lần đầu phải theo yêu cầu này.
+## Vốn bổ sung cho ngân hàng lớn nhất
+@11
+Hội đồng Thống đốc Fed hôm nay cũng ban hành quy định cuối cùng thứ hai, nhằm cải thiện cách đo rủi ro hệ thống dùng để xác định yêu cầu vốn bổ sung đối với các công ty mẹ ngân hàng lớn và phức tạp nhất.
+Quy định cuối cùng này về cơ bản giống đề xuất đưa ra hồi tháng 3.
+## Tác động và thời điểm
+@12
+Kể từ khủng hoảng tài chính, các ngân hàng lớn đã nâng mức vốn lên hơn gấp đôi so với trước khủng hoảng, tức tăng hơn 1 nghìn tỷ đô la.
+Do các quy định này, các cơ quan dự kiến yêu cầu vốn sẽ giảm nhẹ đối với ngân hàng lớn và giảm vừa phải đối với ngân hàng nhỏ hơn, phản ánh hoạt động cho vay truyền thống hơn của các ngân hàng nhỏ.
+@13
+Các quy định sẽ có hiệu lực vào ngày 1/1/2028, với giai đoạn chuyển tiếp cho một số điều khoản.

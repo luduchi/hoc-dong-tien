@@ -1,0 +1,75 @@
+{
+"id": "other20261201a",
+"kind": "khac",
+"date": "2026-12-01",
+"title": "FedNow cho phép chuyển tiền qua ngân hàng trung gian",
+"en": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+"who": "",
+"note": "Công bố ngày 1/12/2026",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+"added": "2026-12-25",
+"sum": [
+"Ngân hàng và hiệp hội tín dụng Mỹ sẽ được dùng bên trung gian khi chuyển tiền qua FedNow, hạ tầng thanh toán tức thời của Fed.",
+"Trước đây một lệnh chuyển qua FedNow chỉ có thể gồm hai ngân hàng Mỹ.",
+"Quy định có hiệu lực 30 ngày sau khi đăng Công báo Liên bang."
+],
+"q": "Khi một lệnh chuyển tiền đi từ ngân hàng A sang ngân hàng B qua FedNow, tổng dự trữ của hệ thống có đổi không?",
+"hint": [
+"Kiến thức nền, không có trong thông cáo: thanh toán giữa hai ngân hàng chỉ chuyển dự trữ từ tài khoản ngân hàng này sang ngân hàng kia. Tổng không đổi.",
+"Vì vậy tin này ít liên quan tới năm ô tiền. Nó nói về đường đi của tiền, không phải lượng tiền.",
+"Suy luận: thanh toán tức thời chạy cả ngoài giờ có thể khiến ngân hàng muốn giữ sẵn thêm một ít dự trữ. Thông cáo không nói điều này."
+],
+"parts": [
+{
+"t": "h",
+"x": "Quy định mới"
+},
+{
+"t": "s",
+"s": [
+[
+"Hội đồng Thống đốc Fed hôm thứ Ba đã hoàn tất một quy định cho phép các ngân hàng và hiệp hội tín dụng Mỹ dùng bên trung gian để chuyển tiền qua Dịch vụ FedNow, hạ tầng thanh toán tức thời của Fed.",
+"The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve's instant payments infrastructure."
+],
+[
+"Quy định cuối cùng nhất quán với đề xuất đưa ra vào tháng 4/2026.",
+"The final rule is consistent with the proposal issued in April 2026."
+]
+]
+},
+{
+"t": "h",
+"x": "Dùng để làm gì"
+},
+{
+"t": "s",
+"s": [
+[
+"Sự linh hoạt thêm này sẽ hỗ trợ những cách dùng mới của khu vực tư nhân đối với Dịch vụ FedNow.",
+"This additional flexibility will support new private sector use cases for the FedNow Service."
+],
+[
+"Chẳng hạn, quy định cuối cùng sẽ cho phép các bên tham gia FedNow dùng FedNow để giao dịch với ngân hàng đại lý, nhằm hỗ trợ phần quốc tế của một khoản thanh toán xuyên biên giới.",
+"For example, the final rule would allow FedNow participants to use FedNow to transact with correspondent banks to facilitate the international portion of a cross-border payment."
+],
+[
+"Trước các sửa đổi này, một lệnh chuyển tiền gửi qua Dịch vụ FedNow chỉ có thể gồm hai ngân hàng Mỹ.",
+"Prior to these amendments, a transfer of funds sent through the FedNow Service could include only two U.S. banks."
+]
+]
+},
+{
+"t": "h",
+"x": "Hiệu lực"
+},
+{
+"t": "s",
+"s": [
+[
+"Quy định cuối cùng sẽ có hiệu lực 30 ngày sau khi đăng trên Công báo Liên bang.",
+"The final rule will become effective 30 days after publication in the Federal Register."
+]
+]
+}
+]
+}
