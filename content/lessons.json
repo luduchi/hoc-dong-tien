@@ -993,9 +993,76 @@
      "x": [
       "**Trần nợ:** Quốc hội giới hạn tổng nợ, mức cuối 2026 là 41,1 nghìn tỷ.",
       "**Thuế:** lãi chịu thuế liên bang, miễn thuế thu nhập tiểu bang và địa phương.",
-      "**Fed:** không được mua trực tiếp để cấp tiền mới cho Kho bạc. Khi trái phiếu cũ đáo hạn, Fed được đổi sang loại mới.",
-      "**Bù trừ tập trung:** theo lịch của SEC, từ 31/12/2026 với mua bán đủ điều kiện và 30/6/2027 với repo."
+      "**Fed:** không được mua trực tiếp để cấp tiền mới cho Kho bạc. Khi trái phiếu cũ đáo hạn, Fed được đổi sang loại mới."
      ]
+    },
+    {
+     "t": "h",
+     "x": "Luật mới: bù trừ tập trung"
+    },
+    {
+     "t": "p",
+     "x": "Thay vì mua bán thẳng với nhau, hai bên đi qua một **trung tâm đứng giữa**. A bán cho trung tâm, trung tâm bán lại cho B. Giống mua hàng qua sàn: hai bên không cần biết hay tin nhau."
+    },
+    {
+     "t": "table",
+     "h": [
+      "",
+      "Thẳng với nhau",
+      "Qua trung tâm"
+     ],
+     "r": [
+      [
+       "Nếu B vỡ nợ",
+       "A chịu thiệt",
+       "Trung tâm đứng ra xử lý"
+      ],
+      [
+       "Phải đóng gì",
+       "Tùy thỏa thuận",
+       "Tiền ký quỹ"
+      ],
+      [
+       "Sổ sách",
+       "Phình to",
+       "Khoản ngược chiều có thể trừ nhau"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Vì sao gọi là bù trừ?** Dealer vay repo 100 tỷ từ MMF rồi cho quỹ phòng hộ vay lại 100 tỷ. Nếu cả hai khoản đều qua trung tâm và cùng ngày đáo hạn, chúng có thể trừ nhau về gần 0. Sổ sách nhẹ đi, dealer dễ cho vay hơn."
+    },
+    {
+     "t": "table",
+     "h": [
+      "Từ ngày",
+      "Bắt buộc với"
+     ],
+     "r": [
+      [
+       "31/12/2026",
+       "Mua bán đứt trái phiếu"
+      ],
+      [
+       "30/6/2027",
+       "Repo"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Đây là lịch của SEC, cơ quan quản lý chứng khoán Mỹ. Không phải mọi giao dịch đều bị bắt buộc: luật nhắm vào thành viên của trung tâm và một số đối tác của họ. Mua từ Kho bạc qua đấu giá không thuộc diện này."
+    },
+    {
+     "t": "fi",
+     "f": "Đợt 31/12/2026 chỉ áp dụng cho mua bán đứt, chưa đụng tới repo.",
+     "i": "Khó tác động mạnh lên TGCR ngày 31/12. Đợt 6/2027 đáng theo dõi hơn.",
+     "u": "Về sau lãi repo có ổn định hơn không. Sổ sách nhẹ đi, nhưng tiền ký quỹ làm tăng chi phí."
+    },
+    {
+     "t": "trap",
+     "x": "Nghĩ trung tâm làm rủi ro biến mất. Rủi ro được gom về một chỗ, nên trung tâm phải thật vững."
     },
     {
      "t": "trap",
