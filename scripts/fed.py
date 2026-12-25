@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW, SRC, OUT = ROOT / "fed-goc", ROOT / "fed-dich", ROOT / "theo-doi" / "data" / "fed"
-KINDS = {"thong-cao", "thuc-thi", "du-phong", "bien-ban", "phat-bieu", "dieu-tran", "chinh-sach"}
+KINDS = {"thong-cao", "thuc-thi", "du-phong", "bien-ban", "phat-bieu", "dieu-tran", "chinh-sach", "quy-dinh", "khac"}
 QUANT = r"(?:almost all|nearly all|all|the vast majority|the majority|a majority|most|many|a number|some|several|a few|a couple|various|one|two|\d+)"
 WHO = re.compile(rf"\b{QUANT}(?: other)?(?: of)?(?: these)? (?:participants?|members?)\b", re.I)
 STOP = re.compile(r"\b(?:U\.S|Mr|Ms|Dr|vs|No|St|p\.m|a\.m|[A-Z])\.$")

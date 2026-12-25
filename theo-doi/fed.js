@@ -6,7 +6,7 @@ const VOC = [
   ["some", "Một số người", "Nhóm vừa."], ["several", "Dăm người", "Nhóm nhỏ, đông hơn “a few”."], ["a few", "Vài người", "Nhóm ít người."], ["a couple", "Một hai người", "Rất ít."], ["one", "Một người", "Ý kiến riêng lẻ."],
 ];
 const VOC2 = [["generally", "Nhìn chung", "Ý chung của nhóm, không nói số người."], ["various", "Nhiều người khác nhau", "Ý kiến rải rác, không nói lên bên nào đông."]];
-const KIND = { "thong-cao": "Thông cáo", "thuc-thi": "Ghi chú thực thi", "du-phong": "Dự phóng", "bien-ban": "Biên bản", "phat-bieu": "Phát biểu", "dieu-tran": "Điều trần", "chinh-sach": "Thông báo chính sách" };
+const KIND = { "thong-cao": "Thông cáo", "thuc-thi": "Ghi chú thực thi", "du-phong": "Dự phóng", "bien-ban": "Biên bản", "phat-bieu": "Phát biểu", "dieu-tran": "Điều trần", "chinh-sach": "Thông báo chính sách", "quy-dinh": "Quy định ngân hàng", "khac": "Thông báo khác" };
 let FED = null, fedTab = "all";
 const getJ = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); });
 const fedList = () => FED ? Promise.resolve(FED) : getJ("data/fed/index.json").then(x => FED = x);
@@ -25,10 +25,10 @@ function pageFed(id) {
   fedList().then(() => alive() && fedHome()).catch(fail);
 }
 function fedHome() {
-  const say = k => k === "phat-bieu" || k === "dieu-tran", l = FED.filter(d => fedTab === "all" || (fedTab === "say") === say(d.kind));
+  const tab = k => k === "phat-bieu" || k === "dieu-tran" ? "say" : k === "quy-dinh" || k === "khac" ? "reg" : "fomc", l = FED.filter(d => fedTab === "all" || fedTab === tab(d.kind));
   view(`<h1>Fed Phát Biểu</h1><p class="m">Tài liệu từ trang chủ Fed, dịch sát nghĩa. Bấm vào câu để xem tiếng Anh gốc.</p>
 <a class="btn alt" style="display:inline-block;text-decoration:none" href="#/fed/tu-vung">Bí kíp đọc biên bản FOMC</a>
-<div class="seg" role="group" aria-label="Lọc">${[["all", "Tất cả"], ["fomc", "Họp FOMC"], ["say", "Phát biểu"]].map(([k, t]) => `<button data-f="${k}" aria-pressed="${fedTab === k}">${t}</button>`).join("")}</div>
+<div class="seg" role="group" aria-label="Lọc">${[["all", "Tất cả"], ["fomc", "Họp FOMC"], ["say", "Phát biểu"], ["reg", "Quy định"]].map(([k, t]) => `<button data-f="${k}" aria-pressed="${fedTab === k}">${t}</button>`).join("")}</div>
 ${l.map(d => `<a class="doc" href="#/fed/${esc(d.id)}"><span class="s m">${KIND[d.kind]}, ${day(d.date)}</span>${isNew(d) ? `<span class="new">Mới</span>` : ""}<b>${esc(d.title)}</b><span class="s m">${esc(d.lead)}</span></a>`).join("") || "<p>Chưa có bài nào.</p>"}
 <p class="s m" id="fc" style="margin-top:24px"></p><p class="s m">Bài do Claude dịch và tự kiểm tra mỗi sáng. Chỉ gồm tài liệu trên trang của Hội đồng Thống đốc, không có bài của các Fed khu vực. Khi cần chắc chắn, hãy đọc bản tiếng Anh. Để học, không phải khuyến nghị đầu tư.</p>`);
   getJ("data/fed/kiem-tra.json").then(x => { if ($("#fc")) $("#fc").textContent = `Claude kiểm tra trang Fed lần cuối: ${new Date(x.checked).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" })}.`; }, () => {});

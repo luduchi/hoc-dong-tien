@@ -17,7 +17,11 @@ SITE = "https://www.federalreserve.gov"
 FROM = "2026-12-01"
 # Biên bản cũ dùng để luyện đọc
 EXTRA = ["/monetarypolicy/fomcminutes20261028.htm", "/monetarypolicy/fomcminutes20260617.htm"]
-FEEDS = {"press_monetary": "chinh-sach", "speeches": "phat-bieu", "testimony": "dieu-tran"}
+# Tin cũ hơn FROM nhưng sát phần dự trữ: khảo sát ngân hàng về quản lý dự trữ
+EXTRA_KHAC = [("/newsevents/pressreleases/other20261120a.htm", "khac", "2026-11-20", "Survey of senior financial officers on reserve balance management")]
+FEEDS = {"press_monetary": "chinh-sach", "speeches": "phat-bieu", "testimony": "dieu-tran", "press_all": ""}
+# Từ press_all chỉ lấy hai nhóm này. Bỏ tin xử phạt (enforcement) và duyệt hồ sơ (orders)
+NHOM = {"bcreg": "quy-dinh", "other": "khac"}
 
 
 class Article(HTMLParser):
@@ -122,8 +126,13 @@ def main():
             date, url, title = parsedate_to_datetime(t("pubDate")).strftime("%Y-%m-%d"), t("link"), t("title")
             if date < FROM or not re.match(r"https://www\.federalreserve\.gov/.+\.htm$", url):
                 continue
-            who, _, rest = title.partition(", ") if kind != "chinh-sach" else ("", "", title)
-            k = "thong-cao" if "issues FOMC statement" in title else kind
+            if feed == "press_all":
+                m = re.search(r"/pressreleases/([a-z]+)\d{8}[a-z]\d*\.htm$", url)
+                if not m or m[1] not in NHOM: continue
+                who, rest, k = "", title, NHOM[m[1]]
+            else:
+                who, _, rest = title.partition(", ") if kind != "chinh-sach" else ("", "", title)
+                k = "thong-cao" if "issues FOMC statement" in title else kind
             try:
                 p = save(url, k, date, rest or title, who)
                 if p and kind == "chinh-sach": related(p, date)
@@ -131,6 +140,9 @@ def main():
                 bad.append(url); print(url, "lỗi", type(e).__name__, e)
     for u in EXTRA:
         try: save(SITE + u, "bien-ban", re.sub(r".*?(\d{4})(\d\d)(\d\d)\.htm", r"\1-\2-\3", u), "Minutes of the Federal Open Market Committee")
+        except Exception as e: bad.append(u); print(u, "lỗi", e)
+    for u, k, date, title in EXTRA_KHAC:
+        try: save(SITE + u, k, date, title)
         except Exception as e: bad.append(u); print(u, "lỗi", e)
     (OUT / "trang-thai.json").write_text(json.dumps({"errors": bad}, ensure_ascii=False) + "\n", encoding="utf-8")
     print("Lỗi:", bad or "không có")

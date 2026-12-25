@@ -95,7 +95,7 @@ App riêng nằm trong `theo-doi/`, link https://luduchi.github.io/hoc-dong-tien
 
 - `scripts/fetch_fed.py` tải nguyên văn từ trang chủ Fed vào `fed-goc/` mỗi khi GitHub chạy. Bản dịch viết trong `fed-dich/`, rồi `scripts/fed.py dung` ghép thành file cho app.
 - Cách dịch và bảng từ chỉ số người: đọc `fed-dich/HUONG_DAN.md` trước khi dịch.
-- Claude kiểm tra và dịch bài mới mỗi sáng theo lịch, chỉ báo khi có bài mới. Phạm vi: họp FOMC, chính sách tiền tệ, mọi bài phát biểu và điều trần. Không lấy tin xử phạt và quy định ngân hàng.
+- Claude kiểm tra và dịch bài mới mỗi sáng theo lịch, chỉ báo khi có bài mới. Phạm vi: họp FOMC, chính sách tiền tệ, mọi bài phát biểu và điều trần, quy định ngân hàng, thông báo khác (dự trữ, thanh toán). Không lấy tin xử phạt và duyệt hồ sơ ngân hàng.
 
 ## Lưu ý
 

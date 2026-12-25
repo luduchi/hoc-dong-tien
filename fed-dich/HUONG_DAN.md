@@ -34,6 +34,7 @@ Mỗi câu gốc một dòng dịch, đúng thứ tự, đủ số câu.
 - Thông cáo, ghi chú thực thi: dịch hết.
 - Biên bản: dịch đủ các đoạn về thị trường tiền tệ, dự trữ, repo, lạm phát, bàn về lãi suất, triển vọng, bỏ phiếu. Phần khác tóm tắt.
 - Phát biểu, điều trần: dịch đủ đoạn về lãi suất, lạm phát, thanh khoản, bảng cân đối. Phần khác tóm tắt. Bài không nói tới các chủ đề này thì chỉ dịch vài đoạn chính.
+- Quy định ngân hàng, thông báo khác: thông cáo thường ngắn, dịch hết. Trong `goi_y`, nói tin này có chạm tới dòng tiền không (vốn, thanh khoản, dự trữ, repo). Không liên quan thì nói thẳng là không.
 - Dự phóng: bảng mức giữa kèm số kỳ trước, và cách đọc.
 
 ## Dịch sát nghĩa
