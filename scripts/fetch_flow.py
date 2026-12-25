@@ -132,6 +132,9 @@ SOURCES = {
     "mmf_repo": [ofr("MMF-MMF_RP_TOT-M")],
     "mmf_fed": [ofr("MMF-MMF_RP_wFR-M")],
     "mmf_ust": [ofr("MMF-MMF_T_TOT-M")],
+    "mmf_agency": [ofr("MMF-MMF_AG_TOT-M")],
+    "mmf_bank": [ofr("MMF-MMF_BRA_TOT-M")],
+    "mmf_other": [ofr("MMF-MMF_OA_TOT-M")],
 }
 STEPS = ("onrrp", "iorb", "ceiling")
 

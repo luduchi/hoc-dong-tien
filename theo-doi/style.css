@@ -70,3 +70,5 @@ h3{font-size:16px;margin:14px 0 4px}.sum h3:first-child{margin-top:0}
 .voc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.voc.me{background:var(--soft);margin:0 -10px;padding:10px;border-radius:8px}
 /* Báo Cáo Kinh Tế */
 .bc{display:block;width:calc(100% + 32px);margin:0 -16px 8px;height:70vh;border:0}
+.mo{border-bottom:1px solid var(--line);padding:4px 0 8px}.mo .kv{border:0;padding:6px 0 2px}.mo p{margin:0 0 3px}
+.kv span:last-child{white-space:nowrap}

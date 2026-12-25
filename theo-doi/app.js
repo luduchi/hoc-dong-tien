@@ -31,7 +31,7 @@ function sheet(h, after) {
 }
 dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
 dlg.onclose = () => { dlg.innerHTML = ""; };
-const foot = () => `<p class="s m" style="margin-top:28px">App kiểm tra nguồn lần cuối ${new Date(META.checked).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" })}.${META.errors.length ? ` Đang dùng số cũ cho: ${esc(META.errors.join(", "))}.` : ""} Nguồn: Fed (H.4.1, qua FRED), New York Fed, Kho bạc Mỹ, OFR. Để học, không phải khuyến nghị đầu tư. <a href="../">Mở app học</a></p>`;
+const foot = () => `<p class="s m" style="margin-top:28px"><b>Ngày của số liệu:</b> ON RRP ${day(lastRow("rrp")[0])}, TGA ${day(lastRow("tga")[0])}, SOFR ${day(lastRow("sofr")[0])}, năm ô ${day(WED[WED.length - 1])}, MMF ${day(lastRow("mmf_total")[0])}. App đi lấy số lúc ${new Date(META.checked).toLocaleString("vi-VN", { dateStyle: "short", timeStyle: "short" })}, mỗi nguồn công bố theo nhịp riêng.${META.errors.length ? ` Đang dùng số cũ cho: ${esc(META.errors.join(", "))}.` : ""} Nguồn: Fed (H.4.1, qua FRED), New York Fed, Kho bạc Mỹ, OFR. Để học, không phải khuyến nghị đầu tư. <a href="../">Mở app học</a></p>`;
 
 /* ---------- 5 ô ---------- */
 const st = { mode: "week", end: null, a: null, b: null, open: false, text: "" };
@@ -143,14 +143,16 @@ const TIP = {
   issue: ["Kho bạc phát hành ròng", "Bán nợ mới trừ nợ cũ đáo hạn, chỉ tính chứng khoán bán ra thị trường. Số dương: Kho bạc hút tiền về TGA và dealer có thêm trái phiếu cần vay repo để giữ. Phần Fed đổi trái phiếu đáo hạn lấy trái phiếu mới cũng nằm trong số này."],
   repo: ["Repo qua đêm", "Nơi tiền mặt gặp trái phiếu. Lãi repo vượt IORB là dấu hiệu tiền bớt dồi dào. SRF là cửa vay dự phòng của Fed: SRF bằng 0 mà SOFR cao vẫn có thể xảy ra, vì không phải ai cũng vào được và có người ngại dùng."],
   dealer: ["Primary dealer", "Số trái phiếu Kho bạc dealer giữ ròng, không gồm trái phiếu chống lạm phát (TIPS). Dealer thường vay repo để có tiền giữ số này. Ôm càng nhiều, nhu cầu repo càng lớn. Số công bố chậm hơn một tuần."],
-  mmf: ["Ba cửa của MMF", "MMF đặt tiền vào ba cửa chính: ON RRP, repo tư nhân và T-bill. Tiền nghiêng về cửa trả lãi tốt hơn. Số lấy từ OFR, cuối mỗi tháng."],
+  mmf: ["Ba cửa của MMF", "MMF đặt phần lớn tiền vào ba cửa: ON RRP, repo tư nhân và nợ Kho bạc (gồm T-bill và các loại khác). Tiền nghiêng về cửa trả lãi tốt hơn. Số lấy từ OFR, cuối mỗi tháng."],
 };
 function pageTang() {
   const to = WED[WED.length - 1], from = WED[WED.length - 2], A = boxes(from), B = boxes(to), d = i => B[i] - A[i];
   const span = `${day(to).slice(0, 5)} so với ${day(from)}`;
   const io = lastRow("iorb"), ce = lastRow("ceiling")[1], so = lastRow("sofr"), tg = lastRow("tgcr"), s9 = lastRow("sofr99"), sr = lastRow("srf"), de = S.dealer, d1 = de[de.length - 1], d0 = de[de.length - 2];
   const nd = lastRow("net_bill")[0], ns = shift(nd, -6), net = k => S[k].filter(r => r[0] >= ns).reduce((a, r) => a + r[1], 0), nb = net("net_bill"), nc = net("net_coupon");
-  const md = lastRow("mmf_total")[0], mt = at("mmf_total", md)[1], M = k => { const r = at(k, md); return r && r[0] === md ? r[1] : null; }, mf = M("mmf_fed"), mr = M("mmf_repo"), mu = M("mmf_ust");
+  const md = lastRow("mmf_total")[0], mt = at("mmf_total", md)[1], M = k => { const r = at(k, md); return r && r[0] === md ? r[1] : null; }, mr = M("mmf_repo"), mf = mr == null ? null : M("mmf_fed") || 0, mu = M("mmf_ust");
+  const mo = MMF_OTHER.map(o => ({ ...o, v: M(o.k) })), ms = mo.some(o => o.v == null) ? null : mo.reduce((a, o) => a + o.v, 0);
+  const other = `${mo.map(o => `<div class="mo"><div class="kv"><span><b>${o.n}</b></span><span>${o.v == null ? "chưa có" : nf(o.v, 0) + " tỷ"}</span></div><p class="s">${o.x} <span class="m">${o.y}</span></p><p class="s m">Mã số liệu OFR: ${o.src}</p></div>`).join("")}${ms == null ? "" : `<div class="kv"><span><b>Cộng tài sản khác</b></span><span>${nf(ms, 0)} tỷ</span></div>`}<p class="s m">Nguồn: <a href="${OFR_URL}" target="_blank" rel="noopener">OFR, U.S. Money Market Fund Data Release</a>, tổng hợp từ báo cáo N-MFP mà các quỹ nộp cho Ủy ban Chứng khoán Mỹ (SEC). Kỳ ${day(md)}.</p>`;
   const card = (id, c, t, v, x, s, old) => `<button class="tc" data-t="${id}" style="--c:${c}"><b>${t}</b><span class="v">${v}</span>${x || ""}<small class="${old ? "old" : ""}">${s}</small></button>`;
   const link = t => `<div class="link">${t}</div>`;
   view(`<h1>Sơ đồ tầng</h1><p class="m">Từ lãi suất Fed đến repo, dealer và MMF. Bấm vào từng thẻ để đọc giải thích.</p>
@@ -164,12 +166,14 @@ ${link("Ô khác phình ra thì dự trữ xẹp")}
 ${link("Dự trữ là nguồn tiền cho repo")}
 <h2 style="margin-top:8px">4. Repo, Kho bạc và dealer</h2><div class="tier">${card("repo", "var(--tga)", "Repo qua đêm", "SOFR " + pct(so[1]), `<span class="d">${bp(so[1] - at("iorb", so[0])[1])} so với IORB</span>`, `TGCR ${pct(tg[1])}, 1% cao nhất ${pct(s9[1])}, ngày ${day(so[0]).slice(0, 5)}`)}${card("repo", "var(--dn)", "Vay SRF", nf(sr[1], sr[1] < 1 ? 3 : 1) + " tỷ", "", `Ngày ${day(sr[0])}`)}${card("issue", "var(--for)", "Phát hành ròng", sg(nb + nc) + " tỷ", `<span class="d m">T-bill ${sg(nb)}, còn lại ${sg(nc)}</span>`, `Cộng từ ${day(ns).slice(0, 5)} đến ${day(nd)}`)}${card("dealer", "var(--oth)", "Dealer giữ ròng", nf(d1[1], 0) + " tỷ", chg(d1[1] - d0[1]), `${day(d1[0]).slice(0, 5)} so với ${day(d0[0])}${T(so[0]) - T(d1[0]) > 1e9 ? ", số cũ" : ""}`, T(so[0]) - T(d1[0]) > 1e9)}</div>
 ${link("Dealer vay, MMF cho vay")}
-<h2 style="margin-top:8px">5. Ba cửa của MMF</h2><p class="s m">Cuối tháng ${day(md).slice(3)}. MMF có tổng cộng ${nf(mt, 0)} tỷ USD.</p>
-<div class="tier" style="--n:3">${[["ON RRP", mf, "var(--rrp)"], ["Repo tư nhân", mr != null && mf != null ? mr - mf : null, "var(--res)"], ["Nợ Kho bạc", mu, "var(--for)"]].map(([t, v, c]) => card("mmf", c, t, v == null ? "chưa có" : nf(v, 0), "", v == null ? "" : nf(v / mt * 100, 0) + "% tài sản")).join("")}</div>
-<div id="c3"></div>${foot()}`);
-  $$("[data-t]").forEach(b => b.onclick = () => { const t = b.dataset.t; t.startsWith("b-") ? boxSheet(t.slice(2)) : sheet(`<h2>${TIP[t][0]}</h2><p>${TIP[t][1]}</p>`); });
-  const fed = new Map(S.mmf_fed);
-  chart($("#c3"), { name: "Ba cửa của MMF", unit: " tỷ", dec: 0, span: "Từ 2022", series: [{ n: "Repo tư nhân", c: "var(--res)", p: S.mmf_repo.filter(r => fed.has(r[0])).map(r => [r[0], Math.round((r[1] - fed.get(r[0])) * 10) / 10]) }, { n: "ON RRP", c: "var(--rrp)", p: S.mmf_fed }, { n: "Nợ Kho bạc", c: "var(--for)", p: S.mmf_ust }] });
+<h2 style="margin-top:8px">5. MMF đang để tiền ở đâu?</h2><p class="s m">Số cuối tháng ${day(md).slice(3)}. Ba cửa chính cộng tài sản khác bằng tổng ${nf(mt, 0)} tỷ USD.</p>
+<div class="tier">${[["ON RRP", mf, "var(--rrp)"], ["Repo tư nhân", mr != null && mf != null ? mr - mf : null, "var(--res)"], ["Nợ Kho bạc", mu, "var(--for)"], ["Tài sản khác", ms, "var(--oth)"]].map(([t, v, c]) => card(t === "Tài sản khác" ? "mmfo" : "mmf", c, t, v == null ? "chưa có" : nf(v, 0), "", v == null ? "" : nf(v / mt * 100, 0) + "% tài sản")).join("")}</div>
+<h3>Tài sản khác gồm những gì?</h3>${other}<h3>Thay đổi qua thời gian</h3><p class="s m">Tỷ USD, số cuối tháng. Bốn đường vẽ riêng, không cộng dồn.</p><div id="c3"></div>${foot()}`);
+  $$("[data-t]").forEach(b => b.onclick = () => { const t = b.dataset.t; t === "mmfo" ? sheet(`<h2>Tài sản khác của MMF</h2><p>Phần tiền MMF không đặt ở ON RRP, repo tư nhân hay nợ Kho bạc.</p>${other}`) : t.startsWith("b-") ? boxSheet(t.slice(2)) : sheet(`<h2>${TIP[t][0]}</h2><p>${TIP[t][1]}</p>`); });
+  /* Tháng OFR không ghi khoản nào với Fed: các đối tác khác cộng lại đã đủ tổng repo, nên ON RRP bằng 0 */
+  const fed = new Map(S.mmf_repo.map(r => [r[0], 0])); S.mmf_fed.forEach(r => fed.set(r[0], r[1]));
+  const oth = S.mmf_agency.filter(r => MMF_OTHER.every(o => (at(o.k, r[0]) || [])[0] === r[0])).map(r => [r[0], Math.round(MMF_OTHER.reduce((a, o) => a + at(o.k, r[0])[1], 0) * 10) / 10]);
+  chart($("#c3"), { name: "MMF để tiền ở đâu", unit: " tỷ", dec: 0, span: "Từ 2022", series: [{ n: "Repo tư nhân", c: "var(--res)", p: S.mmf_repo.map(r => [r[0], Math.round((r[1] - fed.get(r[0])) * 10) / 10]) }, { n: "ON RRP", c: "var(--rrp)", p: [...fed] }, { n: "Nợ Kho bạc", c: "var(--for)", p: S.mmf_ust }, { n: "Tài sản khác", c: "var(--oth)", p: oth }] });
 }
 
 /* ---------- Lãi suất ---------- */
