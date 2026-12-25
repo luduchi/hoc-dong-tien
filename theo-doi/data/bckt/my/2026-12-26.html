@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Mỹ & Fed</title>
+<meta name="claude:search" content="Báo cáo kinh tế Mỹ hằng ngày kiểu bản tin/gazette, theo dõi thị trường chứng khoán, trái phiếu, hàng hóa, chính sách tài khóa Nhà Trắng và chính sách tiền tệ Fed trong 24 giờ qua. Có dải số liệu nóng, biểu đồ thanh ngành, hộp trích dẫn Trump/Fed, mục lục và chú thích nguồn đánh số. Giống ấn phẩm chị em 'Bản tin Kinh tế Việt Nam'.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#eef0e3; --paper-2:#f7f8f0; --ink:#1a231c; --ink-2:#45503f; --muted:#7c8571;
+    --line:#c7cab5; --accent:#9c2b2b; --gold:#8a6a2f; --good:#2f6b3a; --down:#35618f; --chip:#e2e4d3;
+    --font-display:'Fraunces', Georgia, serif;
+    --font-body:'Source Sans 3', system-ui, sans-serif;
+    --font-mono:'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+    /* Layout: masthead -> stat strip (4 tiles) -> TOC (2 col) -> Part 1 -> Part 2 -> outlook -> sources */
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+      --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+    --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--accent); color:var(--paper-2);}
+
+  .wrap{max-width:860px; margin:0 auto; padding:0 20px 80px;}
+
+  /* MASTHEAD */
+  .masthead{
+    padding:28px 0 20px;
+    border-bottom:3px solid var(--ink);
+  }
+  .kicker-row{
+    display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;
+    font-family:var(--font-mono); font-size:11.5px; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--muted); margin-bottom:14px;
+  }
+  .kicker-row b{color:var(--accent);}
+  h1.title{
+    font-family:var(--font-display); font-weight:700; font-size:clamp(34px,6vw,54px);
+    line-height:1.04; margin:0 0 10px; text-wrap:balance; letter-spacing:-0.01em;
+  }
+  .dek{
+    font-family:var(--font-display); font-style:italic; font-weight:500;
+    font-size:17px; color:var(--ink-2); max-width:62ch; margin:0;
+  }
+  .dek .et{font-family:var(--font-mono); font-style:normal; font-size:13px; color:var(--muted);}
+
+  /* STAT STRIP */
+  .stat-strip{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line); margin:22px 0 28px;
+  }
+  .stat{
+    background:var(--paper-2); padding:14px 14px 12px;
+    display:flex; flex-direction:column; gap:4px;
+  }
+  .stat .lbl{font-family:var(--font-mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--muted);}
+  .stat .val{font-family:var(--font-mono); font-size:clamp(17px,2.6vw,22px); font-weight:600; font-variant-numeric:tabular-nums; letter-spacing:-0.01em;}
+  .stat .chg{font-family:var(--font-mono); font-size:12.5px; font-weight:600; font-variant-numeric:tabular-nums;}
+  .chg.up{color:var(--good);} .chg.down{color:var(--down);} .chg.flat{color:var(--muted);}
+  @media (max-width:560px){ .stat-strip{grid-template-columns:repeat(2,1fr);} }
+
+  /* TOC */
+  .toc{
+    background:var(--paper-2); border:1px solid var(--line); padding:18px 22px; margin:0 0 36px;
+  }
+  .toc-title{font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 10px;}
+  .toc-cols{display:grid; grid-template-columns:1fr 1fr; gap:6px 28px;}
+  .toc-cols a{display:block; font-size:14.5px; color:var(--ink-2); text-decoration:none; padding:3px 0; border-bottom:1px dotted var(--line);}
+  .toc-cols a:hover{color:var(--accent);}
+  @media (max-width:560px){ .toc-cols{grid-template-columns:1fr;} }
+
+  /* SECTIONS */
+  .part-head{
+    margin:48px 0 6px; padding-top:10px; border-top:3px double var(--ink);
+  }
+  .part-eyebrow{font-family:var(--font-mono); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:600;}
+  h2.part-title{font-family:var(--font-display); font-size:clamp(26px,4vw,34px); font-weight:700; margin:4px 0 0;}
+  h3.sec{
+    font-family:var(--font-display); font-weight:600; font-size:21px; margin:34px 0 10px;
+    padding-bottom:6px; border-bottom:1px solid var(--line); scroll-margin-top:14px;
+  }
+  h4.sub{font-family:var(--font-body); font-weight:700; font-size:15px; margin:20px 0 6px; color:var(--ink);}
+  p{margin:0 0 14px; font-size:16px;}
+  p.lead{font-size:17.5px; color:var(--ink-2);}
+  strong{font-weight:700;}
+  a{color:var(--down);}
+  a:hover{color:var(--accent);}
+
+  /* PULL QUOTE */
+  .pull{
+    margin:26px 0; padding:16px 0; border-top:1px solid var(--accent); border-bottom:1px solid var(--accent);
+  }
+  .pull p{
+    font-family:var(--font-display); font-style:italic; font-weight:500; font-size:21px;
+    color:var(--ink); line-height:1.38; margin:0 0 6px;
+  }
+  .pull cite{font-family:var(--font-mono); font-style:normal; font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em;}
+
+  /* NOTE BOX */
+  .note{
+    border-left:3px solid var(--gold); background:var(--chip); padding:12px 16px; margin:20px 0;
+    font-size:14.5px; color:var(--ink-2);
+  }
+  .note b{color:var(--ink); font-weight:700;}
+
+  /* BAR CHART */
+  .barchart{margin:18px 0 10px;}
+  .barchart .cap{font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:10px;}
+  .bar-row{display:flex; align-items:center; gap:10px; margin:7px 0;}
+  .bar-row .name{width:150px; flex:0 0 150px; font-size:13px; color:var(--ink-2);}
+  .bar-track{flex:1; height:16px; background:var(--chip); position:relative; border-radius:2px;}
+  .bar-fill{height:100%; border-radius:2px;}
+  .bar-fill.good{background:var(--good);} .bar-fill.down{background:var(--down);}
+  .bar-row .num{width:54px; flex:0 0 54px; text-align:right; font-family:var(--font-mono); font-size:12.5px; font-weight:600; font-variant-numeric:tabular-nums;}
+  @media (max-width:560px){ .bar-row .name{width:92px; flex-basis:92px; font-size:11.5px;} }
+
+  /* SVG line chart */
+  .linechart{margin:18px 0; border:1px solid var(--line); background:var(--paper-2); padding:14px 16px 10px;}
+  .linechart .cap{font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:6px;}
+  .linechart svg{width:100%; height:auto; display:block;}
+  .linechart text{font-family:var(--font-mono); fill:var(--muted);}
+
+  table.datatable{width:100%; border-collapse:collapse; margin:16px 0; font-size:14px;}
+  table.datatable th, table.datatable td{padding:7px 10px; border-bottom:1px solid var(--line); text-align:right;}
+  table.datatable th:first-child, table.datatable td:first-child{text-align:left;}
+  table.datatable th{font-family:var(--font-mono); font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); font-weight:600;}
+  table.datatable td{font-variant-numeric:tabular-nums;}
+  .tbl-wrap{overflow-x:auto;}
+
+  ul.plain{padding-left:20px; margin:0 0 16px;}
+  ul.plain li{margin-bottom:7px; font-size:15.5px;}
+
+  .conclusion{
+    margin-top:46px; padding:20px 22px; background:var(--paper-2); border:1px solid var(--line);
+  }
+  .conclusion h3{margin-top:0;}
+
+  footer.sources{
+    margin-top:50px; padding-top:18px; border-top:3px solid var(--ink);
+  }
+  footer.sources h3{font-family:var(--font-mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 14px;}
+  footer.sources ol{padding-left:22px; margin:0;}
+  footer.sources li{font-size:13px; color:var(--ink-2); margin-bottom:8px; word-break:break-word;}
+  footer.sources a{font-size:13px;}
+
+  .masthead-foot{
+    font-family:var(--font-mono); font-size:11px; color:var(--muted); text-align:center; margin-top:60px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="masthead">
+    <div class="kicker-row">
+      <span><b>Báo cáo Kinh tế Mỹ &amp; Fed</b> · Ấn bản hằng ngày</span>
+      <span>Thứ Bảy, 26/12/2026</span>
+    </div>
+    <h1 class="title">Nước Mỹ nghỉ lễ, nhưng ba quả bom hẹn giờ vẫn tích tắc</h1>
+    <p class="dek">Phố Wall đóng cửa mừng Giáng sinh, nhưng gia hạn đình chiến thương mại Mỹ–Trung, hạn chót ký luật kiểm soát xuất khẩu chip AI và thế đối đầu Trump–Fed quanh lãi suất đều đang chờ ngày 1/1. <span class="et">Khung thời gian: 06:05 25/12 – 06:05 26/12/2026 (giờ Việt Nam) · tương ứng 18:05 24/12 – 18:05 25/12/2026 (ET)</span></p>
+  </div>
+
+  <div class="stat-strip">
+    <div class="stat">
+      <span class="lbl">S&amp;P 500 (đóng phiên 24/12)</span>
+      <span class="val">7.430,93</span>
+      <span class="chg up">▲ 0,71%</span>
+    </div>
+    <div class="stat">
+      <span class="lbl">Dow Jones (đóng phiên 24/12)</span>
+      <span class="val">50.539,15</span>
+      <span class="chg up">▲ 0,86%</span>
+    </div>
+    <div class="stat">
+      <span class="lbl">Lợi suất TPCP Mỹ kỳ hạn 10 năm</span>
+      <span class="val">~5,03%</span>
+      <span class="chg flat">đi ngang</span>
+    </div>
+    <div class="stat">
+      <span class="lbl">Vàng (giao ngay)</span>
+      <span class="val">~3.650 USD/oz</span>
+      <span class="chg up">▲ ~0,8%</span>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <p class="toc-title">Mục lục</p>
+    <div class="toc-cols">
+      <a href="#p1-thitruong">Phần 1.1 — Chứng khoán nghỉ lễ, Dow dẫn đầu tuần tăng</a>
+      <a href="#p2-hientrang">Phần 2.1 — Không có sự kiện Fed trong 24 giờ qua</a>
+      <a href="#p1-truce">Phần 1.2 — Mỹ–Trung gia hạn đình chiến đến 10/7/2027</a>
+      <a href="#p2-hientrang2">Phần 2.2 — Hiện trạng chính sách: đã tăng, có thể tăng tiếp</a>
+      <a href="#p1-chip">Phần 1.3 — Hạn chót 1/1: ký, phủ quyết hay để mặc nhiên</a>
+      <a href="#p2-trump-fed">Phần 2.3 — Trump và Warsh: mâu thuẫn chưa dứt</a>
+      <a href="#p1-pce">Phần 1.4 — Lạm phát PCE tháng 11 và các số liệu khác</a>
+      <a href="#p2-lich">Phần 2.4 — Lịch sắp tới: FOMC 27–28/1/2027</a>
+      <a href="#p1-truth">Phần 1.5 — Mạng xã hội của Trump trong 24 giờ qua</a>
+      <a href="#ketluan">Kết luận &amp; triển vọng ngắn hạn</a>
+    </div>
+  </nav>
+
+  <!-- ================= PHẦN 1 ================= -->
+  <div class="part-head">
+    <div class="part-eyebrow">Phần 1</div>
+    <h2 class="part-title">Kinh tế Mỹ &amp; chính sách tài khóa</h2>
+  </div>
+
+  <p class="lead">Thứ Sáu 25/12 là ngày lễ liên bang, Sở Giao dịch Chứng khoán New York (NYSE) và Nasdaq đóng cửa, không có phiên giao dịch mới nào diễn ra trong đúng khung 24 giờ của báo cáo này. Phiên gần nhất — nửa ngày Giáng sinh (Christmas Eve) hôm thứ Năm 24/12, đóng cửa sớm lúc 13:00 ET, vừa chạm mép ngoài khung 24 giờ — vẫn được dùng làm mức tham chiếu "hiện tại" vì đó là dữ liệu thị trường mới nhất hiện có. Ba mạch tin chi phối phiên đó và vẫn đang chờ ngã ngũ: việc Mỹ–Trung gia hạn đình chiến thuế quan, số phận luật kiểm soát xuất khẩu chip AI đang nằm trên bàn ông Trump, và báo cáo lạm phát PCE tháng 11 công bố ngay trước kỳ nghỉ.</p>
+
+  <h3 class="sec" id="p1-thitruong">1.1 — Thị trường nghỉ lễ, nhưng tuần của Dow là tuần thắng</h3>
+  <p>Trong phiên rút gọn Giáng sinh (24/12, đóng cửa 13:00 ET), cả ba chỉ số chính của Mỹ cùng tăng: <strong>S&amp;P 500</strong> đóng cửa ở 7.430,93 điểm, tăng 52,49 điểm (+0,71%); <strong>Dow Jones</strong> tăng mạnh nhất với 432,69 điểm (+0,86%) lên 50.539,15 điểm — vùng điểm cao kỷ lục, lần đầu tiên chốt phiên trên ngưỡng 50.000 trong một tuần "Santa Claus rally"; <strong>Nasdaq Composite</strong> tăng 158,19 điểm (+0,63%) lên 25.187,15 điểm; <strong>Russell 2000</strong> (cổ phiếu vốn hóa nhỏ) tăng 0,47% lên 2.701,40 điểm <a href="#src-2">[2]</a><a href="#src-3">[3]</a>.</p>
+  <p>Tính cả tuần (giao dịch rút ngắn do hai ngày lễ), Dow tăng 1,95%, S&amp;P 500 tăng 1,78%, Nasdaq tăng 1,2%. Lũy kế từ đầu năm, S&amp;P 500 đã tăng 8,6%, Dow tăng 5,2%, Nasdaq tăng 8,4%, Russell 2000 tăng 8,8% <a href="#src-3">[3]</a>. Khối lượng giao dịch phiên 24/12 chỉ khoảng 10,4 tỷ cổ phiếu, chưa bằng 60% mức trung bình 18,6 tỷ cổ phiếu/phiên — đặc trưng của một phiên nghỉ lễ thưa thớt nhà đầu tư tổ chức <a href="#src-3">[3]</a>.</p>
+
+  <div class="barchart">
+    <p class="cap">Hiệu suất theo nhóm ngành S&amp;P 500, phiên 24/12 (toàn bộ 11 nhóm ngành đều tăng điểm; 6 nhóm có số liệu công bố)</p>
+    <div class="bar-row"><span class="name">Dịch vụ viễn thông</span><div class="bar-track"><div class="bar-fill good" style="width:100%"></div></div><span class="num">+1,21%</span></div>
+    <div class="bar-row"><span class="name">Bất động sản</span><div class="bar-track"><div class="bar-fill good" style="width:98%"></div></div><span class="num">+1,19%</span></div>
+    <div class="bar-row"><span class="name">Tài chính</span><div class="bar-track"><div class="bar-fill good" style="width:87%"></div></div><span class="num">+1,05%</span></div>
+    <div class="bar-row"><span class="name">Y tế</span><div class="bar-track"><div class="bar-fill good" style="width:79%"></div></div><span class="num">+0,96%</span></div>
+    <div class="bar-row"><span class="name">Tiêu dùng không thiết yếu</span><div class="bar-track"><div class="bar-fill good" style="width:43%"></div></div><span class="num">+0,52%</span></div>
+    <div class="bar-row"><span class="name">Công nghệ</span><div class="bar-track"><div class="bar-fill good" style="width:37%"></div></div><span class="num">+0,45%</span></div>
+  </div>
+  <p>Đáng chú ý, nhóm công nghệ — vốn dẫn dắt thị trường suốt năm nhờ làn sóng đầu tư AI — lại xếp cuối bảng tăng điểm trong phiên này. Cổ phiếu bán dẫn phân hóa: Nvidia đóng cửa quanh 141,83 USD (+~0,7%) sau khi hồi phục từ đợt bán tháo đầu tuần, nhưng chỉ số bán dẫn Philadelphia (SOX) vẫn giảm nhẹ khoảng 0,9%, với AMD giảm 1,34%, Micron giảm 1,41% và Marvell giảm 2,4% — phản ánh tâm lý thận trọng của nhà đầu tư trước khả năng Tổng thống Trump ký ban hành luật kiểm soát xuất khẩu chip AI sang Trung Quốc (xem mục 1.3) <a href="#src-4">[4]</a>.</p>
+
+  <div class="linechart">
+    <p class="cap">S&amp;P 500 — ba phiên gần nhất trước kỳ nghỉ (điểm đóng cửa)</p>
+    <svg viewBox="0 0 600 160" preserveAspectRatio="xMidYMid meet">
+      <line x1="40" y1="20" x2="40" y2="130" stroke="var(--line)" stroke-width="1"/>
+      <line x1="40" y1="130" x2="580" y2="130" stroke="var(--line)" stroke-width="1"/>
+      <polyline points="80,112 330,78 580,20" fill="none" stroke="var(--good)" stroke-width="2.5"/>
+      <circle cx="80" cy="112" r="4" fill="var(--good)"/>
+      <circle cx="330" cy="78" r="4" fill="var(--good)"/>
+      <circle cx="580" cy="20" r="4" fill="var(--good)"/>
+      <text x="80" y="148" font-size="12" text-anchor="middle">Th.Ba 22/12</text>
+      <text x="330" y="148" font-size="12" text-anchor="middle">Th.Tư 23/12</text>
+      <text x="580" y="148" font-size="12" text-anchor="end">Th.Năm 24/12</text>
+      <text x="80" y="104" font-size="12" text-anchor="middle" fill="var(--ink-2)">7.318,07</text>
+      <text x="330" y="70" font-size="12" text-anchor="middle" fill="var(--ink-2)">7.378,44</text>
+      <text x="565" y="34" font-size="12" text-anchor="end" fill="var(--ink-2)">7.430,93</text>
+    </svg>
+  </div>
+  <p>Thị trường hồi phục sau phiên giảm hôm thứ Ba 22/12 (S&amp;P 500 giảm 0,4%, Nasdaq giảm 1,1%, chấm dứt chuỗi tăng dài nhất kể từ tháng 10) khi cổ phiếu chip bị bán tháo ngay sau khi Hạ viện thông qua dự luật kiểm soát xuất khẩu chip AI. Đà hồi phục được củng cố thêm trong phiên 24/12 nhờ tin Mỹ–Trung gia hạn đình chiến thương mại và giá dầu hạ nhiệt <a href="#src-1">[1]</a><a href="#src-4">[4]</a>.</p>
+  <p>Các chỉ báo thị trường khác tính đến chốt phiên 24/12: lợi suất trái phiếu Kho bạc kỳ hạn 10 năm quanh <strong>5,03%</strong>, gần như đi ngang và vẫn ở vùng cao nhất nhiều năm; chỉ số biến động VIX giảm khoảng 5,5% xuống 14,82 điểm, cho thấy tâm lý thị trường khá bình thản dịp cuối năm; giá dầu WTI giảm nhẹ khoảng 1% xuống quanh 80,70–80,90 USD/thùng, nối tiếp đà giảm mạnh hơn (khoảng 3,5%, xuống 88,13 USD/thùng với dầu Brent) hôm thứ Tư sau khi ông Trump nói không có kế hoạch hành động quân sự ngay với Iran; vàng giao ngay tăng khoảng 0,8–0,9% lên quanh 3.650 USD/ounce <a href="#src-2">[2]</a><a href="#src-4">[4]</a><a href="#src-5">[5]</a>.</p>
+  <p>Đồng đô la Mỹ tiếp tục xu hướng mạnh lên: chỉ số DXY vượt 106,6 điểm trong tuần, đánh dấu tuần tăng thứ tám liên tiếp — chuỗi tăng dài nhất trong khoảng hai năm. Giới phân tích quy đà tăng này cho ba yếu tố: lạm phát dai dẳng (lạm phát toàn phần 3,7% trong tháng 11), kỳ vọng Fed còn tăng lãi suất thêm trong năm 2027, và nhu cầu trú ẩn an toàn sau khi Nasdaq giảm 3,7% trong tháng 11 vì lo ngại định giá nhóm cổ phiếu AI <a href="#src-6">[6]</a>.</p>
+
+  <h3 class="sec" id="p1-truce">1.2 — Mỹ–Trung gia hạn đình chiến thương mại đến 10/7/2027</h3>
+  <p>Diễn biến tài khóa/thương mại quan trọng nhất trong vài ngày qua: chính quyền Trump xác nhận hôm thứ Tư (23/12) rằng Mỹ và Trung Quốc đã nhất trí gia hạn thỏa thuận đình chiến thuế quan — còn gọi là "Thỏa thuận Busan" — thêm 6 tháng, từ hạn chót cũ 10/1/2027 sang <strong>10/7/2027</strong>. Việc gia hạn giúp ngăn nguy cơ hai bên quay lại áp thuế đối ứng ba chữ số như giai đoạn căng thẳng nhất của cuộc chiến thương mại, đồng thời cho doanh nghiệp hai nước thêm thời gian hoạch định chi phí trong nửa đầu năm 2027 <a href="#src-7">[7]</a><a href="#src-8">[8]</a><a href="#src-9">[9]</a>.</p>
+  <p>Giới giao dịch coi đây là nguyên nhân chính giúp nhóm cổ phiếu vốn hóa lớn và Dow Jones bứt phá trong phiên 24/12 — Dow là chỉ số tăng mạnh nhất trong ba chỉ số chính, đồng thời là động lực chính giúp thị trường ổn định sau một tuần có nhiều biến động vì tin tức chip bán dẫn <a href="#src-4">[4]</a>. Tuy nhiên, giới quan sát lưu ý đây là lần gia hạn tạm thời thứ nhiều trong năm — tương tự các lần gia hạn hồi tháng 9 — và chưa phải một thỏa thuận thương mại toàn diện, dài hạn giữa hai nước.</p>
+
+  <h3 class="sec" id="p1-chip">1.3 — Hạn chót 1/1: ông Trump phải ký, phủ quyết, hay để luật tự động có hiệu lực</h3>
+  <p>Mạch tin chính sách gây xáo trộn thị trường nhiều nhất tuần qua là số phận của <strong>Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu năm 2026</strong> (Export Controls Modernization Act of 2026) — dự luật siết chặt xuất khẩu chip AI tiên tiến sang Trung Quốc, bổ sung cơ chế chống buôn lậu chip, tăng quyền giám sát của Quốc hội với các giấy phép xuất khẩu, và gây sức ép buộc các đồng minh như Hà Lan, Nhật Bản siết xuất khẩu thiết bị sản xuất chip. Hạ viện thông qua với tỷ lệ áp đảo 331–0 hôm thứ Hai 21/12, sau khi Thượng viện đã thông qua với sự đồng thuận tuyệt đối cuối tuần trước đó <a href="#src-10">[10]</a><a href="#src-11">[11]</a>.</p>
+  <p>Dự luật ra đời sau "vụ bê bối Nvidia": giới chức Mỹ cáo buộc CEO Nvidia Jensen Huang có quan hệ tình cảm với một phụ nữ tên Alice Huang, người bị một số quan chức Mỹ cho là có liên hệ với tình báo Trung Quốc (Trung Quốc bác bỏ cáo buộc này); song song đó, có bằng chứng cho thấy các công ty Trung Quốc vẫn tiếp cận được chip AI của Nvidia bất chấp lệnh cấm hiện hành, và tình báo Mỹ phát hiện chip Nvidia trong drone do Iran chế tạo, được cho là chuyển qua ngả Trung Quốc và Đông Nam Á để né lệnh trừng phạt <a href="#src-10">[10]</a><a href="#src-13">[13]</a>.</p>
+  <p>Ông Trump nhận dự luật từ Quốc hội ngày 21/12 và có đến <strong>1/1/2027</strong> để ký ban hành hoặc phủ quyết; nếu không hành động trong thời hạn đó, dự luật mặc nhiên trở thành luật mà không cần chữ ký của ông (vì Thượng viện vẫn duy trì các phiên họp ngắn trong kỳ nghỉ, nên ông không thể dùng "phủ quyết bỏ túi" — pocket veto). Nếu ông phủ quyết, Quốc hội cần đa số hai phần ba ở cả hai viện để lật ngược — về lý thuyết khả thi vì cả hai viện từng thông qua với sự đồng thuận gần như tuyệt đối, nhưng Quốc hội hiện tại đã kết thúc kỳ họp nên các nghị sĩ phải quay lại Washington để bỏ phiếu phủ quyết trước ngày 3/1; nếu không kịp, dự luật "chết" và phe Dân chủ — sẽ nắm quyền kiểm soát cả hai viện trong Quốc hội khóa mới — có thể phải trình lại từ đầu <a href="#src-10">[10]</a><a href="#src-13">[13]</a>.</p>
+
+  <div class="pull">
+    <p>"Đạo luật này nhiều khả năng sẽ gây ra một cuộc chiến thương mại quy mô lớn, và còn tệ hơn thế. — Thị trường chip đang sụp đổ!"</p>
+    <cite>Donald Trump · tin nhắn văn bản gửi phóng viên Wall Street Journal lúc khoảng 2 giờ sáng, thứ Tư 23/12/2026 — không phải bài đăng Truth Social</cite>
+  </div>
+
+  <p>Lập trường của ông Trump trong tuần qua dao động rõ rệt. Khi được hỏi hôm thứ Ba liệu ông có ký dự luật hay không, ông chỉ đáp "We'll see" (để xem đã). Trong một cuộc phỏng vấn với Wall Street Journal cùng ngày, ông lập luận rằng ký ban hành đạo luật sẽ gây tổn hại cho ngành công nghiệp chip Mỹ và quan hệ Mỹ–Trung, đồng thời đề xuất phương án mà ông ưa thích: chỉ hạn chế các dòng chip tiên tiến nhất (như Blackwell) và "bán hết những loại còn lại" cho Trung Quốc <a href="#src-13">[13]</a>. Một bài viết đăng ngày 24/12 (nguồn: BBNTimes) dẫn lời ông nói với NBC News rằng ông <strong>sẽ ký</strong> dự luật bất chấp những dè dặt nêu trên; đây là thông tin một nguồn, báo cáo này chưa kiểm chứng được qua nguồn độc lập thứ hai tính đến thời điểm xuất bản, nên cần theo dõi thêm trong vài ngày tới <a href="#src-4">[4]</a>.</p>
+
+  <div class="note">
+    <b>Trung Quốc đe dọa trả đũa.</b> Bắc Kinh tuyên bố sẽ có "biện pháp đối phó" nếu dự luật trở thành luật, trong đó giới phân tích và Reuters đưa tin Trung Quốc đang cân nhắc siết xuất khẩu đất hiếm trên diện rộng, thậm chí có thể cấm hoàn toàn — động thái có thể ảnh hưởng tới chuỗi cung ứng của nhiều hãng công nghệ lớn như Tokyo Electron, Broadcom và ASML, vốn phụ thuộc vào đất hiếm Trung Quốc cho sản xuất thiết bị bán dẫn <a href="#src-13">[13]</a><a href="#src-14">[14]</a>.
+  </div>
+
+  <h3 class="sec" id="p1-pce">1.4 — Lạm phát PCE tháng 11 nhích lên, chi tiêu tăng nhưng thu nhập chậm lại</h3>
+  <p>Ngay trước kỳ nghỉ lễ, Cục Phân tích Kinh tế Mỹ (BEA) công bố chỉ số giá PCE — thước đo lạm phát ưa thích của Fed — cho tháng 11: lạm phát PCE toàn phần ở mức <strong>3,8%</strong> so với cùng kỳ năm trước, nhỉnh hơn một chút so với dự báo của giới phân tích; lạm phát PCE lõi (loại trừ thực phẩm và năng lượng) ở mức <strong>3,4%</strong> so với cùng kỳ — mức cao nhất kể từ năm 2023 <a href="#src-15">[15]</a><a href="#src-16">[16]</a>.</p>
+  <div class="tbl-wrap">
+  <table class="datatable">
+    <thead><tr><th>Chỉ báo (tháng 11/2026)</th><th>Số liệu</th><th>So với dự báo</th></tr></thead>
+    <tbody>
+      <tr><td>PCE toàn phần (so với cùng kỳ)</td><td>3,8%</td><td>Cao hơn dự báo</td></tr>
+      <tr><td>PCE lõi (so với cùng kỳ)</td><td>3,4%</td><td>Cao nhất kể từ 2023</td></tr>
+      <tr><td>Chi tiêu tiêu dùng cá nhân</td><td>Tăng mạnh hơn dự báo</td><td>Tăng nhờ mùa mua sắm cuối năm</td></tr>
+      <tr><td>Tăng trưởng thu nhập cá nhân</td><td>Chậm lại</td><td>Thấp hơn tháng trước</td></tr>
+      <tr><td>Doanh số nhà mới xây</td><td>Giảm bất ngờ</td><td>Thấp hơn dự báo</td></tr>
+      <tr><td>Đơn hàng hàng hóa lâu bền</td><td>Giảm mạnh hơn dự báo</td><td>Thấp hơn dự báo</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Bức tranh tổng thể: tiêu dùng Mỹ vẫn vững trong mùa mua sắm cuối năm, nhưng tăng trưởng thu nhập đã chậm lại, thị trường nhà ở tiếp tục hụt hơi vì lãi suất vay thế chấp neo cao, còn đơn hàng tư liệu sản xuất giảm sâu hơn dự báo — những dấu hiệu cho thấy nền kinh tế đang "phân hóa hai tốc độ": chi tiêu tiêu dùng và đầu tư hạ tầng AI vẫn mạnh, trong khi các lĩnh vực nhạy cảm với lãi suất (nhà ở, sản xuất) tiếp tục suy yếu — đúng như Phó Chủ tịch Fed phụ trách Giám sát Michelle Bowman đã mô tả trong bài phát biểu giữa tháng 12 (xem Phần 2.3) <a href="#src-2">[2]</a>.</p>
+
+  <h3 class="sec" id="p1-truth">1.5 — Hoạt động trên mạng xã hội của ông Trump trong 24 giờ qua</h3>
+  <p>Báo cáo này đã cố gắng truy cập trực tiếp <a href="https://truthsocial.com/@realDonaldTrump">truthsocial.com/@realDonaldTrump</a> và <a href="https://trumpstruth.org/">trumpstruth.org</a> nhưng không lấy được nội dung trực tiếp trong phiên làm việc này. Tính đến thời điểm biên soạn (chiều tối 25/12 giờ Mỹ), chưa tìm thấy bài báo nào đã được kiểm chứng trích dẫn bài đăng Truth Social mới của ông Trump về kinh tế, thuế quan hay Fed nằm trong đúng khung 24 giờ của báo cáo (18:05 24/12 – 18:05 25/12 ET). Phát ngôn kinh tế gần đây nhất có thể kiểm chứng là tin nhắn văn bản (không phải Truth Social) gửi phóng viên Wall Street Journal lúc 2 giờ sáng thứ Tư 23/12, đã trích dẫn ở Mục 1.3.</p>
+  <p>Cần lưu ý: theo thông lệ các năm trước, ông Trump thường đăng một loạt bài dài trên Truth Social vào đêm Giáng sinh và sáng sớm ngày 25/12 (năm 2025, ông đăng hơn 100 bài/chia sẻ chỉ trong một đêm, xen giữa các chủ đề chính trị với một số nội dung điểm lại thành tích kinh tế như "thị trường chứng khoán kỷ lục", "không có lạm phát" và "thuế quan mang lại hàng nghìn tỷ đô la tăng trưởng"). Nếu năm nay lặp lại khuôn mẫu đó, các bài đăng nhiều khả năng rơi vào nửa đêm 25/12 rạng sáng 26/12 giờ Mỹ — tức là sau mốc kết thúc khung 24 giờ của báo cáo này — và sẽ được cập nhật, kiểm chứng đầy đủ trong ấn bản kế tiếp.</p>
+
+  <!-- ================= PHẦN 2 ================= -->
+  <div class="part-head">
+    <div class="part-eyebrow">Phần 2</div>
+    <h2 class="part-title">Chính sách tiền tệ Mỹ &amp; hoạt động của Fed</h2>
+  </div>
+
+  <h3 class="sec" id="p2-hientrang">2.1 — Không có sự kiện Fed nào trong 24 giờ qua</h3>
+  <p>Trong đúng khung 24 giờ của báo cáo (18:05 24/12 – 18:05 25/12/2026 ET), Cục Dự trữ Liên bang Mỹ (Fed) không công bố quyết định, thông cáo, bài phát biểu hay biên bản họp nào mới — điều dễ hiểu vì đây là giai đoạn nghỉ lễ cuối năm và cũng nằm ngoài giai đoạn "blackout" thông thường trước mỗi kỳ họp FOMC. Phần dưới đây tóm tắt ngắn gọn hiện trạng chính sách tiền tệ hiện hành để người đọc nắm bối cảnh, thay vì suy diễn thông tin không có thật.</p>
+
+  <h3 class="sec" id="p2-hientrang2">2.2 — Hiện trạng: Fed vừa tăng lãi suất, thị trường chờ đợt tăng tiếp theo</h3>
+  <p>Tại cuộc họp gần nhất ngày 9/12/2026, Ủy ban Thị trường Mở Liên bang (FOMC) đã <strong>tăng</strong> lãi suất tham chiếu thêm 0,25 điểm phần trăm, lên khoảng <strong>4,00%–4,25%</strong> — biểu quyết đồng thuận tuyệt đối 12–0, không có phiếu bất đồng. Thông cáo của Fed mô tả "hoạt động kinh tế đang mở rộng với tốc độ mạnh" nhưng "lạm phát vẫn ở mức cao", và đợt tăng lãi suất nhằm "đưa lạm phát quay trở lại mục tiêu 2% của Ủy ban trong một khung thời gian hợp lý" <a href="#src-17">[17]</a>.</p>
+  <p>Đây là một bước ngoặt đáng chú ý: suốt phần lớn năm 2026, thị trường từng kỳ vọng Fed sẽ tiếp tục hạ lãi suất như giai đoạn 2025; nhưng lạm phát dai dẳng hơn dự kiến — một phần do chi phí năng lượng tăng và làn sóng đầu tư hạ tầng trung tâm dữ liệu AI — đã buộc Fed đảo chiều sang chu kỳ thắt chặt trở lại.</p>
+  <p>Phát biểu ngày 16/12 tại Hội nghị CEO Yale, Phó Chủ tịch Fed phụ trách Giám sát <strong>Michelle Bowman</strong> — người ủng hộ quyết định tăng lãi suất — mô tả lạm phát là "dai dẳng hơn những gì tôi từng kỳ vọng" và cho biết đà giảm lạm phát đã "chững lại". Bà ghi nhận lạm phát lõi PCE tháng 11 (tính đến thời điểm phát biểu) ở mức 3,4%, lạm phát toàn phần 3,7% so với cùng kỳ, phần lớn do giá năng lượng và chi phí liên quan đến xây dựng hạ tầng AI. Bà cho rằng tác động từ thuế quan nhìn chung sẽ sớm qua đi và lạm phát lõi PCE sẽ dịu bớt trong năm tới, nhưng nhấn mạnh bà lo ngại nhiều hơn về rủi ro lạm phát tăng thêm. Về tăng trưởng, bà nhận định kinh tế Mỹ được dẫn dắt bởi đầu tư liên quan đến AI và chi tiêu tiêu dùng vững, trong khi các lĩnh vực nhạy cảm với lãi suất như nhà ở tiếp tục giảm; tỷ lệ thất nghiệp 4,0% (tháng 11) theo bà "đang phóng đại" sự khỏe mạnh thực sự của thị trường lao động, vì tăng trưởng tiền lương chỉ ở mức khiêm tốn. Bà cũng cảnh báo rủi ro từ việc tài trợ các trung tâm dữ liệu AI, mức độ tập trung lợi nhuận vào một nhóm nhỏ doanh nghiệp, và các nguy cơ an ninh mạng <a href="#src-18">[18]</a>.</p>
+
+  <div class="pull">
+    <p>"Chính sách tiền tệ không đi theo một lộ trình định sẵn. Tôi sẵn sàng điều chỉnh quan điểm khi điều kiện thay đổi."</p>
+    <cite>Michelle W. Bowman · Phó Chủ tịch Fed phụ trách Giám sát · phát biểu ngày 16/12/2026</cite>
+  </div>
+
+  <h3 class="sec" id="p2-trump-fed">2.3 — Trump và Warsh: mâu thuẫn quanh lãi suất tiếp diễn</h3>
+  <p><strong>Kevin Warsh</strong> — người được chính ông Trump đề cử và được Thượng viện phê chuẩn làm Chủ tịch Fed hồi tháng 5/2026, thay thế ông Jerome Powell — đã nhiều lần khiến người đề cử mình bất ngờ bằng việc ủng hộ các đợt tăng lãi suất, trái với mong muốn hạ lãi suất liên tục của ông Trump. Trong các tuần gần đây (ngoài khung 24 giờ của báo cáo này nên chỉ nêu làm bối cảnh), ông Trump đã nhiều lần công khai chỉ trích Fed và cả ông Warsh trên Truth Social, có lúc cáo buộc Fed "cố tình giết chết" nền kinh tế Mỹ bằng chính sách lãi suất, đồng thời nói ông Warsh "dường như không muốn đối đầu" với các thành viên Hội đồng Thống đốc Fed để thúc đẩy lập trường ôn hòa hơn <a href="#src-19">[19]</a>. Mâu thuẫn này là một mạch chính cần theo dõi khi Fed tiến gần kỳ họp tháng 1/2027.</p>
+
+  <h3 class="sec" id="p2-lich">2.4 — Lịch sắp tới: FOMC họp 27–28/1/2027, thị trường nghiêng về khả năng tăng tiếp</h3>
+  <p>Kỳ họp FOMC tiếp theo diễn ra ngày <strong>27–28/1/2027</strong>. Theo công cụ CME FedWatch, thị trường lãi suất tương lai hiện định giá xác suất khoảng <strong>83%</strong> cho một đợt tăng thêm 0,25 điểm phần trăm tại kỳ họp này, phản ánh kỳ vọng Fed sẽ tiếp tục ưu tiên kiểm soát lạm phát hơn là hỗ trợ tăng trưởng trong ngắn hạn, bất chấp sức ép chính trị từ Nhà Trắng đòi hạ lãi suất <a href="#src-20">[20]</a>. Trước kỳ họp, Fed sẽ bước vào giai đoạn im lặng truyền thông (blackout) theo thông lệ khoảng hai tuần trước ngày họp.</p>
+
+  <div class="conclusion" id="ketluan">
+    <h3 class="sec" style="margin-top:0;border-top:none;padding-top:0;">Kết luận &amp; triển vọng ngắn hạn</h3>
+    <p>Bức tranh 24 giờ qua của kinh tế Mỹ là một nghịch lý quen thuộc dịp cuối năm: thị trường tài chính nghỉ ngơi vì lễ Giáng sinh, nhưng ba rủi ro chính sách lớn nhất của đầu năm 2027 đều đã được "đặt lịch hẹn" ngay trong tuần tới. Thứ nhất, hạn chót 1/1 để ông Trump quyết định số phận luật kiểm soát xuất khẩu chip AI sẽ là phép thử tiếp theo cho quan hệ Mỹ–Trung, ngay sau khi hai bên vừa gia hạn đình chiến thương mại đến tháng 7/2027 — một quyết định sai lầm về thời điểm hoặc nội dung có thể làm đổ vỡ thành quả ổn định thương mại vừa đạt được. Thứ hai, lạm phát PCE nhích lên trong bối cảnh Fed đã chuyển sang tăng lãi suất trở lại, với xác suất thị trường định giá cho một đợt tăng nữa vào tháng 1 lên tới 83%, đặt ra câu hỏi liệu đà tăng của thị trường chứng khoán — vốn đang ở vùng kỷ lục — có bị thử thách khi chi phí vốn tiếp tục đắt đỏ hơn. Thứ ba, mâu thuẫn công khai giữa Tổng thống Trump và người ông tự tay chọn làm Chủ tịch Fed, ông Kevin Warsh, cho thấy sức ép chính trị lên Fed sẽ không giảm nhiệt, dù đến nay Fed vẫn giữ được tính độc lập trong các quyết định tăng lãi suất liên tiếp. Trong ngắn hạn, với đồng đô la đang trên chuỗi tăng dài nhất hai năm và lợi suất trái phiếu 10 năm neo quanh 5%, chi phí vốn đắt đỏ hơn có thể là lực cản đáng kể cho đà tăng của thị trường chứng khoán Mỹ khi bước sang năm 2027, dù dòng tiền vào nhóm cổ phiếu liên quan đến AI và tâm lý "Santa Claus rally" vẫn đang chiếm ưu thế trong ngắn hạn.</p>
+  </div>
+
+  <footer class="sources">
+    <h3>Nguồn tham khảo</h3>
+    <ol>
+      <li id="src-1">[1] AP qua ABC News — "How major US stock indexes fared Wednesday, 12/23/2026" — <a href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854" target="_blank" rel="noopener">abcnews.com</a></li>
+      <li id="src-2">[2] Korea Times (AP) — "Wall Street drifts higher in its last full day of trading this week" (số liệu PCE, chi tiêu, nhà ở, đơn hàng lâu bền, 23/12/2026) — <a href="https://koreatimes.co.kr/world/20261224/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week" target="_blank" rel="noopener">koreatimes.co.kr</a></li>
+      <li id="src-3">[3] Yahoo Finance (AP) — "How major US stock indexes fared Thursday, 12/24/2026" — <a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html" target="_blank" rel="noopener">finance.yahoo.com</a></li>
+      <li id="src-4">[4] BBNTimes — "Dow Jones (DJIA) Jumps 433 Points to 50,539.15 as China Truce and Falling Oil Extend Its Run Above 50,000" — <a href="https://www.bbntimes.com/global-economy/dow-jones-djia-jumps-433-points-to-50-539-15-as-china-truce-and-falling-oil-extend-its-run-above-50-000" target="_blank" rel="noopener">bbntimes.com</a></li>
+      <li id="src-5">[5] Finviz Market Dashboard — ảnh chụp số liệu tương lai chỉ số, độ rộng thị trường và lợi suất trái phiếu, 24/12/2026, 20:37 — <a href="https://finviz.com/" target="_blank" rel="noopener">finviz.com</a></li>
+      <li id="src-6">[6] Anadolu Agency (AA) — "Dollar nears longest rally in 2 years, drawing dot-com parallels" (17/12/2026) — <a href="https://aa.com.tr/en/economy/dollar-nears-longest-rally-in-2-years-drawing-dot-com-parallels/4162629" target="_blank" rel="noopener">aa.com.tr</a></li>
+      <li id="src-7">[7] CTV News — "Trump administration says the US and China have agreed to extend their trade truce for 6 months" — <a href="https://www.ctvnews.ca/world/trumps-tariffs/article/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/" target="_blank" rel="noopener">ctvnews.ca</a></li>
+      <li id="src-8">[8] BNN Bloomberg — cùng tin gia hạn đình chiến thương mại, 23/12/2026 — <a href="https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/" target="_blank" rel="noopener">bnnbloomberg.ca</a></li>
+      <li id="src-9">[9] Arab News — "The trade truce between the US and China is extended until July 10, 2027" — <a href="https://arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591" target="_blank" rel="noopener">arabnews.com</a></li>
+      <li id="src-10">[10] Reuters qua bdnews24.com — "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions" (24/12/2026) — <a href="https://bdnews24.com/technology/kuabgoehya" target="_blank" rel="noopener">bdnews24.com</a></li>
+      <li id="src-11">[11] Korea Times — bài gốc cùng chủ đề, chi tiết về hạn chót và quy trình phủ quyết — <a href="https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions" target="_blank" rel="noopener">koreatimes.co.kr</a></li>
+      <li id="src-13">[13] International Business Times UK — "Trump Warns of 'Trade War, and Worse' in 2am Text After NVIDIA Falls 4.6% and House Backs Chip Curbs 331-0" (23/12/2026) — <a href="https://www.ibtimes.co.uk/trump-warns-china-chip-export-bill-trade-war-1840623" target="_blank" rel="noopener">ibtimes.co.uk</a></li>
+      <li id="src-14">[14] StockAnalysis.com — "China threatens countermeasures over US chip export bill as trade truce nears January 10 expiry" — <a href="https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/" target="_blank" rel="noopener">stockanalysis.com</a></li>
+      <li id="src-15">[15] StockAnalysis.com — "US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%, highest since 2023" — <a href="https://stockanalysis.com/news/us-pce-inflation-november-2026/" target="_blank" rel="noopener">stockanalysis.com</a></li>
+      <li id="src-16">[16] Advisor Perspectives — "US consumer spending picks up, inflation gauge slows" (23/12/2026) — <a href="https://www.advisorperspectives.com/articles/2026/12/23/us-consumer-spending-picks-up-inflation-gauge-slows" target="_blank" rel="noopener">advisorperspectives.com</a></li>
+      <li id="src-17">[17] Federal Reserve — Thông cáo báo chí FOMC ngày 9/12/2026 — <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">federalreserve.gov</a></li>
+      <li id="src-18">[18] Federal Reserve — Bài phát biểu của Michelle W. Bowman, "Cross Currents in the U.S. Economy and Outlook for Monetary Policy", 16/12/2026 — <a href="https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm" target="_blank" rel="noopener">federalreserve.gov</a></li>
+      <li id="src-19">[19] The Star / Bloomberg Government — "Trump lashes out at Fed after Warsh backs rate hike"; "Trump Says Warsh Doesn't Want to Take on Fed Board on Rates" — <a href="https://www.thestar.com.my/business/business-news/2026/09/17/trump-lashes-out-at-fed-after-warsh-backs-rate-hike" target="_blank" rel="noopener">thestar.com.my</a></li>
+      <li id="src-20">[20] Coinpaper — "Markets Price In an 83% Chance of a January Fed Rate Hike" — <a href="https://coinpaper.com/40925/markets-price-in-an-83-chance-of-a-january-fed-rate-hike-what-s-driving-it" target="_blank" rel="noopener">coinpaper.com</a></li>
+    </ol>
+  </footer>
+
+  <p class="masthead-foot">Bản tin Kinh tế Mỹ &amp; Fed — biên soạn tự động từ các nguồn báo chí quốc tế và dữ liệu chính thức, phục vụ mục đích tham khảo. Không phải khuyến nghị đầu tư.</p>
+
+</div>
+</body>
+</html>
