@@ -1,36 +1,17 @@
-name: Tra mã MMF
+name: Thử số MMF
 on:
   push:
     branches: [mmf]
 permissions:
   contents: write
 jobs:
-  tra:
+  thu:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          python3 - <<'P'
-          import json,sys,os; os.makedirs('tam',exist_ok=True)
-          sys.path.insert(0,'scripts')
-          from fetch_data import get
-          B='https://data.financialresearch.gov/v1/'
-          out=[]
-          try: ms=json.loads(get(B+'metadata/mnemonics?dataset=mmf'))
-          except Exception as e: ms=[]; out.append('mnemonics '+str(e))
-          for m in ms:
-              m=m if isinstance(m,dict) else {'mnemonic':m}
-              k=m['mnemonic']
-              try: v=json.loads(get(B+f'series/timeseries?mnemonic={k}&start_date=2026-06-01'))
-              except Exception as e: v=str(e)
-              d=''
-              try: d=json.dumps(json.loads(get(B+f'metadata/query?mnemonic={k}&fields=description,release,schedule')),ensure_ascii=False)[:900]
-              except Exception as e: d=str(e)
-              out.append(f"{k} | {m.get('series_name','')} | {v} | {d}")
-          open('tam/ma.txt','w').write('\n'.join(out))
-          P
+      - run: python3 scripts/fetch_flow.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tam && git commit -m "Tra mã" && git push
+          git add theo-doi/data/flow.json && git commit -m "Số thử" && git push

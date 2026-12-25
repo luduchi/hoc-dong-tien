@@ -89,6 +89,7 @@ App riêng nằm trong `theo-doi/`, link https://luduchi.github.io/hoc-dong-tien
 - Số liệu: `scripts/fetch_flow.py` ghi vào `theo-doi/data/flow.json`, từ 1/6/2022, chạy cùng lịch với app học. Không sửa tay file này.
 - Năm ô dùng **số ngày thứ Tư** (H.4.1), nên cộng lại đúng bằng tổng tài sản Fed. Ô Khác là phép trừ. Đừng trộn với số bình quân tuần trong `data/market.json`.
 - Mũi tên giữa các ô là cách ghép theo tỷ lệ, chỉ là suy luận.
+- MMF ở Sơ đồ tầng: ON RRP + repo tư nhân + nợ Kho bạc + tài sản khác = tổng. Tài sản khác gồm ba nhóm của OFR (`MMF_OTHER` trong `noi-dung.js`). Số cuối tháng.
 - Lời giải thích và tình huống nằm trong `theo-doi/noi-dung.js`. Tình huống mới thêm vào **cuối** `CASE`, vì tiến độ lưu theo thứ tự.
 
 ### Mục Fed Phát Biểu

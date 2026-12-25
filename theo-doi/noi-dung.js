@@ -33,6 +33,13 @@ const RATE = {
   bill: { n: "T-bill 4 tuần (quy đổi)", c: "var(--for)", x: "Kho bạc công bố lãi chiết khấu d. App đổi sang cách tính của repo: d / (1 − d × 28 / 360), để so ngang hàng. T-bill còn gồm kỳ vọng lãi suất trong bốn tuần tới, nên không giống hẳn lãi qua đêm." },
   onrrp: { n: "Sàn ON RRP", c: "var(--mut)", x: "Lãi Fed trả cho tiền gửi ON RRP. Là sàn mềm vì không phải ai cũng vào được cửa này." },
 };
+/* Tài sản MMF nằm ngoài ba cửa. src: mã số liệu của OFR; x: phạm vi theo mô tả của OFR; y: giải thích thêm của app */
+const MMF_OTHER = [
+  { k: "mmf_agency", n: "Nợ cơ quan liên bang và GSE", src: "MMF-MMF_AG_TOT-M", x: "Chứng khoán của cơ quan liên bang và doanh nghiệp được chính phủ bảo trợ (GSE).", y: "GSE là các tổ chức như Fannie Mae, Freddie Mac và hệ thống Federal Home Loan Banks." },
+  { k: "mmf_bank", n: "Tài sản gắn với ngân hàng", src: "MMF-MMF_BRA_TOT-M", x: "Thương phiếu của tổ chức tài chính, chứng chỉ tiền gửi (CD) và các khoản tiền gửi khác.", y: "Đây là tiền MMF cho ngân hàng vay thẳng, không có trái phiếu bảo đảm như repo." },
+  { k: "mmf_other", n: "Các loại còn lại", src: "MMF-MMF_OA_TOT-M", x: "Trái phiếu chính quyền địa phương, thương phiếu khác, chứng khoán bảo đảm bằng tài sản và khoản chưa phân loại.", y: "OFR gộp chung nhóm này, không tách số từng loại." },
+];
+const OFR_URL = "https://www.financialresearch.gov/short-term-funding-monitor/datasets/mmf/";
 /* a: hướng của từng ô. total: hướng của tổng */
 const CASE = [
   ["Ngân hàng trung ương nước ngoài rút tiền gửi tại Fed để mua trái phiếu Kho bạc mới phát hành.", { for: -1, tga: 1 }, "Người bán là Kho bạc, nên tiền về TGA."],
