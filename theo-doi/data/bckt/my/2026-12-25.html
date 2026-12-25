@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Mỹ &amp; Fed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     DESIGN SYSTEM: gazette/bulletin
+     Layout: masthead -> stat strip -> contents -> Part 1 -> Part 2
+             -> pull-quotes -> bar charts -> outlook -> sources
+     Shared with sister publication "Bản tin Kinh tế Việt Nam"
+     ============================================================ */
+  :root {
+    --paper: #eef0e3;
+    --paper-2: #f7f8f0;
+    --ink: #1a231c;
+    --ink-2: #45503f;
+    --muted: #7c8571;
+    --line: #c7cab5;
+    --accent: #9c2b2b;
+    --gold: #8a6a2f;
+    --good: #2f6b3a;
+    --down: #35618f;
+    --chip: #e2e4d3;
+
+    --font-display: 'Fraunces', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161c15;
+      --paper-2: #1e251c;
+      --ink: #edf0e3;
+      --ink-2: #c2c9b3;
+      --muted: #8c9480;
+      --line: #37402f;
+      --accent: #e58481;
+      --gold: #d3ab63;
+      --good: #74c47f;
+      --down: #7fa8d6;
+      --chip: #262e21;
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper: #161c15;
+    --paper-2: #1e251c;
+    --ink: #edf0e3;
+    --ink-2: #c2c9b3;
+    --muted: #8c9480;
+    --line: #37402f;
+    --accent: #e58481;
+    --gold: #d3ab63;
+    --good: #74c47f;
+    --down: #7fa8d6;
+    --chip: #262e21;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    background: var(--paper);
+  }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 28px 20px 80px;
+  }
+
+  a { color: var(--accent); }
+
+  /* ---------- Masthead ---------- */
+  .masthead {
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 20px;
+    margin-bottom: 28px;
+  }
+  .kicker-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+  .kicker-row .date {
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+  h1.title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5.5vw, 3.1rem);
+    line-height: 1.05;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  .dek {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--ink-2);
+    max-width: 65ch;
+    margin: 0;
+  }
+
+  /* ---------- Stat strip ---------- */
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin: 0 0 32px;
+  }
+  .stat {
+    background: var(--paper-2);
+    padding: 14px 14px 16px;
+  }
+  .stat-label {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .stat-value {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(1.05rem, 2.4vw, 1.3rem);
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .stat-delta {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-top: 4px;
+  }
+  .stat-delta.up { color: var(--good); }
+  .stat-delta.down { color: var(--down); }
+  @media (max-width: 560px) {
+    .stat-strip { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* ---------- TOC ---------- */
+  .toc {
+    background: var(--chip);
+    border: 1px solid var(--line);
+    padding: 20px 24px;
+    margin-bottom: 40px;
+  }
+  .toc-title {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .toc-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .toc-cols h4 {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+  .toc-cols ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+    color: var(--ink-2);
+  }
+  .toc-cols li { margin-bottom: 5px; }
+  .toc-cols a { color: var(--ink-2); text-decoration: none; }
+  .toc-cols a:hover { color: var(--accent); }
+  @media (max-width: 560px) {
+    .toc-cols { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- Section headings ---------- */
+  .part-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+    margin: 48px 0 6px;
+  }
+  h2.part-title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(1.6rem, 4vw, 2.1rem);
+    margin: 0 0 24px;
+    text-wrap: balance;
+  }
+  h3.sub {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin: 34px 0 10px;
+    text-wrap: balance;
+  }
+  h3.sub .num {
+    color: var(--gold);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    margin-right: 8px;
+  }
+
+  p { margin: 0 0 14px; max-width: 70ch; color: var(--ink); }
+  .lede { font-size: 1.05rem; color: var(--ink-2); }
+
+  strong { color: var(--ink); }
+
+  /* ---------- Pull quote ---------- */
+  .pull-quote {
+    border-top: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    padding: 18px 4px;
+    margin: 26px 0;
+  }
+  .pull-quote p {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(1.15rem, 3vw, 1.45rem);
+    line-height: 1.4;
+    color: var(--ink);
+    max-width: 62ch;
+    margin: 0 0 8px;
+  }
+  .pull-quote cite {
+    display: block;
+    font-style: normal;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Note box ---------- */
+  .note {
+    border-left: 3px solid var(--gold);
+    background: var(--paper-2);
+    padding: 14px 18px;
+    margin: 22px 0;
+    font-size: 14.5px;
+    color: var(--ink-2);
+  }
+  .note strong { color: var(--ink); }
+
+  /* ---------- Bar chart ---------- */
+  .bar-chart {
+    margin: 24px 0 30px;
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    padding: 20px 20px 14px;
+  }
+  .bar-chart-title {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 110px 1fr 70px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+  }
+  .bar-row .bar-name { color: var(--ink-2); }
+  .bar-track {
+    position: relative;
+    height: 16px;
+    background: var(--line);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    position: absolute;
+    top: 0; bottom: 0; left: 0;
+    background: var(--good);
+    border-radius: 2px;
+  }
+  .bar-fill.neg { background: var(--down); left: auto; right: 0; }
+  .bar-row .bar-val {
+    text-align: right;
+    font-weight: 600;
+  }
+  .bar-val.up { color: var(--good); }
+  .bar-val.down { color: var(--down); }
+
+  /* ---------- Sources ---------- */
+  .sources {
+    margin-top: 44px;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+  }
+  .sources-title {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .sources ol {
+    padding-left: 22px;
+    font-size: 13px;
+    color: var(--ink-2);
+  }
+  .sources li { margin-bottom: 7px; word-break: break-word; }
+  .sources a { word-break: break-all; }
+
+  footer.colophon {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+
+  .tag-ts {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: var(--chip);
+    color: var(--ink-2);
+    padding: 2px 8px;
+    border-radius: 2px;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===================== MASTHEAD ===================== -->
+  <header class="masthead">
+    <div class="kicker-row">
+      <span>Báo cáo Kinh tế Mỹ &amp; Fed · Ấn bản hằng ngày</span>
+      <span class="date">Thứ Năm, 25 tháng 12, 2026 · 06:05 (GMT+7)</span>
+    </div>
+    <h1 class="title">Phố Wall lập kỷ lục trong phiên Giáng sinh rút ngắn, Trump xác nhận ký luật siết chip AI và tiếp tục công kích Fed</h1>
+    <p class="dek">Tổng hợp diễn biến kinh tế — tài khóa — tiền tệ Mỹ trong đúng 24 giờ qua, từ 06:05 ngày 24/12 đến 06:05 ngày 25/12/2026 (giờ Việt Nam, tương đương 23:05 UTC 23/12 – 23:05 UTC 24/12).</p>
+  </header>
+
+  <!-- ===================== STAT STRIP ===================== -->
+  <div class="stat-strip">
+    <div class="stat">
+      <div class="stat-label">S&amp;P 500</div>
+      <div class="stat-value">7.430,93</div>
+      <div class="stat-delta up">▲ +52,49 (+0,71%)</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Dow Jones</div>
+      <div class="stat-value">50.539,15</div>
+      <div class="stat-delta up">▲ +432,69 (+0,86%)</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Nasdaq Composite</div>
+      <div class="stat-value">25.187,15</div>
+      <div class="stat-delta up">▲ +158,19 (+0,63%)</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">VIX (chỉ số sợ hãi)</div>
+      <div class="stat-value">14,82</div>
+      <div class="stat-delta down">▼ -0,86 (-5,48%)</div>
+    </div>
+  </div>
+
+  <!-- ===================== TOC ===================== -->
+  <nav class="toc">
+    <div class="toc-title">Trong số này</div>
+    <div class="toc-cols">
+      <div>
+        <h4>Phần 1 — Kinh tế &amp; chính sách tài khóa</h4>
+        <ul>
+          <li><a href="#p1-1">Phố Wall khép phiên Giáng sinh với kỷ lục mới</a></li>
+          <li><a href="#p1-2">Trump xác nhận sẽ ký luật xuất khẩu chip AI</a></li>
+          <li><a href="#p1-3">Trump công kích Fed trên Truth Social</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Phần 2 — Chính sách tiền tệ &amp; Fed</h4>
+        <ul>
+          <li><a href="#p2-1">Không có sự kiện FOMC trong 24 giờ qua</a></li>
+          <li><a href="#p2-2">Hiện trạng chính sách &amp; kỳ vọng thị trường</a></li>
+          <li><a href="#outlook">Kết luận &amp; triển vọng ngắn hạn</a></li>
+          <li><a href="#sources">Nguồn tham khảo</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== PHẦN 1 ===================== -->
+  <div class="part-label">Phần 1</div>
+  <h2 class="part-title">Kinh tế Mỹ và chính sách tài khóa</h2>
+
+  <h3 class="sub" id="p1-1"><span class="num">1.1</span>Phố Wall khép phiên Giáng sinh rút ngắn với kỷ lục mới, "Santa Claus Rally" chính thức mở màn</h3>
+  <p class="lede">Trong phiên giao dịch rút ngắn ngày thứ Năm 24/12 (đóng cửa sớm lúc 13:00 giờ New York / 18:00 UTC để nghỉ lễ Giáng sinh), cả ba chỉ số chính của Mỹ đều tăng điểm, trong đó Dow Jones lần đầu tiên đóng cửa trên mốc 50.500 điểm.</p>
+  <p>Dow Jones Industrial Average tăng 432,69 điểm (+0,86%) lên 50.539,15 — nối tiếp phiên trước đó (23/12) khi chỉ số này lần đầu vượt mốc kỹ thuật 50.000 điểm. S&amp;P 500 tăng 52,49 điểm (+0,71%) lên 7.430,93, còn Nasdaq Composite tăng 158,19 điểm (+0,63%) lên 25.187,15. Russell 2000 (nhóm vốn hóa nhỏ) tăng 0,47% lên 2.701,40 điểm, trong khi VIX — thước đo biến động được gọi là "chỉ số sợ hãi" của Phố Wall — giảm 5,48% xuống 14,82 điểm, gần mức thấp nhất kể từ tháng 12/2024. Lợi suất trái phiếu Kho bạc kỳ hạn 10 năm giữ quanh 5,03%, gần như không đổi so với phiên trước [1][2][3].</p>
+  <p>Đà tăng diễn ra ngay khi khung thời gian "Santa Claus Rally" — theo định nghĩa của Stock Trader's Almanac là 5 phiên cuối năm cộng 2 phiên đầu năm mới — chính thức mở màn từ 24/12 và kéo dài đến 5/1/2027. Thị trường sẽ đóng cửa cả ngày thứ Sáu 25/12 (Giáng sinh) và mở cửa trở lại vào thứ Hai 28/12 [3][4].</p>
+  <p>Động lực chính của phiên tăng là việc nhóm cổ phiếu bán dẫn hồi phục sau cú sụt mạnh hôm thứ Ba (chịu áp lực vì lo ngại dự luật kiểm soát xuất khẩu chip AI), cùng hiệu ứng tích cực kéo dài từ việc Mỹ và Trung Quốc gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng, công bố hôm thứ Tư 23/12. Trong phiên liền trước đó, số liệu lạm phát lõi PCE tháng 11 — thước đo lạm phát ưa thích của Fed — tăng lên 3,4% so với cùng kỳ năm trước, mức cao nhất trong 3 năm, trong khi PCE tổng thể tăng 3,8% (so với dự báo 3,7%); tăng trưởng GDP quý III (ước tính cuối) vẫn ở mức mạnh. Toàn bộ 11 nhóm ngành của S&amp;P 500 đều tăng điểm trong phiên 24/12, với số mã tăng vượt số mã giảm theo tỷ lệ khoảng 4:1 [3][16][17][18].</p>
+
+  <div class="bar-chart">
+    <div class="bar-chart-title">Biến động các chỉ số chính — phiên 24/12/2026 (% thay đổi)</div>
+    <div class="bar-row">
+      <span class="bar-name">Dow Jones</span>
+      <div class="bar-track"><div class="bar-fill" style="width:86%"></div></div>
+      <span class="bar-val up">+0,86%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">S&amp;P 500</span>
+      <div class="bar-track"><div class="bar-fill" style="width:71%"></div></div>
+      <span class="bar-val up">+0,71%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">Nasdaq</span>
+      <div class="bar-track"><div class="bar-fill" style="width:63%"></div></div>
+      <span class="bar-val up">+0,63%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">Russell 2000</span>
+      <div class="bar-track"><div class="bar-fill" style="width:47%"></div></div>
+      <span class="bar-val up">+0,47%</span>
+    </div>
+  </div>
+
+  <h3 class="sub" id="p1-2"><span class="num">1.2</span>Trump xác nhận sẽ ký luật kiểm soát xuất khẩu chip AI, dù chính ông từng cảnh báo nguy cơ "chiến tranh thương mại"</h3>
+  <p>Trong cuộc phỏng vấn qua điện thoại với <strong>NBC News</strong> từ Florida vào thứ Năm 24/12, Tổng thống Donald Trump xác nhận ông sẽ ký ban hành Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu (Export Controls Modernization Act, dự luật S.6088) — văn bản siết chặt việc bán chip AI tiên tiến cho Trung Quốc, được Hạ viện thông qua với tỷ lệ tuyệt đối 331-0 và Thượng viện thông qua bằng đồng thuận, sau vụ bê bối cáo buộc công nghệ của Nvidia bị chuyển lậu sang Trung Quốc qua công ty Megaspeed [5][6][7].</p>
+
+  <div class="note">
+    <strong>Lưu ý nguồn phát ngôn:</strong> Các trích dẫn trong mục này đến từ cuộc <strong>phỏng vấn điện thoại với NBC News</strong> ngày 24/12 — đây <strong>không phải</strong> bài đăng Truth Social. Phát ngôn Truth Social của Tổng thống Trump trong 24 giờ qua được trình bày riêng ở mục 1.3 bên dưới.
+  </div>
+
+  <div class="pull-quote">
+    <p>"Tôi nghĩ đây là một dự luật có thể gây ra nhiều rắc rối, nhưng tôi sẽ ký nó. Tôi sẽ không phủ quyết nó."</p>
+    <cite>— Donald Trump, phỏng vấn qua điện thoại với NBC News, 24/12/2026</cite>
+  </div>
+
+  <p>Ông cho biết sẽ ký ban hành "sớm, ngay khi văn bản được chuyển đến bàn làm việc". Phát biểu này đánh dấu sự đảo ngược so với thái độ do dự trước đó: hôm thứ Ba 22/12, khi được hỏi liệu có ký hay không, Trump chỉ trả lời "Chúng ta sẽ xem", và trong cuộc phỏng vấn với <em>Wall Street Journal</em> cùng ngày, ông cảnh báo dự luật "có thể gây ra chiến tranh thương mại quy mô lớn, và còn tệ hơn thế", đồng thời viết trong một tin nhắn văn bản riêng: "Thị trường chip đang sụp đổ!" [7][9][19].</p>
+  <p>Về phía Trung Quốc, Bộ Ngoại giao nước này tuyên bố sẽ đáp trả bằng "các biện pháp đối phó kiên quyết" nếu dự luật chính thức trở thành luật. Phản ứng của thị trường có phần trái chiều trong phiên: cổ phiếu các hãng thiết bị bán dẫn có doanh thu lớn từ Trung Quốc như ASML giảm khoảng 1,5% ngay sau phát biểu của Trump, trong khi chỉ số bán dẫn PHLX (SOX) giảm 0,90% dù thị trường chung vẫn tăng điểm — cho thấy nhà đầu tư phân hóa giữa kỳ vọng "gỡ bỏ sự bất định" và lo ngại tác động thực tế lên doanh thu ngành chip khi xuất khẩu sang Trung Quốc bị siết chặt hơn [6][8].</p>
+  <p>Vì dự luật được cả hai viện Quốc hội thông qua gần như tuyệt đối, giới phân tích nhận định một quyết định phủ quyết của Trump (nếu có) nhiều khả năng sẽ bị Quốc hội bác bỏ ngay sau đó — tương tự những gì từng xảy ra với dự luật minh bạch hồ sơ Epstein trước đây — nên việc ông chọn ký thay vì phủ quyết được xem là lựa chọn ít tốn kém về mặt chính trị hơn [7].</p>
+
+  <h3 class="sub" id="p1-3"><span class="num">1.3</span>Trump công kích Fed trên Truth Social: "Vấn đề lớn nhất của chúng ta không phải là Trung Quốc"</h3>
+  <p>Vào lúc 18:35 giờ miền Đông nước Mỹ (tức 23:35 UTC) tối thứ Tư 23/12 — ngay sau khi thị trường chứng khoán đóng cửa — Tổng thống Trump đăng trên <strong>Truth Social</strong> từ dinh thự Mar-a-Lago, Palm Beach, Florida, nơi ông đang nghỉ lễ dài ngày [10][11][12].</p>
+
+  <div class="pull-quote">
+    <p>"Vấn đề lớn nhất của chúng ta không phải là Trung Quốc, mà là Fed, cùng với các đợt tăng lãi suất vô lý của họ! Chúng ta phải có mức lãi suất thấp nhất thế giới, và nhờ đó sẽ nhanh chóng giảm được Nợ công và Chi phí của mình."</p>
+    <cite>— Donald Trump, bài đăng Truth Social, 23/12/2026, 18:35 ET</cite>
+  </div>
+
+  <p>Bài đăng không nêu đích danh Chủ tịch Fed đương nhiệm Kevin Warsh — người chính Trump đã chọn để kế nhiệm Jerome Powell. Trước đó, hồi tháng 2/2026, khi được hỏi liệu ông có bổ nhiệm Warsh hay không nếu biết trước Warsh sẽ ủng hộ tăng lãi suất, Trump từng trả lời thẳng: "Ông ấy sẽ không có được công việc đó. Không." Ngay sau bài đăng chỉ trích Fed, Trump cũng đăng một bức ảnh dự tiệc tối trang trọng tại Mar-a-Lago cùng diễn viên Sylvester Stallone và Ngoại trưởng Marco Rubio [10][11][12].</p>
+  <p>Bài đăng diễn ra chưa đầy hai tuần sau khi Ủy ban Thị trường Mở Liên bang (FOMC) biểu quyết 12-0 nâng lãi suất điều hành thêm 0,25 điểm phần trăm lên biên độ 4,00%–4,25% trong cuộc họp ngày 9/12. Theo công cụ CME FedWatch, thị trường hiện định giá xác suất khoảng 85–86% cho một đợt tăng lãi suất 0,25 điểm phần trăm tiếp theo tại cuộc họp đầu tiên của năm 2027, diễn ra ngày 27/1 [9][15].</p>
+
+  <!-- ===================== PHẦN 2 ===================== -->
+  <div class="part-label">Phần 2</div>
+  <h2 class="part-title">Chính sách tiền tệ Mỹ và hoạt động của Fed</h2>
+
+  <h3 class="sub" id="p2-1"><span class="num">2.1</span>Không có sự kiện FOMC hay bài phát biểu chính thức nào của Fed trong 24 giờ qua</h3>
+  <p>Theo lịch công bố của Cục Dự trữ Liên bang (federalreserve.gov), ngày 24/12/2026 các cơ quan chính phủ liên bang Mỹ nghỉ lễ Giáng sinh; các báo cáo thống kê định kỳ hằng ngày và hằng tuần dự kiến công bố trong ngày (bao gồm số liệu H.8 về tài sản và nợ của các ngân hàng thương mại) được dời sang ngày làm việc kế tiếp là thứ Hai 28/12. Không có phiên họp FOMC, thông cáo báo chí về chính sách tiền tệ, hay bài phát biểu nào của quan chức Fed được ghi nhận trong đúng khung 24 giờ của báo cáo này [13][14].</p>
+  <p>Các phát biểu gần nhất của giới chức Fed trước khung thời gian này gồm: Phó Chủ tịch phụ trách giám sát Michelle Bowman phát biểu về "các luồng xoáy trong nền kinh tế Mỹ và triển vọng chính sách tiền tệ" (16/12), phát biểu khai mạc tại hội thảo chính sách giám sát tài chính liên bang và tiểu bang (18/12), và phát biểu tại Hội đồng Ổn định Tài chính (21/12); Thống đốc Lisa Cook phát biểu về cải thiện phân tích ổn định tài chính (11/12). Không bài phát biểu nào trong số này rơi vào khung 24 giờ đang xét [14].</p>
+
+  <h3 class="sub" id="p2-2"><span class="num">2.2</span>Hiện trạng chính sách: lãi suất 4,00%–4,25%, thị trường chờ cuộc họp FOMC ngày 27/1/2027</h3>
+  <p>Lãi suất điều hành (fed funds target range) hiện ở mức 4,00%–4,25% sau quyết định tăng 0,25 điểm phần trăm ngày 9/12/2026 — lần tăng gần nhất trong chu kỳ thắt chặt đang diễn ra nhằm kiềm chế lạm phát vẫn ở mức cao hơn đáng kể so với mục tiêu 2% của Fed (CPI toàn phần 3,7% và PCE lõi 3,4% so với cùng kỳ, theo số liệu tháng 11 công bố ngày 10/12 và 23/12). Thông cáo FOMC ngày 9/12 nêu rõ: "Hoạt động kinh tế đang mở rộng với tốc độ mạnh… Lạm phát vẫn ở mức cao. Hành động chính sách hôm nay sẽ giúp hỗ trợ việc đưa lạm phát trở lại mục tiêu 2% của Ủy ban một cách kịp thời" [14].</p>
+  <p>Biểu đồ dự báo (dot plot) công bố cùng kỳ họp tháng 12 cho thấy dự báo trung vị của các quan chức Fed là khoảng 4,6% vào cuối năm 2027 — tương đương khoảng hai đợt tăng lãi suất 0,25 điểm phần trăm nữa — trước khi hạ dần về khoảng 4,1% vào cuối năm 2028. Cuộc họp FOMC đầu tiên của năm 2027 sẽ diễn ra ngày 27/1, và theo CME FedWatch, thị trường hiện đặt cược khoảng 85–86% khả năng Fed sẽ tiếp tục tăng lãi suất tại cuộc họp đó [9][15].</p>
+  <div class="note">
+    <strong>Xung đột chính sách:</strong> Diễn biến này đặt Nhà Trắng vào thế đối đầu trực tiếp với chính người được Trump bổ nhiệm làm Chủ tịch Fed — ông Kevin Warsh — người đang theo đuổi lộ trình thắt chặt thêm thay vì nới lỏng như Trump liên tục yêu cầu công khai trên Truth Social.
+  </div>
+
+  <!-- ===================== OUTLOOK ===================== -->
+  <div class="part-label" id="outlook">Kết luận</div>
+  <h2 class="part-title">Triển vọng ngắn hạn</h2>
+  <p>Thị trường bước vào khung "Santa Claus Rally" (24/12–5/1/2027) với tâm lý tích cực: kỷ lục mới ở Dow và S&amp;P 500, VIX ở vùng thấp, và một rủi ro địa chính trị — dự luật chip AI — nay đã bớt bất định sau khi Trump xác nhận sẽ ký thay vì phủ quyết. Rủi ro gần nhất cần theo dõi gồm: phản ứng cụ thể của Trung Quốc sau khi luật chính thức có hiệu lực; diễn biến cổ phiếu bán dẫn khi thị trường định giá lại tác động doanh thu; và căng thẳng ngày càng công khai giữa Trump và Fed trước thềm cuộc họp FOMC ngày 27/1/2027 — cuộc họp mà thị trường hiện nghiêng về khả năng có thêm một đợt tăng lãi suất nữa. Thanh khoản mỏng trong tuần nghỉ lễ (thị trường đóng cửa cả ngày 25/12) cũng là yếu tố có thể khuếch đại biến động giá trong các phiên tới.</p>
+
+  <!-- ===================== SOURCES ===================== -->
+  <div class="sources" id="sources">
+    <div class="sources-title">Nguồn tham khảo</div>
+    <ol>
+      <li id="src1">[1] Fool.com / Yahoo Finance — "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally", 24/12/2026. <a href="https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/" target="_blank" rel="noopener">fool.com</a></li>
+      <li id="src2">[2] StockTitan — "Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve". <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026" target="_blank" rel="noopener">stocktitan.net</a></li>
+      <li id="src3">[3] Vistapglobal — "Weekly Market Summary: Wall Street Starts the Santa Claus Rally Window With a Christmas Eve Gain &amp; Dow at 50.5k", 24/12/2026 (VIX, lợi suất 10 năm, Russell 2000). <a href="https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/" target="_blank" rel="noopener">vistapglobal.com</a></li>
+      <li id="src4">[4] El-Balad — "Dow Jones closes at 50,539 on Christmas Eve, market shut Friday", 24/12/2026. <a href="https://el-balad.com/17079010" target="_blank" rel="noopener">el-balad.com</a></li>
+      <li id="src5">[5] Axios — "Trump says he will sign bill cracking down on chip exports", 24/12/2026. <a href="https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia" target="_blank" rel="noopener">axios.com</a></li>
+      <li id="src6">[6] UPI — "Trump says he will sign AI chip export control bill into law", 24/12/2026. <a href="https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013" target="_blank" rel="noopener">upi.com</a></li>
+      <li id="src7">[7] Quartz (QZ) — "Trump says he will sign the AI chip export bill despite warning it could spark a trade war", 24/12/2026. <a href="https://qz.com/trump-sign-ai-chip-export-controls-bill-122426" target="_blank" rel="noopener">qz.com</a></li>
+      <li id="src8">[8] The Company Chronicle — "Trump says he will not veto the chip export bill: 'I'm going to sign it' despite China's threat", 24/12/2026 (ASML, phản ứng Trung Quốc). <a href="https://thecompanychronicle.com/story/trump-to-sign-chip-export-controls-bill-december-24-2026" target="_blank" rel="noopener">thecompanychronicle.com</a></li>
+      <li id="src9">[9] 24/7 Wall St. — "Trump Says the Fed's Rate Hikes Are a Bigger Problem Than China", 24/12/2026. <a href="https://247wallst.com/investing/2026/12/24/trump-says-the-feds-rate-hikes-are-a-bigger-problem-than-china/" target="_blank" rel="noopener">247wallst.com</a></li>
+      <li id="src10">[10] The Hill — "Trump calls Fed the 'Biggest Problem'", 24/12/2026. <a href="https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/" target="_blank" rel="noopener">thehill.com</a></li>
+      <li id="src11">[11] Mediaite — "Trump Insists the Country's 'Biggest Problem Isn't China,' But 'The Fed'", 24/12/2026. <a href="https://mediaite.com/politics/trump/trump-insists-the-countrys-biggest-problem-isnt-china-but-the-fed" target="_blank" rel="noopener">mediaite.com</a></li>
+      <li id="src12">[12] Newswav — "Trump rails against 'ridiculous' Fed in late night post before sharing pic with Hollywood icon at black-tie Mar-A-Lago dinner", 24/12/2026. <a href="https://newswav.com/article/trump-rails-against-ridiculous-fed-in-late-night-post-before-sharing-pic-wi-A2612_Hj2f9w" target="_blank" rel="noopener">newswav.com</a></li>
+      <li id="src13">[13] Federal Reserve Board — Lịch sự kiện tháng 12/2026 (thông báo nghỉ lễ 24/12, dời lịch công bố số liệu). <a href="https://www.federalreserve.gov/newsevents/2026-december.htm" target="_blank" rel="noopener">federalreserve.gov</a></li>
+      <li id="src14">[14] Federal Reserve Board — Trang Tin tức &amp; Sự kiện (thông cáo FOMC 9/12, danh sách bài phát biểu gần nhất). <a href="https://www.federalreserve.gov/newsevents.htm" target="_blank" rel="noopener">federalreserve.gov</a></li>
+      <li id="src15">[15] CEO Economy — "Trump calls Fed 'biggest problem,' blasts rate hikes as January odds hit 86%", 24/12/2026. <a href="https://ceoeconomy.com/article/trump-calls-fed-biggest-problem-blasts-rate-hikes-as-january-odds-hit" target="_blank" rel="noopener">ceoeconomy.com</a></li>
+      <li id="src16">[16] Finwire — "Financial &amp; Forex Market Recap: Dec. 23, 2026" (PCE lõi, GDP, dầu WTI). <a href="https://finwire.io/news/forex-news/financial-forex-market-recap-dec-23-2026" target="_blank" rel="noopener">finwire.io</a></li>
+      <li id="src17">[17] Kelly Abbott (Substack) — "Financial Frontier: PCE Inflation, Trade Truce &amp; Stocks Rise", 23/12/2026. <a href="https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-23" target="_blank" rel="noopener">kellyabbott1.substack.com</a></li>
+      <li id="src18">[18] The Blade (Toledo) — "U.S. stocks rise in their last full day of trading for the week", 23/12/2026. <a href="https://www.toledoblade.com/business/stock-market/2026/12/23/us-stocks-rise-last-full-day-trading-for-week/stories/20261223118" target="_blank" rel="noopener">toledoblade.com</a></li>
+      <li id="src19">[19] Rolling Out — "Trump backs tough chip export bill despite trade war fears", 24/12/2026. <a href="https://rollingout.com/2026/12/24/trump-chip-export-bill-trade-war-fears/" target="_blank" rel="noopener">rollingout.com</a></li>
+    </ol>
+  </div>
+
+  <footer class="colophon">
+    Bản tin Kinh tế Mỹ &amp; Fed · Ấn phẩm chị em của Bản tin Kinh tế Việt Nam · Tổng hợp tự động từ các nguồn báo chí quốc tế công khai, đối chiếu khi có từ hai nguồn trở lên · Không phải tư vấn đầu tư.
+  </footer>
+
+</div>
+</body>
+</html>

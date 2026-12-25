@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Việt Nam</title>
+<meta name="claude:search" content="Ấn bản hằng ngày của Bản tin Kinh tế Việt Nam, phong cách gazette/bulletin, tổng hợp 24 giờ tin kinh tế - tài khóa và tiền tệ - NHNN. Số ra ngày 25/12/2026: VN-Index giảm mạnh đúng ngày sàn HNX chuyển cổ phiếu sang HOSE, giá vàng bật tăng theo thế giới, cập nhật tỷ giá và thanh khoản NHNN. Có dải số liệu nóng, biểu đồ cột và pull-quote, giống một trang báo tài chính in.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ---- Design tokens ---- */
+  :root{
+    --paper:#eef0e3; --paper-2:#f7f8f0; --ink:#1a231c; --ink-2:#45503f;
+    --muted:#7c8571; --line:#c7cab5; --accent:#9c2b2b; --gold:#8a6a2f;
+    --good:#2f6b3a; --down:#35618f; --chip:#e2e4d3;
+    --display:'Fraunces', Georgia, serif;
+    --body:'Source Sans 3', -apple-system, sans-serif;
+    --mono:'IBM Plex Mono', ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3;
+      --muted:#8c9480; --line:#37402f; --accent:#e58481; --gold:#d3ab63;
+      --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3;
+    --muted:#8c9480; --line:#37402f; --accent:#e58481; --gold:#d3ab63;
+    --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:var(--body); line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px; margin:0 auto; padding:0 20px 80px;}
+  a{color:var(--accent);}
+  .mono{font-family:var(--mono);}
+  .tabular{font-variant-numeric:tabular-nums;}
+
+  /* ---- Theme toggle ---- */
+  .theme-toggle{
+    position:fixed; top:14px; right:14px; z-index:50;
+    background:var(--paper-2); border:1px solid var(--line); color:var(--ink-2);
+    font-family:var(--mono); font-size:11px; letter-spacing:.05em;
+    padding:6px 10px; border-radius:20px; cursor:pointer;
+  }
+
+  /* ---- Masthead ---- */
+  header.masthead{
+    padding:64px 0 28px; text-align:center; border-bottom:3px solid var(--ink);
+    margin-bottom:34px;
+  }
+  .kicker{
+    font-family:var(--mono); font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--accent); font-weight:600;
+  }
+  .kicker .sep{color:var(--muted); margin:0 8px;}
+  .masthead h1{
+    font-family:var(--display); font-weight:700; font-size:clamp(40px,7vw,64px);
+    margin:14px 0 10px; letter-spacing:-0.01em; text-wrap:balance;
+  }
+  .dek{
+    font-family:var(--display); font-style:italic; font-weight:500;
+    font-size:18px; color:var(--ink-2); max-width:620px; margin:0 auto;
+    text-wrap:balance;
+  }
+
+  /* ---- Stat strip ---- */
+  .stat-strip{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:0;
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    margin-bottom:36px;
+  }
+  .stat{
+    padding:16px 14px; border-right:1px solid var(--line); text-align:center;
+  }
+  .stat:last-child{border-right:none;}
+  .stat-label{
+    font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase;
+    color:var(--muted); margin-bottom:8px;
+  }
+  .stat-value{
+    font-family:var(--mono); font-weight:600; font-size:21px; color:var(--ink);
+  }
+  .stat-delta{font-family:var(--mono); font-size:12.5px; margin-top:4px;}
+  .up{color:var(--good);} .dn{color:var(--down);}
+
+  /* ---- TOC ---- */
+  .toc{
+    display:grid; grid-template-columns:1fr 1fr; gap:24px;
+    background:var(--paper-2); border:1px solid var(--line); border-radius:4px;
+    padding:22px 26px; margin-bottom:46px;
+  }
+  .toc h3{
+    font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 10px;
+  }
+  .toc ol{margin:0; padding-left:18px; font-size:14.5px;}
+  .toc li{margin-bottom:6px; color:var(--ink-2);}
+  .toc a{color:var(--ink-2); text-decoration:none;}
+  .toc a:hover{color:var(--accent);}
+
+  /* ---- Sections ---- */
+  section.part{margin-bottom:50px;}
+  .part-label{
+    font-family:var(--mono); font-size:12px; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--accent); font-weight:600; border-bottom:2px solid var(--accent);
+    display:inline-block; padding-bottom:4px; margin-bottom:6px;
+  }
+  .part-title{
+    font-family:var(--display); font-weight:600; font-size:clamp(26px,4vw,36px);
+    margin:8px 0 34px; text-wrap:balance;
+  }
+  h3.story{
+    font-family:var(--display); font-weight:600; font-size:23px; margin:40px 0 4px;
+    text-wrap:balance;
+  }
+  h3.story:first-of-type{margin-top:0;}
+  .story-sub{color:var(--muted); font-size:13.5px; font-style:italic; margin:0 0 16px; font-family:var(--display);}
+  p{margin:0 0 16px; font-size:16.5px; max-width:66ch;}
+  .cite{color:var(--muted); font-size:13px;}
+
+  blockquote.pullquote{
+    border-top:2px solid var(--accent); border-bottom:2px solid var(--accent);
+    padding:20px 4px; margin:30px 0; text-align:center;
+  }
+  blockquote.pullquote p{
+    font-family:var(--display); font-style:italic; font-weight:500;
+    font-size:21px; color:var(--ink); max-width:none; margin:0 0 8px;
+  }
+  blockquote.pullquote cite{
+    font-family:var(--mono); font-style:normal; font-size:12px; color:var(--muted);
+  }
+
+  .note{
+    border-left:3px solid var(--gold); background:var(--paper-2);
+    padding:16px 20px; margin:26px 0; border-radius:0 4px 4px 0;
+  }
+  .note p{margin:0; font-size:15px; color:var(--ink-2); max-width:none;}
+  .note .note-label{
+    font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--gold); display:block; margin-bottom:8px; font-weight:600;
+  }
+
+  /* ---- Bar chart ---- */
+  .chart-block{margin:34px 0;}
+  .chart-title{
+    font-family:var(--mono); font-size:12px; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--ink-2); margin-bottom:4px; font-weight:600;
+  }
+  .chart-sub{font-size:12.5px; color:var(--muted); margin-bottom:16px;}
+  .bar-row{display:flex; align-items:center; gap:10px; margin-bottom:9px;}
+  .bar-name{
+    font-family:var(--mono); font-size:12.5px; width:92px; flex-shrink:0; color:var(--ink-2);
+    text-align:right;
+  }
+  .bar-track{
+    flex:1; background:var(--chip); border-radius:2px; height:20px; position:relative; overflow:hidden;
+  }
+  .bar-fill{
+    height:100%; background:var(--down); border-radius:2px;
+    display:flex; align-items:center; justify-content:flex-end; padding-right:6px;
+  }
+  .bar-fill.benchmark{background:var(--muted);}
+  .bar-fill span{font-family:var(--mono); font-size:11px; color:var(--paper-2); font-weight:600;}
+
+  /* ---- Gold pair chart ---- */
+  .pair-chart{
+    display:flex; gap:28px; margin:30px 0; flex-wrap:wrap;
+  }
+  .pair-col{flex:1; min-width:220px;}
+  .pair-col .chart-title{margin-bottom:14px;}
+  .pair-bars{display:flex; align-items:flex-end; gap:18px; height:140px; border-bottom:1px solid var(--line); padding-bottom:4px;}
+  .pair-bar-wrap{flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%;}
+  .pair-bar{
+    width:100%; max-width:64px; background:var(--gold); border-radius:3px 3px 0 0;
+    display:flex; align-items:flex-start; justify-content:center; padding-top:4px;
+  }
+  .pair-bar span{font-family:var(--mono); font-size:11px; color:var(--paper-2); font-weight:700;}
+  .pair-cap{font-family:var(--mono); font-size:11px; color:var(--muted); margin-top:6px; text-align:center;}
+
+  /* ---- Table ---- */
+  table.data{width:100%; border-collapse:collapse; margin:24px 0; font-size:14.5px;}
+  table.data th{
+    font-family:var(--mono); font-size:11px; text-transform:uppercase; letter-spacing:.05em;
+    text-align:left; color:var(--muted); border-bottom:1px solid var(--line); padding:8px 10px;
+  }
+  table.data td{padding:9px 10px; border-bottom:1px solid var(--line); font-family:var(--mono); font-size:13.5px;}
+  table.data td:first-child, table.data th:first-child{font-family:var(--body); font-size:14.5px;}
+
+  /* ---- Footer / sources ---- */
+  .outlook{
+    background:var(--paper-2); border:1px solid var(--line); border-radius:4px;
+    padding:26px 28px; margin:48px 0 40px;
+  }
+  .outlook h3{font-family:var(--display); font-size:21px; margin:0 0 12px;}
+  .outlook p{max-width:none; color:var(--ink-2);}
+
+  footer{border-top:1px solid var(--line); padding-top:24px; margin-top:40px;}
+  footer h4{
+    font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--muted); margin:0 0 14px;
+  }
+  footer ol{padding-left:20px; margin:0; font-size:13px; color:var(--ink-2);}
+  footer li{margin-bottom:9px; line-height:1.5;}
+  footer a{word-break:break-word;}
+  .colophon{
+    text-align:center; font-family:var(--mono); font-size:11px; color:var(--muted);
+    margin-top:40px;
+  }
+
+  @media (max-width:640px){
+    .stat-strip{grid-template-columns:1fr 1fr;}
+    .stat{border-bottom:1px solid var(--line);}
+    .toc{grid-template-columns:1fr;}
+    .bar-name{width:70px; font-size:11px;}
+  }
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">Báo cáo Kinh tế Việt Nam<span class="sep">·</span>Ấn bản hằng ngày</div>
+    <h1>Bản tin Kinh tế Việt Nam</h1>
+    <p class="dek">Chứng khoán chao đảo đúng ngày sàn Hà Nội khép sổ để sáp nhập vào TP.HCM — theo dõi 24 giờ qua, từ 6:05 sáng 24/12 đến 6:05 sáng 25/12/2026 (giờ Hà Nội)</p>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat">
+      <div class="stat-label">VN-Index</div>
+      <div class="stat-value tabular">1.571,11</div>
+      <div class="stat-delta dn tabular">▼ 34,48 (−2,15%)</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Tỷ giá trung tâm</div>
+      <div class="stat-value tabular">25.720</div>
+      <div class="stat-delta tabular" style="color:var(--muted)">đồng/USD · phiên 22/12</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Vàng SJC (chiều 24/12)</div>
+      <div class="stat-value tabular">131,5–135,5</div>
+      <div class="stat-delta up tabular">▲ +1 triệu đ/lượng</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Chỉ số DXY</div>
+      <div class="stat-value tabular">~106,2</div>
+      <div class="stat-delta tabular" style="color:var(--muted)">chuỗi 8 tuần tăng dài nhất từ 7/2023</div>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <div>
+      <h3>Phần 1 — Kinh tế &amp; Tài khóa</h3>
+      <ol>
+        <li><a href="#ckoan">Chứng khoán chao đảo, VN-Index rơi khỏi 1.600 điểm</a></li>
+        <li><a href="#hnx">Cuộc "đổi nhà" lịch sử: HNX nhường sân cho HOSE</a></li>
+        <li><a href="#vang">Vàng trong nước bật tăng theo đà thế giới</a></li>
+        <li><a href="#doingoai">Đối ngoại kinh tế: một ngày lặng sóng</a></li>
+      </ol>
+    </div>
+    <div>
+      <h3>Phần 2 — Tiền tệ &amp; NHNN</h3>
+      <ol>
+        <li><a href="#nhnn-khong">Không có thông cáo mới từ NHNN</a></li>
+        <li><a href="#tygia">Tỷ giá: NHNN giữ trung tâm quanh 25.720 đồng</a></li>
+        <li><a href="#thanhkhoan">Thanh khoản hệ thống: hút ròng tuần thứ ba</a></li>
+        <li><a href="#laisuat">Lãi suất huy động và bối cảnh toàn cầu</a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ================= PHẦN 1 ================= -->
+  <section class="part" id="phan1">
+    <div class="part-label">Phần 1</div>
+    <h2 class="part-title">Tình hình kinh tế Việt Nam &amp; chính sách tài khóa</h2>
+
+    <p>Trên nền một năm 2026 mà dòng vốn đầu tư nước ngoài tiếp tục là điểm tựa tăng trưởng — giải ngân FDI 11 tháng đạt 26,8 tỷ USD, cao nhất 5 năm, trong khi vốn đăng ký đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ, theo số liệu công bố đầu tháng 12 <sup class="cite">[13][14]</sup> — thì 24 giờ qua lại là một ngày biến động mạnh trên thị trường tài sản trong nước, với hai mạch chuyện chính: một phiên bán tháo cổ phiếu trùng đúng thời điểm Sở Giao dịch Chứng khoán Hà Nội (HNX) khép lại 31 năm vận hành độc lập, và một nhịp tăng giá vàng bám theo đà hồi phục của thị trường quốc tế.</p>
+
+    <h3 class="story" id="ckoan">Chứng khoán chao đảo, VN-Index rơi khỏi vùng 1.600 điểm</h3>
+    <p class="story-sub">Phiên 24/12: toàn thị trường mất 34,48 điểm, thanh khoản thu hẹp vì sàn Hà Nội đóng cửa</p>
+
+    <p>Phiên giao dịch ngày 24/12/2026 khép lại với sắc đỏ bao trùm thị trường chứng khoán Việt Nam. VN-Index đóng cửa ở 1.571,11 điểm, giảm 34,48 điểm, tương đương 2,15% so với phiên liền trước (1.605,59 điểm) <sup class="cite">[1][2]</sup>. Đà giảm không đến từ một cú sốc rõ ràng ngay từ đầu phiên: chỉ số giữ được sắc xanh nhạt đến giữa phiên chiều, trước khi mất vùng hỗ trợ 1.580–1.600 điểm từ khoảng 13h50 và lao dốc về cuối phiên, có thời điểm mất gần 40 điểm trước khi thu hẹp đôi chút <sup class="cite">[2]</sup>.</p>
+
+    <p>Độ rộng thị trường cho thấy áp lực bán lan rộng trên diện rộng chứ không khoanh vùng ở một vài mã: toàn thị trường ghi nhận 443 mã giảm giá, trong đó 30 mã giảm sàn, so với chỉ 110 mã tăng <sup class="cite">[1]</sup>. Riêng trên HoSE, gần 300 mã giảm (11 mã giảm sàn) so với 46 mã tăng <sup class="cite">[2]</sup>. Thanh khoản toàn thị trường đạt khoảng 13.400 tỷ đồng, trong đó HoSE chiếm khoảng 13.100 tỷ đồng — thấp hơn bình thường một phần do sàn HNX tạm ngừng giao dịch trong hai ngày 24–25/12 để chuyển đổi hệ thống (xem mục kế tiếp) <sup class="cite">[1][2]</sup>.</p>
+
+    <div class="chart-block">
+      <div class="chart-title">Các nhóm cổ phiếu giảm mạnh nhất phiên 24/12/2026</div>
+      <div class="chart-sub">Mức giảm theo %, so với VN-Index (đường nền tham chiếu) · nguồn: Vietstock, CafeF</div>
+      <div class="bar-row"><div class="bar-name">TCX</div><div class="bar-track"><div class="bar-fill" style="width:94%"><span>−6,59%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">DXG / DIG</div><div class="bar-track"><div class="bar-fill" style="width:99%"><span>giảm sàn</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">VND</div><div class="bar-track"><div class="bar-fill" style="width:78%"><span>−5,47%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">VCI</div><div class="bar-track"><div class="bar-fill" style="width:66%"><span>−4,59%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">SSI</div><div class="bar-track"><div class="bar-fill" style="width:64%"><span>−4,49%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">NVL</div><div class="bar-track"><div class="bar-fill" style="width:62%"><span>−4,34%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">EIB</div><div class="bar-track"><div class="bar-fill" style="width:54%"><span>−3,79%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">VHM</div><div class="bar-track"><div class="bar-fill" style="width:47%"><span>−3,29%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">VPB</div><div class="bar-track"><div class="bar-fill" style="width:45%"><span>−3,17%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">CTG</div><div class="bar-track"><div class="bar-fill" style="width:35%"><span>−2,46%</span></div></div></div>
+      <div class="bar-row"><div class="bar-name">VN-Index</div><div class="bar-track"><div class="bar-fill benchmark" style="width:31%"><span>−2,15%</span></div></div></div>
+    </div>
+
+    <p>Nhóm công ty chứng khoán — vốn nhạy cảm nhất với biến động tâm lý thị trường — giảm mạnh nhất: TCX giảm 6,59%, VND giảm 5,47%, VCI giảm 4,59%, SSI giảm 4,49% <sup class="cite">[1][2]</sup>. Nhóm bất động sản cũng chịu bán tháo, với DXG và DIG giảm sàn, NVL giảm 4,34% <sup class="cite">[1]</sup>. Đáng chú ý, hai mã vốn hóa lớn VIC và VHM, dù mức giảm phần trăm không phải cao nhất (VIC −1,75%, VHM −3,29%), lại đóng góp tới khoảng 28% vào mức giảm điểm chung của chỉ số do tỷ trọng vốn hóa lớn trong rổ VN-Index <sup class="cite">[2]</sup>. Nhóm ngân hàng giảm trên diện rộng với EIB giảm 3,79%, VPB giảm 3,17%, CTG giảm 2,46%, VCB giảm 2,11% <sup class="cite">[1][2]</sup>. Các chỉ số phụ VN30, VNMidcap và VNSmallcap lần lượt giảm 2,29%, 2,55% và 1,71% <sup class="cite">[2]</sup>.</p>
+
+    <p>Một điểm đáng chú ý là khối ngoại vẫn mua ròng trong phiên — khoảng 158–192 tỷ đồng theo các thống kê khác nhau, tập trung vào HPG, FPT, MBB, MSN, VIC — song lực mua này không đủ để chặn đà giảm chung của thị trường <sup class="cite">[1][2]</sup>.</p>
+
+    <blockquote class="pullquote">
+      <p>"Thị trường đang ở giai đoạn xấu đi trước khi tốt lên. Rủi ro lớn nhất hiện nay là mặt bằng lãi suất cao và dư nợ cho vay ký quỹ tiếp tục tăng."</p>
+      <cite>— Nguyễn Minh Hạnh, chuyên gia Công ty Chứng khoán Việt Cát <span class="cite">[2]</span></cite>
+    </blockquote>
+
+    <p>Chuyên gia Nguyễn Hoàng Việt (DNSE) lưu ý rằng việc giá giảm sâu không nhất thiết hút thêm dòng tiền mới khi thị trường vẫn trong xu hướng giảm. Ở góc nhìn dài hạn hơn, ông Bùi Văn Huy (FIDT) đưa ra kịch bản cơ sở với xác suất 60–70%, giả định lợi nhuận doanh nghiệp niêm yết tăng khoảng 10%, định giá P/E quanh 10–11 lần, Fed còn hai lần tăng lãi suất trước khi tạm dừng, và kinh tế Mỹ "hạ cánh mềm"; theo kịch bản này, VN-Index có thể đạt 1.850–2.000 điểm trong năm 2027, với sự cải thiện rõ nét hơn từ nửa cuối năm <sup class="cite">[2]</sup>.</p>
+
+    <div class="note">
+      <span class="note-label">Ghi chú tòa soạn</span>
+      <p>Các nguồn tin được khảo sát không chỉ ra một nguyên nhân vĩ mô cụ thể duy nhất cho phiên giảm điểm này, mà mô tả đây là một đợt bán tháo lan rộng trên nhiều nhóm ngành, diễn ra trong bối cảnh dư nợ cho vay ký quỹ (margin) tại các công ty chứng khoán được giới phân tích cảnh báo tiếp tục neo ở mức cao trong những tuần gần đây.</p>
+    </div>
+
+    <h3 class="story" id="hnx">Cuộc "đổi nhà" lịch sử: HNX nhường sân cho HOSE</h3>
+    <p class="story-sub">299 mã cổ phiếu tạm ngừng giao dịch hai ngày để chuyển sàn, chính thức niêm yết tại HOSE từ 28/12</p>
+
+    <p>Trùng thời điểm với phiên giảm điểm mạnh, ngày 23/12/2026 cũng là ngày giao dịch cuối cùng của các cổ phiếu niêm yết tại Sở Giao dịch Chứng khoán Hà Nội (HNX), theo Quyết định số 122/QĐ-SGDCKVN ngày 22/12/2026 của Sở Giao dịch Chứng khoán Việt Nam (VNX) <sup class="cite">[3]</sup>. Các cổ phiếu thuộc diện chuyển niêm yết tạm ngừng giao dịch trong hai ngày 24 và 25/12/2026 để hoàn tất thủ tục kỹ thuật, trước khi chính thức giao dịch tại Sở Giao dịch Chứng khoán TP.HCM (HOSE) từ ngày 28/12/2026 <sup class="cite">[3]</sup>. Doanh nghiệp liên quan tiếp tục thực hiện nghĩa vụ công bố thông tin với HNX đến hết ngày 27/12, và chuyển sang báo cáo với HOSE kể từ ngày giao dịch đầu tiên tại sàn mới; HNX sẽ tiếp tục hỗ trợ kỹ thuật cho HOSE trong giai đoạn đầu để đồng bộ dữ liệu <sup class="cite">[3]</sup>.</p>
+
+    <p>Đây là bước đi nằm trong phương án sắp xếp, phân định lại thị trường giao dịch cổ phiếu niêm yết mà cơ quan quản lý đã công bố lộ trình từ cuối tháng 9/2026, nhằm đưa toàn bộ cổ phiếu phổ thông về một sàn giao dịch duy nhất. Việc HNX tạm ngừng giao dịch đúng trong khung 24 giờ được khảo sát cũng là một phần nguyên nhân khiến tổng thanh khoản toàn thị trường phiên 24/12 thấp hơn mức bình thường, do thiếu vắng dòng giao dịch song song vốn thường diễn ra trên sàn Hà Nội <sup class="cite">[2]</sup>.</p>
+
+    <h3 class="story" id="vang">Vàng trong nước bật tăng theo đà hồi phục của giá thế giới</h3>
+    <p class="story-sub">Vàng miếng SJC tăng 1 triệu đồng/lượng trong phiên chiều, theo sát đà tăng gần 1% của giá thế giới</p>
+
+    <p>Trái với diễn biến ảm đạm của chứng khoán, thị trường vàng có một ngày giao dịch tích cực. Mở cửa sáng 24/12, giá vàng miếng SJC và các thương hiệu lớn khác (DOJI, Bảo Tín Mạnh Hải, Phú Quý) đi ngang ở mức 130,5–134,5 triệu đồng/lượng (mua vào–bán ra) — phiên đi ngang thứ ba liên tiếp, neo ở vùng thấp nhất trong 21 ngày qua <sup class="cite">[4]</sup>. Vàng nhẫn PNJ giao dịch thấp nhất nhóm, ở mức 124,5–129 triệu đồng/lượng <sup class="cite">[4]</sup>.</p>
+
+    <p>Tuy nhiên, đến chiều cùng ngày, đà tăng của giá vàng thế giới đã kéo giá trong nước đi lên đồng loạt. Vàng miếng SJC tăng 1 triệu đồng mỗi lượng, lên 131,5–135,5 triệu đồng/lượng; vàng nhẫn trơn PNJ 999.9 tăng mạnh nhất nhóm, thêm 1,5 triệu đồng, lên 126–130,5 triệu đồng/lượng; vàng nhẫn SJC 99.99 tăng 1 triệu đồng lên 131,3–135,3 triệu đồng/lượng <sup class="cite">[5]</sup>.</p>
+
+    <div class="pair-chart">
+      <div class="pair-col">
+        <div class="chart-title">Vàng thế giới (USD/ounce)</div>
+        <div class="pair-bars">
+          <div class="pair-bar-wrap">
+            <div class="pair-bar" style="height:85%"><span>3.627</span></div>
+            <div class="pair-cap">Sáng 24/12<br>(+1,03%)</div>
+          </div>
+          <div class="pair-bar-wrap">
+            <div class="pair-bar" style="height:100%"><span>3.653</span></div>
+            <div class="pair-cap">Chiều 24/12<br>(+0,78% thêm)</div>
+          </div>
+        </div>
+      </div>
+      <div class="pair-col">
+        <div class="chart-title">Vàng miếng SJC (triệu đ/lượng, bán ra)</div>
+        <div class="pair-bars">
+          <div class="pair-bar-wrap">
+            <div class="pair-bar" style="height:82%; background:var(--muted)"><span>134,5</span></div>
+            <div class="pair-cap">Sáng 24/12<br>(đi ngang)</div>
+          </div>
+          <div class="pair-bar-wrap">
+            <div class="pair-bar" style="height:100%"><span>135,5</span></div>
+            <div class="pair-cap">Chiều 24/12<br>(+1 triệu)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p>Diễn biến này bám sát giá vàng thế giới: giá giao ngay trên Kitco News tăng từ khoảng 3.627,42 USD/ounce vào buổi sáng (tăng 1,03%, tương đương 37,04 USD trong 24 giờ, chấm dứt chuỗi ba phiên giảm liên tiếp) lên 3.653,3 USD/ounce đầu giờ chiều, có thời điểm chạm 3.662,3 USD/ounce <sup class="cite">[4][5]</sup>. Theo Kitco News được báo chí trong nước trích dẫn, đà bán ban đầu xuất phát từ loạt dữ liệu kinh tế Mỹ tích cực hơn dự báo — GDP quý III tăng 4,3% (theo năm), chỉ số PCE tháng 11 tăng 3,8%, PCE lõi tăng 3,4% so với cùng kỳ — làm gia tăng đặt cược vào khả năng Fed nâng lãi suất ngay trong tháng 1/2027, hỗ trợ đồng USD và gây áp lực lên vàng <sup class="cite">[4]</sup>. Đà hồi phục sau đó đến từ tín hiệu áp lực lạm phát hằng tháng dịu bớt và lực mua bắt đáy quanh vùng 3.570 USD/ounce, được khuếch đại bởi thanh khoản mỏng trước kỳ nghỉ Giáng sinh <sup class="cite">[4]</sup>. Tính đến phiên 23/12, giá vàng miếng SJC trong nước vẫn cao hơn giá vàng thế giới quy đổi khoảng 21 triệu đồng/lượng <sup class="cite">[10][11]</sup>.</p>
+
+    <h3 class="story" id="doingoai">Đối ngoại kinh tế: một ngày lặng sóng</h3>
+    <p class="story-sub">Không ghi nhận cuộc điện đàm, cuộc gặp hay tuyên bố chung mới nào trong 24 giờ qua</p>
+
+    <div class="note">
+      <span class="note-label">Không có sự kiện mới</span>
+      <p>Rà soát Cổng thông tin điện tử Chính phủ, trang tin Bộ Ngoại giao và các hãng thông tấn trong, ngoài nước (TTXVN/VietnamPlus, Reuters, Bloomberg) trong đúng khung 24 giờ khảo sát không ghi nhận cuộc điện đàm, cuộc gặp song phương hay tuyên bố chung mới nào giữa lãnh đạo Chính phủ Việt Nam với nguyên thủ, người đứng đầu chính phủ hoặc tổ chức quốc tế khác liên quan đến kinh tế, tài khóa hay thương mại. Theo dòng thời sự gần nhất trước đó, Việt Nam và Hoa Kỳ đã ký tuyên bố kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng trong giai đoạn trước của năm 2026, nhưng không có diễn biến mới nào liên quan được công bố trong 24 giờ qua.</p>
+    </div>
+  </section>
+
+  <!-- ================= PHẦN 2 ================= -->
+  <section class="part" id="phan2">
+    <div class="part-label">Phần 2</div>
+    <h2 class="part-title">Chính sách tiền tệ Việt Nam &amp; hoạt động của Ngân hàng Nhà nước</h2>
+
+    <h3 class="story" id="nhnn-khong">Không có thông cáo mới từ Ngân hàng Nhà nước trong 24 giờ qua</h3>
+
+    <div class="note">
+      <span class="note-label">Trạng thái hiện hành, không phải tin mới</span>
+      <p>Rà soát chuyên mục thông cáo báo chí và tin tức trên cổng thông tin chính thức sbv.gov.vn trong đúng khung thời gian khảo sát (6h05 ngày 24/12 đến 6h05 ngày 25/12/2026, giờ Hà Nội) không ghi nhận quyết định điều hành, thông cáo báo chí hay bài phát biểu mới nào của lãnh đạo Ngân hàng Nhà nước Việt Nam (NHNN). Phần dưới đây tóm tắt trạng thái chính sách tiền tệ hiện hành, dựa trên dữ liệu công bố gần nhất trước thềm kỳ nghỉ Giáng sinh.</p>
+    </div>
+
+    <h3 class="story" id="tygia">Tỷ giá: NHNN giữ trung tâm quanh 25.720 đồng/USD</h3>
+    <p class="story-sub">Phiên có số liệu gần nhất (22/12) trước khi thị trường bước vào kỳ nghỉ lễ</p>
+
+    <p>Phiên gần nhất có số liệu được xác nhận, ngày 22/12/2026, NHNN niêm yết tỷ giá trung tâm ở mức khoảng 25.720–25.722 đồng/USD, biến động không đáng kể so với phiên liền trước <sup class="cite">[6][7]</sup>. Với biên độ dao động ±5%, tỷ giá sàn–trần tương ứng tại các ngân hàng thương mại vào khoảng 24.436–27.008 đồng/USD <sup class="cite">[6]</sup>. Tại Sở Giao dịch NHNN, tỷ giá mua–bán niêm yết ở mức 25.500–26.956 đồng/USD <sup class="cite">[7]</sup>.</p>
+
+    <table class="data">
+      <thead><tr><th>Đầu mối</th><th>Mua vào</th><th>Bán ra</th></tr></thead>
+      <tbody>
+        <tr><td>Tỷ giá trung tâm (NHNN)</td><td colspan="2">25.720–25.722 đồng/USD</td></tr>
+        <tr><td>Sở Giao dịch NHNN</td><td>25.500</td><td>26.956</td></tr>
+        <tr><td>Vietcombank</td><td>25.930</td><td>26.340</td></tr>
+        <tr><td>BIDV</td><td>25.949–25.960</td><td>26.329–26.340</td></tr>
+        <tr><td>VietinBank</td><td>25.790</td><td>26.330</td></tr>
+        <tr><td>Thị trường tự do</td><td colspan="2">26.240–26.280</td></tr>
+      </tbody>
+    </table>
+    <p class="cite" style="margin-top:-10px; margin-bottom:24px;">Đơn vị: đồng/USD · số liệu phiên 22/12/2026 <sup class="cite">[6][7]</sup></p>
+
+    <p>Sức ép lên tỷ giá đến chủ yếu từ bên ngoài. Chỉ số DXY đo sức mạnh đồng USD so với rổ tiền tệ chủ chốt đã tăng 8 tuần liên tiếp tính đến giữa tháng 12/2026 — chuỗi tăng dài nhất kể từ tháng 7/2023 — và áp sát vùng 106,2 điểm, cao nhất kể từ tháng 3/2025 <sup class="cite">[6][9]</sup>. Theo công cụ CME FedWatch, thị trường đặt cược xác suất khoảng 82,7% Cục Dự trữ Liên bang Mỹ (Fed) sẽ nâng thêm 25 điểm cơ bản ngay trong cuộc họp tháng 1/2027 <sup class="cite">[6]</sup>.</p>
+
+    <p>Dù vậy, các yếu tố nội tại của Việt Nam vẫn hỗ trợ phần nào nguồn cung ngoại tệ: cán cân vãng lai quý III/2026 thặng dư 908 triệu USD, trong khi cán cân thanh toán tổng thể thặng dư 445 triệu USD <sup class="cite">[9]</sup>. Công ty Chứng khoán Kỹ thương (TCBS) dự báo tỷ giá USD/VND bình quân quý I/2027 sẽ dao động trong khoảng 26.000–26.400 đồng/USD <sup class="cite">[9]</sup>.</p>
+
+    <h3 class="story" id="thanhkhoan">Thanh khoản hệ thống: NHNN duy trì hút ròng tuần thứ ba liên tiếp</h3>
+
+    <p>Số liệu tuần gần nhất được NHNN công bố (14–18/12/2026) cho thấy cơ quan này đã hút ròng 15.169,83 tỷ đồng qua kênh thị trường mở (OMO), đánh dấu tuần hút ròng thứ ba liên tiếp, nâng tổng khối lượng hút ròng trong ba tuần lên 51.527,13 tỷ đồng; khối lượng tín phiếu và giấy tờ có giá lưu hành trên kênh OMO giảm còn 151.852,86 tỷ đồng <sup class="cite">[8]</sup>. Lãi suất cầm cố giấy tờ có giá được giữ ổn định ở 4,5%/năm, với khối lượng cung ứng trong tuần đạt 26.626,96 tỷ đồng so với khối lượng đáo hạn 41.796,79 tỷ đồng <sup class="cite">[8]</sup>.</p>
+
+    <p>Lãi suất bình quân liên ngân hàng kỳ hạn qua đêm chốt tuần (17/12) ở mức 2,16%/năm, giảm mạnh 2,95 điểm phần trăm và là mức thấp nhất kể từ đầu tháng 10/2026, trong khi các kỳ hạn dài hơn lại tăng: kỳ hạn 1 tuần 3,05%/năm, 2 tuần 3,35%/năm, 1 tháng 7,46%/năm và 3 tháng 8,17%/năm (tăng 0,36 điểm phần trăm) <sup class="cite">[8]</sup>. Đáng chú ý, ngày 16/12 NHNN đã thực hiện giao dịch hoán đổi ngoại tệ (swap) USD/VND với khối lượng tối đa 1 tỷ USD, kỳ hạn 63 ngày — đợt hoán đổi thứ ba trong vòng hơn một tháng qua, sau các đợt ngày 6/11 và 3/12 — qua đó có thể bơm thêm khoảng 24.465 tỷ đồng thanh khoản VND vào hệ thống nếu giao dịch thành công <sup class="cite">[8]</sup>. Tỷ giá trung tâm chốt tuần 14–18/12 ở mức 25.725 đồng/USD, tăng 36 đồng so với tuần trước đó <sup class="cite">[8]</sup>.</p>
+
+    <h3 class="story" id="laisuat">Lãi suất huy động và bối cảnh toàn cầu</h3>
+    <p class="story-sub">Khối quốc doanh giữ lãi suất thấp hơn khối tư nhân; Fed, RBNZ và BoC đồng loạt tăng lãi suất trong tháng</p>
+
+    <p>Khảo sát biểu lãi suất tiết kiệm niêm yết công khai cho thấy nhóm ngân hàng gốc quốc doanh (Agribank, Vietcombank, BIDV, VietinBank) tiếp tục niêm yết lãi suất kỳ hạn 12 tháng ở mức 5,4%/năm tại quầy — thấp hơn đáng kể so với một số ngân hàng tư nhân và kênh trực tuyến. Sacombank, VCBNeo, MBV và PGBank niêm yết lãi suất 12 tháng lên tới 7%/năm; ở kỳ hạn 24 tháng, Sacombank niêm yết 7,3%/năm. Một số sản phẩm khuyến mãi trực tuyến đưa lãi suất lên cao hơn nữa: Cake by VPBank áp dụng ưu đãi cộng thêm 2,2 điểm phần trăm cho khách gửi tiết kiệm lần đầu trong tháng 12/2026, đưa lãi suất kỳ hạn 6 tháng lên tới 9,1%/năm <sup class="cite">[12]</sup>. Giới phân tích tại MBS nhận định lãi suất khó giảm sâu trong năm 2027 do nhu cầu vốn cho đầu tư hạ tầng, áp lực tỷ giá và dư địa lạm phát còn hạn hẹp, trong khi Techcombank dự báo mặt bằng lãi suất năm 2027 sẽ đi ngang so với cuối năm 2026 <sup class="cite">[12]</sup>.</p>
+
+    <p>Áp lực lên chính sách tiền tệ của Việt Nam trong giai đoạn này gắn liền với xu hướng thắt chặt đồng loạt trên toàn cầu. Fed đã nâng lãi suất thêm 0,25 điểm phần trăm lên 4–4,25%/năm trong cuộc họp ngày 9/12/2026 — lần nâng thứ hai trong năm — với biểu đồ dự báo (dot-plot) cho thấy 17/18 thành viên dự kiến sẽ có ít nhất hai lần nâng lãi suất nữa trong năm 2027 <sup class="cite">[9]</sup>. Cùng thời điểm, Ngân hàng Dự trữ New Zealand (RBNZ) nâng lãi suất lên 3%/năm và báo hiệu tiếp tục thắt chặt trong năm 2027, Ngân hàng Trung ương Canada (BoC) nâng lên 2,75%/năm, trong khi Ngân hàng Trung ương Thụy Sĩ (SNB) và Ngân hàng Dự trữ Australia (RBA, giữ ở 4,85%/năm) chọn giữ nguyên lãi suất <sup class="cite">[9]</sup>. Bối cảnh lãi suất toàn cầu neo cao là yếu tố NHNN phải cân nhắc khi điều hành tỷ giá và thanh khoản VND trong giai đoạn cao điểm thanh toán cuối năm và trước Tết Nguyên đán 2027.</p>
+  </section>
+
+  <div class="outlook">
+    <h3>Kết luận &amp; triển vọng ngắn hạn</h3>
+    <p>Ngày 24/12/2026 phản ánh hai mạch chuyển động trái chiều của kinh tế Việt Nam dịp cuối năm: thị trường chứng khoán chịu áp lực bán tháo mạnh đúng lúc toàn bộ cổ phiếu HNX tạm ngừng giao dịch để chuyển sàn — một sự kiện cơ cấu mang tính bước ngoặt đối với thị trường vốn trong nước — trong khi giá vàng bật tăng theo đà hồi phục của thị trường quốc tế. Trên mặt trận tiền tệ, NHNN chưa phát đi tín hiệu chính sách mới trong 24 giờ qua, nhưng vẫn duy trì thế điều hành thận trọng: hút ròng thanh khoản, giữ tỷ giá trung tâm ổn định quanh 25.720 đồng và liên tục thực hiện hoán đổi ngoại tệ để bổ sung nguồn cung VND, trong bối cảnh đồng USD toàn cầu mạnh lên theo làn sóng tăng lãi suất của Fed và các ngân hàng trung ương lớn khác. Diễn biến đáng theo dõi trong những phiên tới là liệu cổ phiếu có ổn định trở lại sau khi toàn bộ mã niêm yết tập trung về HOSE từ 28/12, cũng như phản ứng của thị trường tiền tệ trước dữ liệu lạm phát PCE của Mỹ và kỳ vọng về cuộc họp Fed tháng 1/2027.</p>
+  </div>
+
+  <footer>
+    <h4>Nguồn tham khảo</h4>
+    <ol>
+      <li id="r1">Vietstock, <em>"Nhịp đập Thị trường 24/12: Hơn 443 mã giảm giá, VN-Index giảm gần 35 điểm"</em>, 24/12/2026 — <a href="https://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-hon-443-ma-giam-gia-vn-index-giam-gan-35-diem-1636-1527009.htm" target="_blank" rel="noopener">vietstock.vn</a></li>
+      <li id="r2">CafeF, <em>"Vì sao chứng khoán Việt Nam bất ngờ 'bốc hơi' 34 điểm?"</em>, 24/12/2026 — <a href="https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn" target="_blank" rel="noopener">cafef.vn</a></li>
+      <li id="r3">Thời báo Tài chính Việt Nam, <em>"Chuyển niêm yết cổ phiếu từ HNX sang HOSE: Hoàn tất giao dịch tại HNX vào ngày 23/12/2026"</em>, 22/12/2026 — <a href="https://thoibaotaichinhvietnam.vn/chuyen-niem-yet-co-phieu-tu-hnx-sang-hose-hoan-tat-giao-dich-tai-hnx-vao-ngay-23-12-2026-208886.html" target="_blank" rel="noopener">thoibaotaichinhvietnam.vn</a></li>
+      <li id="r4">CafeF, <em>"Giá vàng hôm nay 24/12: Đi ngang ở mốc đáy 3 tuần"</em>, 24/12/2026 — <a href="https://cafef.vn/gia-vang-hom-nay-24-12-di-ngang-o-moc-day-3-tuan-188261224090807223.chn" target="_blank" rel="noopener">cafef.vn</a></li>
+      <li id="r5">CafeF, <em>"Giá vàng miếng, vàng nhẫn trơn chiều ngày 24/12 đồng loạt tăng"</em>, 24/12/2026 — <a href="https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-ngay-24-12-dong-loat-tang-188261224001806745.chn" target="_blank" rel="noopener">cafef.vn</a></li>
+      <li id="r6">Thời báo Tài chính Việt Nam, <em>"Tỷ giá USD hôm nay 22/12: USD ngân hàng tăng mạnh, thị trường đặt cược Fed nâng lãi suất ngay đầu năm 2027"</em>, 22/12/2026 — <a href="https://thoibaotaichinhvietnam.vn/ty-gia-usd-hom-nay-22-12-usd-ngan-hang-tang-manh-thi-truong-dat-cuoc-fed-nang-lai-suat-ngay-dau-nam-2027-208837.html" target="_blank" rel="noopener">thoibaotaichinhvietnam.vn</a></li>
+      <li id="r7">Thương hiệu Công luận, <em>"Tỷ giá USD hôm nay 22/12: Đồng bạc xanh suy yếu, tỷ giá trung tâm giảm 5 đồng"</em>, 22/12/2026 — <a href="https://thuonghieucongluan.com.vn/ty-gia-usd-hom-nay-22-12-dong-bac-xanh-suy-yeu-ty-gia-trung-tam-giam-5-dong-a346015.html" target="_blank" rel="noopener">thuonghieucongluan.com.vn</a></li>
+      <li id="r8">Thời báo Tài chính Việt Nam, <em>"Thị trường tiền tệ tuần 14–18/12: Lãi suất qua đêm về sát 2%, đã hút ròng hơn 51.000 tỷ đồng, tiếp tục hoán đổi 1 tỷ USD"</em>, 19/12/2026 — <a href="https://thoibaotaichinhvietnam.vn/thi-truong-tien-te-tuan-14-18-12-lai-suat-qua-dem-ve-sat-2-du-hut-rong-hon-51-000-ty-dong-tiep-tuc-hoan-doi-1-ty-usd-208735.html" target="_blank" rel="noopener">thoibaotaichinhvietnam.vn</a></li>
+      <li id="r9">Thời báo Tài chính Việt Nam, <em>"Làn sóng tăng lãi suất lan toàn cầu, áp lực tỷ giá trở lại"</em>, 15/12/2026 — <a href="https://thoibaotaichinhvietnam.vn/lan-song-tang-lai-suat-lan-toan-cau-ap-luc-ty-gia-tro-lai-208476-208476.html" target="_blank" rel="noopener">thoibaotaichinhvietnam.vn</a></li>
+      <li id="r10">Báo Hà Tĩnh, <em>"Giá vàng 9999 hôm nay 23/12/2026: Vàng miếng, nhẫn DOJI SJC BTMC BTMH Phú Quý"</em>, 23/12/2026 — <a href="https://baohatinh.vn/tv/gia-vang-9999-hom-nay-23-12-2026-vang-mieng-nhan-doji-sjc-btmc-btmh-phu-quy-59522.html" target="_blank" rel="noopener">baohatinh.vn</a></li>
+      <li id="r11">VietNamNet, <em>"Giá vàng hôm nay 24/12: Vàng thế giới thủng 3.600, SJC đi ngang"</em>, 24/12/2026 — <a href="https://vietnamnet.vn/gia-vang-hom-nay-24-12-vang-the-gioi-thung-3-600-sjc-di-ngang-2587985.html" target="_blank" rel="noopener">vietnamnet.vn</a></li>
+      <li id="r12">Tạp chí Kinh tế Tài chính, <em>"Lãi suất, tỷ giá hôm nay: Lãi suất khó giảm mạnh, USD duy trì sức mạnh"</em>, 19/12/2026 — <a href="https://tapchikinhtetaichinh.vn/lai-suat-ty-gia-hom-nay-lai-suat-kho-giam-manh-usd-duy-tri-suc-manh-175850.html" target="_blank" rel="noopener">tapchikinhtetaichinh.vn</a></li>
+      <li id="r13">Thời báo Tài chính Việt Nam, <em>"Giải ngân vốn FDI 11 tháng đạt 26,8 tỷ USD, cao nhất trong 5 năm qua"</em>, 12/2026 — <a href="https://thoibaotaichinhvietnam.vn/giai-ngan-von-fdi-11-thang-dat-26-8-ty-usd-cao-nhat-trong-5-nam-qua-207906.html" target="_blank" rel="noopener">thoibaotaichinhvietnam.vn</a></li>
+      <li id="r14">Doanh Nhân &amp; Pháp luật, <em>"Vốn FDI 11 tháng năm 2026 đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ"</em>, 12/2026 — <a href="https://doanhnhan.baophapluat.vn/von-fdi-11-thang-nam-2026-dat-58-11-ty-usd-tang-72-5-so-voi-cung-ky.html" target="_blank" rel="noopener">doanhnhan.baophapluat.vn</a></li>
+    </ol>
+  </footer>
+
+  <p class="colophon">Bản tin Kinh tế Việt Nam · tổng hợp tự động từ các nguồn báo chí công khai · không phải khuyến nghị đầu tư</p>
+</div>
+
+
+</body>
+</html>

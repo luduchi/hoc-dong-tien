@@ -9,7 +9,7 @@ h1{font-size:27px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}h2{font-s
 p{margin:0 0 12px}.m{color:var(--mut)}.s{font-size:14px;line-height:1.5}a{color:var(--acc)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 nav{position:fixed;inset:auto 0 0;display:flex;background:var(--nav);padding-bottom:env(safe-area-inset-bottom);z-index:5}
-nav a{flex:1 0 auto;position:relative;display:grid;justify-items:center;gap:3px;padding:10px 2px 9px;color:#b9cdd5;font-size:12.5px;font-weight:500;text-decoration:none;border-top:3px solid transparent}
+nav a{flex:1 1 0;position:relative;display:grid;justify-items:center;align-content:start;gap:3px;padding:9px 3px 8px;color:#b9cdd5;font-size:12px;line-height:1.25;text-align:center;font-weight:500;text-decoration:none;border-top:3px solid transparent}
 nav a[aria-current]{color:#fff;border-color:#4fd1c5;font-weight:600}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
 button,input,select,textarea{font:inherit;color:inherit}
 .seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0}
@@ -59,7 +59,7 @@ dialog{border:0;border-radius:16px;padding:20px;width:min(640px,calc(100vw - 20p
 dialog h2{margin-top:0;padding-right:56px}dialog .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);font-size:20px;cursor:pointer}
 h3{font-size:16px;margin:14px 0 4px}.sum h3:first-child{margin-top:0}
 /* Fed Phát Biểu */
-#dot{position:absolute;top:7px;left:calc(50% + 9px);width:9px;height:9px;border-radius:50%;background:#ffb454}
+#dot,#dot2{position:absolute;top:7px;left:calc(50% + 9px);width:9px;height:9px;border-radius:50%;background:#ffb454}
 .doc{display:block;padding:15px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}.doc b{display:block;font-size:17px;line-height:1.35;margin:2px 0 4px}
 .new{background:var(--acc);color:var(--bg);border-radius:6px;padding:1px 7px;font-size:13px;font-weight:600;margin-left:6px}
 .back{display:inline-block;padding:10px 0;text-decoration:none;font-weight:600}
@@ -68,3 +68,5 @@ h3{font-size:16px;margin:14px 0 4px}.sum h3:first-child{margin-top:0}
 .qw{font:inherit;font-weight:700;border:0;border-bottom:2px solid var(--acc);background:var(--soft);color:inherit;padding:0 3px;border-radius:4px 4px 0 0;cursor:pointer}
 .tom{border:1px dashed var(--line);border-radius:10px;padding:12px 15px;font-size:16px;line-height:1.6;margin:12px 0}.tom b{color:var(--mut);font-size:14px;display:block}
 .voc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.voc.me{background:var(--soft);margin:0 -10px;padding:10px;border-radius:8px}
+/* Báo Cáo Kinh Tế */
+.bc{display:block;width:calc(100% + 32px);margin:0 -16px 8px;height:70vh;border:0}

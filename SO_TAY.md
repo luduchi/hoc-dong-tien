@@ -85,7 +85,7 @@ Dùng `**chữ**` để in đậm. Ảnh đặt trong `content/anh/`, khai báo 
 
 App riêng nằm trong `theo-doi/`, link https://luduchi.github.io/hoc-dong-tien/theo-doi/
 
-- Năm mục: 5 ô tiền, Sơ đồ tầng, Lãi suất, Thực hành, Fed Phát Biểu.
+- Sáu mục: 5 ô tiền, Sơ đồ tầng, Lãi suất, Thực hành, Fed Phát Biểu, Báo Cáo Kinh Tế.
 - Số liệu: `scripts/fetch_flow.py` ghi vào `theo-doi/data/flow.json`, từ 1/6/2022, chạy cùng lịch với app học. Không sửa tay file này.
 - Năm ô dùng **số ngày thứ Tư** (H.4.1), nên cộng lại đúng bằng tổng tài sản Fed. Ô Khác là phép trừ. Đừng trộn với số bình quân tuần trong `data/market.json`.
 - Mũi tên giữa các ô là cách ghép theo tỷ lệ, chỉ là suy luận.
@@ -96,6 +96,12 @@ App riêng nằm trong `theo-doi/`, link https://luduchi.github.io/hoc-dong-tien
 - `scripts/fetch_fed.py` tải nguyên văn từ trang chủ Fed vào `fed-goc/` mỗi khi GitHub chạy. Bản dịch viết trong `fed-dich/`, rồi `scripts/fed.py dung` ghép thành file cho app.
 - Cách dịch và bảng từ chỉ số người: đọc `fed-dich/HUONG_DAN.md` trước khi dịch.
 - Claude kiểm tra và dịch bài mới mỗi sáng theo lịch, chỉ báo khi có bài mới. Phạm vi: họp FOMC, chính sách tiền tệ, mọi bài phát biểu và điều trần, quy định ngân hàng, thông báo khác (dự trữ, thanh toán). Không lấy tin xử phạt và duyệt hồ sơ ngân hàng.
+
+### Mục Báo Cáo Kinh Tế
+
+- Hai phần: Kinh tế Mỹ (`my`) và Kinh tế Việt Nam (`vn`). Báo cáo do hai tác vụ hằng sáng của Claude viết, một tác vụ thứ ba chép sang app.
+- Thêm báo cáo bằng `python3 scripts/bckt.py them`, cách dùng ghi ở đầu file. Không sửa tay `theo-doi/data/bckt/`.
+- Script bỏ mọi mã chạy trong báo cáo, app hiện ở dạng chỉ đọc. Giữ 60 bản mới nhất mỗi nước.
 
 ## Lưu ý
 

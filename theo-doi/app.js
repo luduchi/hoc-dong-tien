@@ -2,7 +2,7 @@
 const app = document.getElementById("app"), dlg = document.getElementById("dlg");
 const KEY = "theo-doi-dong-tien";
 let S, META, WED;
-let mem = { log: [], cases: {}, fed: {} };
+let mem = { log: [], cases: {}, fed: {}, bc: {} };
 try { mem = Object.assign(mem, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(mem)); return true; } catch (e) { return false; } };
 const $ = s => app.querySelector(s), $$ = s => [...app.querySelectorAll(s)];
@@ -254,13 +254,13 @@ function pageHanh() {
 }
 
 /* ---------- Chạy ---------- */
-const PAGES = { o: pageO, tang: pageTang, lai: pageLai, hanh: pageHanh, fed: pageFed };
+const PAGES = { o: pageO, tang: pageTang, lai: pageLai, hanh: pageHanh, fed: pageFed, bckt: pageBckt };
 function route() {
-  const [k, sub] = location.hash.replace(/^#\//, "").split("/"), p = PAGES[k] ? k : "o";
+  const [k, sub, sub2] = location.hash.replace(/^#\//, "").split("/"), p = PAGES[k] ? k : "o";
   document.querySelectorAll("nav a").forEach(a => a.dataset.tab === p ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (dlg.open) dlg.close();
-  PAGES[p](sub); scrollTo(0, 0);
+  PAGES[p](sub, sub2); scrollTo(0, 0);
 }
 fetch("data/flow.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { S = j.series; META = j; WED = S.total.map(r => r[0]).filter(d => ["res_w", "tga_w", "rrp_w", "for_w"].every(k => at(k, d) && at(k, d)[0] === d)); })
-  .then(() => { addEventListener("hashchange", route); route(); fedDot(); }, () => { app.innerHTML = `<h1>Chưa tải được số liệu</h1><p>Kiểm tra mạng rồi thử lại.</p><button class="btn" onclick="location.reload()">Thử lại</button>`; });
+  .then(() => { addEventListener("hashchange", route); route(); fedDot(); bcDot(); }, () => { app.innerHTML = `<h1>Chưa tải được số liệu</h1><p>Kiểm tra mạng rồi thử lại.</p><button class="btn" onclick="location.reload()">Thử lại</button>`; });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
