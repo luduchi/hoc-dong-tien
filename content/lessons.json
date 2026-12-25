@@ -1379,6 +1379,52 @@
     },
     {
      "t": "h",
+     "x": "Ví dụ: báo viết \"Lãi giảm, đấu giá thành công\""
+    },
+    {
+     "t": "p",
+     "x": "Số giả định: tháng trước high yield 5,02%. Tháng này high yield 4,98%, WI trước giờ chốt 4,96%, dealer nhận 15% so với bình quân 7%. Báo nói đúng không?"
+    },
+    {
+     "t": "p",
+     "x": "**Không.** Báo đã trộn hai câu hỏi khác nhau:"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Câu hỏi",
+      "So với",
+      "Kết quả"
+     ],
+     "r": [
+      [
+       "Lãi thị trường tăng hay giảm?",
+       "Tháng trước: 5,02%",
+       "Giảm 4 điểm"
+      ],
+      [
+       "Phiên này đắt hay ế?",
+       "WI của chính phiên: 4,96%",
+       "Tail 2 điểm, hơi ế"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Lãi giảm là do cả thị trường đã giảm từ trước phiên. Lẽ ra vay được ở 4,96%, cuối cùng phải trả 4,98%."
+    },
+    {
+     "t": "fi",
+     "f": "Tail 2 điểm, dealer nhận gấp đôi bình quân.",
+     "i": "Khách mua ít, cầu yếu hơn chờ đợi. Hai dấu hiệu cùng một hướng nên kết luận chắc hơn.",
+     "u": "Bid-to-cover, tail bình quân của kỳ hạn này, và vì sao khách mua ít."
+    },
+    {
+     "t": "p",
+     "x": "Nên gọi là phiên **yếu**, chưa phải **thất bại**: Kho bạc vẫn bán hết hàng, chỉ là phải trả lãi cao hơn."
+    },
+    {
+     "t": "h",
      "x": "Nối với dòng tiền"
     },
     {

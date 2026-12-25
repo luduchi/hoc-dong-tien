@@ -12,7 +12,7 @@ Chi tiết từng bài nằm trong `content/lessons.json`.
 | 23/12/2026 (buổi 2) | QT lấy tiền ở ô nào; dư thừa, đủ và khan hiếm; vì sao mức đủ cao lên; hai thước ước lượng; dấu hiệu thiếu thật |
 | 24/12/2026 | SRF: ai được vay, vì sao trần mềm, đọc SRF cùng ON RRP, TGA và SOFR; so 31/12/2025 với 30/11/2026 |
 | 24/12/2026 (buổi 2) | Trái phiếu Kho bạc: năm loại, giá và lợi suất, luật chính; từ điển thuật ngữ; đấu giá, tail và stop-through; ba nhóm mua; số ròng ngày thanh toán |
-| 25/12/2026 | Giải thích kỹ tail và stop-through (thêm vào bài `thuat-ngu-trai-phieu`); vì sao dealer ôm nhiều làm SOFR tăng; bù trừ tập trung (thêm vào bài `trai-phieu`) |
+| 25/12/2026 | Giải thích kỹ tail và stop-through (thêm vào bài `thuat-ngu-trai-phieu`); vì sao dealer ôm nhiều làm SOFR tăng; bù trừ tập trung (thêm vào bài `trai-phieu`); đọc tin "lãi giảm, đấu giá thành công" (thêm vào bài `dau-gia`) |
 
 Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng làm repo căng, năm ô bù trừ nhau, Fed mua T-bill làm tổng tăng, ON RRP đỡ đòn cho dự trữ trong QT, tiền mặt và TGA phình thì dự trữ xẹp, SRF và ON RRP cùng tăng là do trung gian hẹp.
 
@@ -42,7 +42,7 @@ Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng
 
 ## Chủ đề gợi ý
 
-Basis trade của quỹ phòng hộ (nối tiếp bài đấu giá và SOFR); đọc báo cáo H.4.1; đô la ngoài nước Mỹ.
+Basis trade của quỹ phòng hộ (đang học dở từ 25/12/2026, chưa có bài trong app: đã nói quỹ vay repo để ôm trái phiếu và bị ép bán khi căng; cần dạy tiếp chân bán hợp đồng tương lai, haircut và ký quỹ); đọc báo cáo H.4.1; đô la ngoài nước Mỹ.
 
 ## Cách dạy
 

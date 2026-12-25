@@ -511,6 +511,17 @@
     "Nhu cầu vay repo tăng thì TGCR và SOFR bị đẩy lên.",
     "Tác động bắt đầu từ ngày thanh toán, mạnh hơn nếu trùng cuối quý."
    ]
+  },
+  {
+   "id": "w14",
+   "lesson": "dau-gia",
+   "q": "Báo viết: \"Lãi 10 năm giảm so với tháng trước, đấu giá thành công.\" Bạn cần xem những số nào trước khi đồng ý?",
+   "a": [
+    "WI ngay trước giờ chốt, để biết tail hay stop-through.",
+    "Phần dealer nhận so với bình quân cùng kỳ hạn.",
+    "Bid-to-cover so với bình quân cùng kỳ hạn.",
+    "Lãi giảm so với tháng trước chỉ nói về cả thị trường, không nói về cầu của phiên này."
+   ]
   }
  ],
  "boxes": [
