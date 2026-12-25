@@ -351,6 +351,28 @@
     "222 tỷ"
    ],
    "why": "Số ròng là bán mới trừ gốc cũ: 125 − 97 = 28 tỷ."
+  },
+  {
+   "id": "q33",
+   "lesson": "thuat-ngu-trai-phieu",
+   "q": "Tháng trước high yield 5,02%. Tháng này high yield 4,98%, WI ngay trước giờ chốt là 4,96%. Phiên tháng này là gì?",
+   "o": [
+    "Tail 2 điểm, vì cao hơn mức WI của chính phiên này",
+    "Stop-through 4 điểm, vì thấp hơn phiên tháng trước",
+    "Stop-through 2 điểm, vì lãi đã xuống dưới mức 5%"
+   ],
+   "why": "Chỉ so với WI của chính phiên đó: 4,98 − 4,96 = +2 điểm. Lãi giảm so với tháng trước là do cả thị trường giảm."
+  },
+  {
+   "id": "q34",
+   "lesson": "ba-nhom-mua",
+   "q": "Hai phiên cùng bán 40 tỷ. Phiên A dealer ôm nhiều, phiên B quỹ mua bằng tiền có sẵn. Vì sao phiên A dễ đẩy SOFR lên hơn?",
+   "o": [
+    "Dealer phải vay repo để giữ trái phiếu, quỹ thì không",
+    "Dealer trả bằng dự trữ của mình, quỹ thì không cần",
+    "Phiên A làm TGA tăng nhiều hơn hẳn so với phiên B"
+   ],
+   "why": "Cả hai phiên đều chuyển 40 tỷ vào TGA. Khác nhau ở nhu cầu vay repo. Dealer không có tài khoản dự trữ, chỉ ngân hàng mới có."
   }
  ],
  "write": [

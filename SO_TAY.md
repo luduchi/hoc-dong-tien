@@ -12,6 +12,7 @@ Chi tiết từng bài nằm trong `content/lessons.json`.
 | 23/12/2026 (buổi 2) | QT lấy tiền ở ô nào; dư thừa, đủ và khan hiếm; vì sao mức đủ cao lên; hai thước ước lượng; dấu hiệu thiếu thật |
 | 24/12/2026 | SRF: ai được vay, vì sao trần mềm, đọc SRF cùng ON RRP, TGA và SOFR; so 31/12/2025 với 30/11/2026 |
 | 24/12/2026 (buổi 2) | Trái phiếu Kho bạc: năm loại, giá và lợi suất, luật chính; từ điển thuật ngữ; đấu giá, tail và stop-through; ba nhóm mua; số ròng ngày thanh toán |
+| 25/12/2026 | Giải thích kỹ tail và stop-through (thêm vào bài `thuat-ngu-trai-phieu`); vì sao dealer ôm nhiều làm SOFR tăng |
 
 Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng làm repo căng, năm ô bù trừ nhau, Fed mua T-bill làm tổng tăng, ON RRP đỡ đòn cho dự trữ trong QT, tiền mặt và TGA phình thì dự trữ xẹp, SRF và ON RRP cùng tăng là do trung gian hẹp.
 
@@ -33,6 +34,7 @@ Người học đã tự suy ra được: ON RRP là sàn lãi suất, TGA tăng
 - ON RRP tăng chưa đủ để kết luận TGCR tăng. Xem thêm khoảng cách SOFR − TGCR.
 - Nhìn cả lượng tiền (dự trữ) lẫn lượng trái phiếu cần vay repo để giữ.
 - Phân biệt coupon với lợi suất; Indirect không đồng nghĩa với nước ngoài.
+- Dealer không có dự trữ, chỉ ngân hàng có. Ai mua thì tiền vào TGA cũng như nhau. Dealer ôm nhiều đẩy SOFR lên vì phải vay repo.
 
 ## Đang chờ
 

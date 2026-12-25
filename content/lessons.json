@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "lessons": [
   {
    "id": "luat-choi",
@@ -1086,6 +1086,66 @@
        "Đặt đúng ở mức high yield thì có khi chỉ được mua một phần"
       ]
      ]
+    },
+    {
+     "t": "h",
+     "x": "Tail và stop-through, nói kỹ hơn"
+    },
+    {
+     "t": "p",
+     "x": "Kho bạc là người đi vay. Ngay trước giờ chốt, chợ WI đang nghĩ: \"Chắc vay được ở mức 5,00%.\" Mở thầu ra, có ba khả năng:"
+    },
+    {
+     "t": "table",
+     "h": [
+      "Kết quả",
+      "Gọi là",
+      "Chuyện gì xảy ra"
+     ],
+     "r": [
+      [
+       "5,03%",
+       "Tail 3 điểm",
+       "Ở 5,00% chưa đủ người cho vay, phải nâng lãi lên"
+      ],
+      [
+       "5,00%",
+       "Đúng WI (on the screws)",
+       "Đúng như chợ chờ đợi"
+      ],
+      [
+       "4,98%",
+       "Stop-through 2 điểm",
+       "Nhiều người giành nhau, chịu nhận lãi thấp hơn"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "x": [
+      "**Tail** nghĩa là cái đuôi: kết quả thò dài ra quá mức WI.",
+      "**Stop-through:** \"stop\" là mức lãi dừng lại khi đã đủ tiền, \"through\" là xuyên qua mức WI xuống dưới."
+     ]
+    },
+    {
+     "t": "key",
+     "x": "Lấy high yield trừ WI. Dương là tail, cầu yếu. Âm là stop-through, cầu mạnh."
+    },
+    {
+     "t": "p",
+     "x": "**Nhìn theo giá:** lãi cao là giá thấp. Tail giống như phải giảm giá mới bán hết hàng. Stop-through giống như bán được cao hơn giá dự kiến."
+    },
+    {
+     "t": "p",
+     "x": "**Tốn bao nhiêu?** Bán 39 tỷ với tail 3 điểm, Kho bạc trả thêm khoảng 11,7 triệu đô tiền lãi mỗi năm so với mức WI."
+    },
+    {
+     "t": "p",
+     "x": "**Lớn hay nhỏ?** Không có ngưỡng chính thức. Hãy so với bình quân các phiên cùng kỳ hạn, rồi nhìn thêm phần dealer nhận. Tail lớn kèm dealer nhận nhiều thì dấu hiệu yếu mới rõ."
+    },
+    {
+     "t": "trap",
+     "x": "So high yield với phiên tháng trước để gọi là tail. Tail chỉ so với WI ngay trước giờ chốt của chính phiên đó."
     },
     {
      "t": "h",
