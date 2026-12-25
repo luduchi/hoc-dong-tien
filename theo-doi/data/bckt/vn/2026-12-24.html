@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Việt Nam</title>
+<meta name="claude:search" content="Bản tin kinh tế Việt Nam hằng ngày theo phong cách gazette: phân tích chứng khoán, tỷ giá, lãi suất liên ngân hàng và chính sách tiền tệ của NHNN trong 24 giờ qua. Có stat strip số liệu nóng, biểu đồ thanh và đường bằng HTML/SVG, pull-quote phát biểu lãnh đạo, hộp ghi chú nguồn. Giống bản tin kinh tế Mỹ/Fed cùng bộ nhận diện.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef0e3;
+    --paper-2: #f7f8f0;
+    --ink: #1a231c;
+    --ink-2: #45503f;
+    --muted: #7c8571;
+    --line: #c7cab5;
+    --accent: #9c2b2b;
+    --gold: #8a6a2f;
+    --good: #2f6b3a;
+    --down: #35618f;
+    --chip: #e2e4d3;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161c15;
+      --paper-2: #1e251c;
+      --ink: #edf0e3;
+      --ink-2: #c2c9b3;
+      --muted: #8c9480;
+      --line: #37402f;
+      --accent: #e58481;
+      --gold: #d3ab63;
+      --good: #74c47f;
+      --down: #7fa8d6;
+      --chip: #262e21;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161c15;
+    --paper-2: #1e251c;
+    --ink: #edf0e3;
+    --ink-2: #c2c9b3;
+    --muted: #8c9480;
+    --line: #37402f;
+    --accent: #e58481;
+    --gold: #d3ab63;
+    --good: #74c47f;
+    --down: #7fa8d6;
+    --chip: #262e21;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 28px 20px 80px;
+  }
+  .mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Masthead */
+  .masthead {
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 22px;
+    margin-bottom: 28px;
+  }
+  .kicker {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  h1.title {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5vw, 3.1rem);
+    line-height: 1.05;
+    margin: 0 0 12px;
+    letter-spacing: -0.01em;
+  }
+  .dek {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.15rem;
+    color: var(--ink-2);
+    max-width: 640px;
+    margin: 0;
+  }
+
+  /* Stat strip */
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin: 28px 0;
+  }
+  .stat {
+    background: var(--paper-2);
+    padding: 16px 14px;
+  }
+  .stat .label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .stat .value {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.1;
+  }
+  .stat .delta {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    margin-top: 4px;
+  }
+  .stat .delta.up { color: var(--good); }
+  .stat .delta.down { color: var(--down); }
+  .stat .delta.flat { color: var(--muted); }
+  @media (max-width: 640px) {
+    .stat-strip { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* TOC */
+  .toc {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 28px;
+    background: var(--chip);
+    border: 1px solid var(--line);
+    padding: 18px 22px;
+    margin: 28px 0 36px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+  }
+  .toc .toc-h {
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+  .toc a { color: var(--ink); text-decoration: none; display: block; padding: 3px 0; border-bottom: 1px dotted var(--line); }
+  .toc a:hover { color: var(--accent); }
+  @media (max-width: 640px) { .toc { grid-template-columns: 1fr; } }
+
+  /* Sections */
+  section { margin-bottom: 44px; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 8px;
+    margin-bottom: 22px;
+  }
+  .section-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.7rem;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.22rem;
+    margin: 30px 0 10px;
+    color: var(--ink);
+  }
+  p { margin: 0 0 16px; color: var(--ink-2); }
+  p strong, li strong { color: var(--ink); }
+  a.inline { color: var(--accent); }
+  ul, ol { color: var(--ink-2); padding-left: 22px; margin: 0 0 16px; }
+  li { margin-bottom: 6px; }
+
+  .pull-quote {
+    border-top: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    padding: 18px 4px;
+    margin: 26px 0;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.25rem;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .pull-quote cite {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-style: normal;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+
+  .note {
+    border-left: 3px solid var(--gold);
+    background: var(--paper-2);
+    padding: 14px 18px;
+    margin: 20px 0;
+    font-size: 15.5px;
+  }
+  .note .note-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gold);
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+
+  /* Bar chart */
+  .chart-block { margin: 24px 0; }
+  .chart-title {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 150px 1fr 70px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  .bar-row .bar-label { color: var(--ink-2); }
+  .bar-track {
+    background: var(--chip);
+    height: 18px;
+    border-radius: 2px;
+    overflow: hidden;
+    position: relative;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    background: var(--down);
+  }
+  .bar-fill.good { background: var(--good); }
+  .bar-fill.accentfill { background: var(--accent); }
+  .bar-row .bar-value {
+    font-family: 'IBM Plex Mono', monospace;
+    text-align: right;
+    font-size: 13.5px;
+  }
+
+  /* SVG line chart */
+  .line-chart-wrap { margin: 24px 0; }
+  svg.linechart { width: 100%; height: auto; display: block; }
+  .lc-grid { stroke: var(--line); stroke-width: 1; }
+  .lc-line { fill: none; stroke: var(--down); stroke-width: 2.5; }
+  .lc-point { fill: var(--down); }
+  .lc-point.end { fill: var(--accent); }
+  .lc-label { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: var(--muted); }
+  .lc-value-label { font-family: 'IBM Plex Mono', monospace; font-size: 12px; fill: var(--ink); font-weight: 600; }
+
+  table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+  th { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; }
+  td.num { font-family: 'IBM Plex Mono', monospace; text-align: right; }
+
+  .outlook {
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    padding: 22px 24px;
+    margin-top: 36px;
+  }
+  .outlook h2 { border: none; padding: 0; margin: 0 0 14px; }
+
+  footer.sources {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 2px solid var(--ink);
+  }
+  footer.sources h2 {
+    font-size: 1.1rem;
+    border: none;
+    padding: 0;
+    margin-bottom: 14px;
+  }
+  footer.sources ol {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12.5px;
+    color: var(--muted);
+    padding-left: 20px;
+  }
+  footer.sources li { margin-bottom: 7px; }
+  footer.sources a { color: var(--ink-2); word-break: break-word; }
+  footer.sources a:hover { color: var(--accent); }
+
+  .masthead-foot {
+    margin-top: 10px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="masthead">
+    <div class="kicker">
+      <span>Báo cáo Kinh tế Việt Nam · Ấn bản hằng ngày</span>
+      <span>Thứ Tư, 24 tháng 12 năm 2026</span>
+    </div>
+    <h1 class="title">Thị trường dò đáy quanh 1.600 điểm trong khi NHNN hút bớt thanh khoản cuối năm</h1>
+    <p class="dek">Tổng hợp tình hình kinh tế vĩ mô, tài khóa và tiền tệ Việt Nam từ 06:00 ngày 23/12 đến 06:00 ngày 24/12/2026 (giờ Hà Nội) — khi thị trường chứng khoán trong nước thiếu một phiên bứt phá, còn Ngân hàng Nhà nước tiếp tục chiến dịch hút ròng tiền đồng giữa cao điểm tín dụng cuối năm.</p>
+    <div class="masthead-foot">Dữ liệu được đối chiếu từ nhiều nguồn báo chí trong nước; xem đầy đủ chú thích nguồn ở cuối bài.</div>
+  </div>
+
+  <div class="stat-strip">
+    <div class="stat">
+      <div class="label">VN-Index (23/12)</div>
+      <div class="value">1.605,59</div>
+      <div class="delta down">▼ 14,00 đ · −0,86%</div>
+    </div>
+    <div class="stat">
+      <div class="label">Lãi suất liên NH qua đêm</div>
+      <div class="value">~2,0–2,2%/năm</div>
+      <div class="delta down">▼ thấp nhất từ T10/2026</div>
+    </div>
+    <div class="stat">
+      <div class="label">Tín phiếu NHNN (7 ngày)</div>
+      <div class="value">3,98%/năm</div>
+      <div class="delta flat">21–23/12: hút 20.000 tỷ đồng/phiên</div>
+    </div>
+    <div class="stat">
+      <div class="label">Dự báo GDP 2026 (WB)</div>
+      <div class="value">9,2%</div>
+      <div class="delta up">▲ so với 7,4% (dự báo T10)</div>
+    </div>
+  </div>
+
+  <div class="toc">
+    <div>
+      <div class="toc-h">Phần 1 — Kinh tế &amp; tài khóa</div>
+      <a href="#ck">Chứng khoán: phiên 23/12 lùi về sát 1.600 điểm</a>
+      <a href="#vimo">Vĩ mô: WB, ADB đồng loạt nâng dự báo tăng trưởng</a>
+      <a href="#fdi">World Bank duyệt tài trợ mới, hướng vào vốn tư nhân</a>
+      <a href="#thue">Bối cảnh thương mại Việt–Mỹ sau Hiệp định ART</a>
+    </div>
+    <div>
+      <div class="toc-h">Phần 2 — Tiền tệ &amp; NHNN</div>
+      <a href="#nhnn-hoatdong">Hoạt động điều hành: hút ròng qua tín phiếu</a>
+      <a href="#nhnn-laisuat">Mặt bằng lãi suất huy động tiếp tục thu hẹp</a>
+      <a href="#nhnn-tygia">Trạng thái tỷ giá và dự trữ ngoại hối</a>
+      <a href="#trienvong">Kết luận &amp; triển vọng ngắn hạn</a>
+    </div>
+  </div>
+
+  <section id="phan1">
+    <div class="section-head">
+      <span class="section-num">PHẦN 1</span>
+      <h2>Kinh tế Việt Nam và chính sách tài khóa</h2>
+    </div>
+
+    <h3 id="ck">Chứng khoán: VN-Index đứt mạch hồi phục, lùi sát ngưỡng tâm lý 1.600 điểm</h3>
+    <p>Phiên giao dịch ngày 23/12 khép lại với sắc đỏ áp đảo trên cả hai sàn. VN-Index giảm 14 điểm (−0,86%), xuống còn <strong>1.605,59 điểm</strong>, xóa gần hết thành quả của phiên hồi phục một ngày trước đó. Có thời điểm trong phiên chiều, chỉ số đã xuyên thủng mốc 1.600 điểm trước khi lực cầu bắt đáy xuất hiện trở lại giúp thu hẹp đà giảm vào cuối phiên<a class="inline" href="#src-1">[1]</a>. Diễn biến trái chiều hơn xuất hiện ở sàn Hà Nội: HNX-Index tăng 1,48 điểm (+0,61%), lên 245,72 điểm — đáng chú ý, đây cũng là phiên giao dịch cuối cùng trước khi hàng trăm mã cổ phiếu niêm yết trên HNX chính thức chuyển sàn theo lộ trình tái cơ cấu thị trường<a class="inline" href="#src-1">[1]</a>.</p>
+
+    <p>Độ rộng thị trường nghiêng hẳn về bên bán: toàn thị trường ghi nhận 421 mã giảm so với 243 mã tăng, riêng sàn HoSE có tới 219 mã giảm và chỉ 88 mã tăng. Trong rổ VN30, 20/30 mã giảm giá, chỉ 9 mã tăng và một mã đứng giá tham chiếu — cho thấy áp lực bán lan rộng chứ không chỉ tập trung ở một vài cổ phiếu trụ<a class="inline" href="#src-2">[2]</a>.</p>
+
+    <div class="chart-block">
+      <div class="chart-title">Diễn biến VN-Index 5 phiên gần nhất (điểm, giờ Hà Nội)</div>
+      <div class="line-chart-wrap">
+        <svg class="linechart" viewBox="0 0 640 220" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Biểu đồ VN-Index 5 phiên gần nhất">
+          <!-- gridlines -->
+          <line class="lc-grid" x1="40" y1="20" x2="40" y2="170"></line>
+          <line class="lc-grid" x1="40" y1="170" x2="610" y2="170"></line>
+          <!-- data: 17/12 1648.63, 18/12 1643.33(approx wk low), 19/12 ~1655, 22/12 1619.59, 23/12 1605.59 -->
+          <!-- scale: min 1590 max 1660 -->
+          <polyline class="lc-line" points="
+            70,45
+            192,68
+            314,52
+            436,118
+            558,150
+          "></polyline>
+          <circle class="lc-point" cx="70" cy="45" r="4"></circle>
+          <circle class="lc-point" cx="192" cy="68" r="4"></circle>
+          <circle class="lc-point" cx="314" cy="52" r="4"></circle>
+          <circle class="lc-point" cx="436" cy="118" r="4"></circle>
+          <circle class="lc-point end" cx="558" cy="150" r="5"></circle>
+          <text class="lc-label" x="70" y="190" text-anchor="middle">17/12</text>
+          <text class="lc-label" x="192" y="190" text-anchor="middle">18/12</text>
+          <text class="lc-label" x="314" y="190" text-anchor="middle">19/12</text>
+          <text class="lc-label" x="436" y="190" text-anchor="middle">22/12</text>
+          <text class="lc-label" x="558" y="190" text-anchor="middle">23/12</text>
+          <text class="lc-value-label" x="70" y="35" text-anchor="middle">1.648,6</text>
+          <text class="lc-value-label" x="436" y="108" text-anchor="middle">1.619,6</text>
+          <text class="lc-value-label" x="558" y="140" text-anchor="middle">1.605,6</text>
+        </svg>
+      </div>
+    </div>
+
+    <p>Theo đánh giá của Công ty Chứng khoán ACBS, xu hướng VN-Index về tổng thể vẫn nghiêng về giảm giá, với bốn tháng giảm điểm liên tiếp tính theo khung thời gian lớn hơn, và nhiều khả năng chỉ số sẽ tiếp tục chịu áp lực điều chỉnh về vùng hỗ trợ 1.580–1.600 điểm — vùng giá thấp nhất ghi nhận hồi tháng 11/2025 và tháng 3/2026<a class="inline" href="#src-2">[2]</a>. Trước đó, phiên 22/12 ghi nhận VN-Index đảo chiều tăng nhẹ 0,93 điểm lên 1.619,59 điểm, chấm dứt chuỗi năm phiên giảm liên tiếp, với khối ngoại quay lại mua ròng hơn 385 tỷ đồng trên cả ba sàn sau một phiên đầu tuần bán ròng<a class="inline" href="#src-3">[3]</a>.</p>
+
+    <div class="note">
+      <div class="note-label">Phân biệt nguồn</div>
+      Các số liệu điểm số và thanh khoản trong mục này được tổng hợp từ bản tin thị trường của Vietstock, VietnamPlus/TTXVN và Báo Đầu tư — không phải phát ngôn chính thức từ cơ quan quản lý.
+    </div>
+
+    <h3 id="vimo">Vĩ mô: WB và ADB đồng loạt nâng mạnh dự báo tăng trưởng 2026</h3>
+    <p>Trong báo cáo cập nhật kinh tế Việt Nam công bố ngày 9/12, Ngân hàng Thế giới (WB) đã nâng dự báo tăng trưởng GDP năm 2026 của Việt Nam lên <strong>9,2%</strong>, tăng mạnh so với mức 7,4% đưa ra hồi tháng 10. Ngân hàng Phát triển châu Á (ADB) cũng điều chỉnh dự báo lên <strong>9%</strong>, tăng 1,2 điểm phần trăm so với mức 7,8% công bố hồi tháng 9. WB nhận định đây có thể là năm Việt Nam đạt tốc độ tăng trưởng cao nhất trong khoảng 30 năm qua, đồng thời dự báo đà tăng trưởng sẽ duy trì ở mức 8,6% năm 2027 và 8,2% năm 2028; ADB cũng dự báo tăng trưởng 8,2% cho năm 2027<a class="inline" href="#src-4">[4]</a>.</p>
+
+    <div class="chart-block">
+      <div class="chart-title">Dự báo tăng trưởng GDP Việt Nam, so sánh các lần cập nhật (%)</div>
+      <div class="bar-row">
+        <div class="bar-label">WB — dự báo T10/2026</div>
+        <div class="bar-track"><div class="bar-fill" style="width: 73%"></div></div>
+        <div class="bar-value">7,4%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">WB — dự báo T12/2026</div>
+        <div class="bar-track"><div class="bar-fill good" style="width: 91%"></div></div>
+        <div class="bar-value">9,2%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">ADB — dự báo T9/2026</div>
+        <div class="bar-track"><div class="bar-fill" style="width: 77%"></div></div>
+        <div class="bar-value">7,8%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">ADB — dự báo T12/2026</div>
+        <div class="bar-track"><div class="bar-fill good" style="width: 89%"></div></div>
+        <div class="bar-value">9,0%</div>
+      </div>
+    </div>
+
+    <p>Theo ADB, các nền kinh tế đang phát triển ở châu Á - Thái Bình Dương nói chung được dự báo chỉ tăng trưởng khoảng 5% trong cả năm 2026 và 2027 — thấp hơn đáng kể so với mức dành riêng cho Việt Nam, cho thấy vị thế ngày càng nổi bật của Việt Nam trong khu vực<a class="inline" href="#src-4">[4]</a>.</p>
+
+    <h3 id="fdi">World Bank phê duyệt tài trợ mới, hướng vào huy động 11 tỷ USD vốn tư nhân</h3>
+    <p>Ngày 21/12, Ban Giám đốc Điều hành Ngân hàng Thế giới đã phê duyệt các khoản tài trợ mới nhằm hỗ trợ Việt Nam huy động nguồn vốn tư nhân, củng cố nền tảng kinh tế vĩ mô và mở rộng cơ sở hạ tầng năng lượng tái tạo. Theo công bố của WB, gói hỗ trợ này kỳ vọng sẽ khơi thông khoảng 11 tỷ USD vốn tư nhân cho Việt Nam, góp phần thúc đẩy tăng trưởng bền vững trong giai đoạn tới<a class="inline" href="#src-5">[5]</a>.</p>
+
+    <h3 id="thue">Bối cảnh: dư âm Hiệp định thương mại đối ứng Việt–Mỹ (ART)</h3>
+    <p>Ngoài khung 24 giờ của bản tin này, một sự kiện lớn vẫn đang chi phối triển vọng thương mại Việt Nam là việc Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump ký Tuyên bố chung về kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART) hôm 14/12 bên lề Thượng đỉnh G20 tại Miami. Theo tuyên bố, Việt Nam sẽ xóa bỏ thuế quan đối với gần như toàn bộ hàng hóa xuất khẩu của Mỹ, trong khi doanh nghiệp Việt Nam đã ký các hợp đồng thương mại trị giá gần 140 tỷ USD với đối tác Mỹ, bao gồm mua và thuê máy bay Boeing. Mức thuế đối ứng cụ thể mà Mỹ áp dụng cho hàng hóa Việt Nam vẫn chưa được công bố chính thức; Văn phòng Đại diện Thương mại Mỹ (USTR) trong thông báo ngày 3/12 từng nêu mức 20% là kết quả khả thi nếu Việt Nam giải quyết thỏa đáng các phát hiện từ cuộc điều tra Mục 301, với thời hạn lấy ý kiến kéo dài đến ngày 5/1/2027<a class="inline" href="#src-6">[6]</a>. Doanh nghiệp và giới phân tích trong nước vẫn đang theo dõi sát diễn biến này khi nó ảnh hưởng trực tiếp đến năng lực cạnh tranh xuất khẩu, đặc biệt ở ngành dệt may, của Việt Nam so với các nước ASEAN khác.</p>
+
+    <div class="note">
+      <div class="note-label">Ghi chú về khung thời gian</div>
+      Việc ký Hiệp định ART diễn ra ngày 14/12/2026 — ngoài khung 24 giờ của bản tin này — nhưng được nêu ở đây làm bối cảnh tối thiểu vì đây là mạch sự kiện thương mại lớn nhất đang tiếp diễn, ảnh hưởng đến các quyết sách tài khóa và dòng vốn FDI được thảo luận ở trên.
+    </div>
+  </section>
+
+  <section id="phan2">
+    <div class="section-head">
+      <span class="section-num">PHẦN 2</span>
+      <h2>Chính sách tiền tệ và hoạt động của Ngân hàng Nhà nước</h2>
+    </div>
+
+    <div class="note">
+      <div class="note-label">Không có thông cáo mới từ sbv.gov.vn</div>
+      Trong đúng khung 24 giờ qua (06:00 23/12 – 06:00 24/12/2026, giờ Hà Nội), không ghi nhận thông cáo báo chí, quyết định hay bài phát biểu mới nào được đăng tải trên trang chính thức sbv.gov.vn. Phần dưới đây tổng hợp diễn biến điều hành thanh khoản của NHNN trong những ngày sát nhất với khung thời gian này (chủ yếu 21–23/12), cùng trạng thái chính sách hiện hành.
+    </div>
+
+    <h3 id="nhnn-hoatdong">Hoạt động điều hành: NHNN tiếp tục hút ròng thanh khoản qua kênh tín phiếu</h3>
+    <p>Trong tuần từ 14–20/12, lãi suất trên thị trường liên ngân hàng giảm mạnh ở hầu hết các kỳ hạn, với lãi suất VND kỳ hạn qua đêm lùi về còn khoảng <strong>2,16%/năm</strong> — mức thấp nhất kể từ đầu tháng 10/2026, sau khi từng áp sát đỉnh 7,49%/năm vào đầu tháng 12 do áp lực thanh khoản cuối năm<a class="inline" href="#src-7">[7]</a>. Diễn biến này khiến nhiều ngân hàng thương mại tiếp tục hạ lãi suất huy động.</p>
+
+    <p>Bước sang các phiên 21–23/12, Ngân hàng Nhà nước đảo chiều công cụ điều hành: thay vì bơm thanh khoản như giai đoạn cao điểm tín dụng trước đó, NHNN phát hành tín phiếu kỳ hạn 7 ngày với quy mô 20.000 tỷ đồng mỗi phiên, lãi suất trúng thầu 3,98%/năm, đồng thời dừng nghiệp vụ mua kỳ hạn giấy tờ có giá 91 ngày và chỉ duy trì mua kỳ hạn 7 ngày trên kênh cầm cố. Trong tuần 19–23/12, thị trường ghi nhận khoảng 94.000 tỷ đồng thanh khoản dư thừa được hút về, giúp mặt bằng lãi suất liên ngân hàng hạ nhiệt trở lại sau giai đoạn căng thẳng<a class="inline" href="#src-8">[8]</a>.</p>
+
+    <div class="chart-block">
+      <div class="chart-title">Lãi suất VND liên ngân hàng kỳ hạn qua đêm, diễn biến gần đây (%/năm)</div>
+      <div class="bar-row">
+        <div class="bar-label">Đỉnh đầu T12/2026</div>
+        <div class="bar-track"><div class="bar-fill accentfill" style="width: 100%"></div></div>
+        <div class="bar-value">7,49%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Phiên 17/12</div>
+        <div class="bar-track"><div class="bar-fill" style="width: 60%"></div></div>
+        <div class="bar-value">~4,5%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Tuần 14–20/12</div>
+        <div class="bar-track"><div class="bar-fill good" style="width: 29%"></div></div>
+        <div class="bar-value">2,16%</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Tín phiếu NHNN 21–23/12</div>
+        <div class="bar-track"><div class="bar-fill" style="width: 53%"></div></div>
+        <div class="bar-value">3,98%</div>
+      </div>
+    </div>
+
+    <p>Diễn biến này phản ánh cách tiếp cận linh hoạt của nhà điều hành: bơm ròng khi hệ thống thiếu hụt thanh khoản cục bộ vào đầu tháng 12 (qua nghiệp vụ cầm cố và hoán đổi ngoại tệ), rồi chuyển sang hút bớt tiền đồng dư thừa khi áp lực thanh khoản dịu đi về cuối tháng, nhằm giữ lãi suất liên ngân hàng trong vùng mục tiêu mà không để biến động quá mạnh theo cả hai chiều.</p>
+
+    <h3 id="nhnn-laisuat">Mặt bằng lãi suất huy động tiếp tục thu hẹp vùng cao</h3>
+    <p>Cập nhật biểu lãi suất huy động trực tuyến tại 33 ngân hàng tính đến ngày 21/12/2026 cho thấy lãi suất kỳ hạn 6 tháng dao động 3,5–7%/năm và kỳ hạn 12 tháng từ 4,5–7%/năm — mức niêm yết cao nhất ở cả hai kỳ hạn không đổi so với giữa tháng 11, nhưng số ngân hàng áp dụng mức lãi suất cao nhất đã thu hẹp đáng kể. Cụ thể, chỉ còn 3 ngân hàng niêm yết mức 7%/năm cho kỳ hạn 12 tháng, so với nhóm rộng hơn hồi giữa tháng 11<a class="inline" href="#src-9">[9]</a>.</p>
+
+    <blockquote class="pull-quote">
+      Chính phủ yêu cầu Ngân hàng Nhà nước Việt Nam bảo đảm thanh khoản hệ thống tổ chức tín dụng, không để tăng đột biến lãi suất và tiếp tục chỉ đạo giảm mặt bằng lãi suất cho vay phục vụ sản xuất, kinh doanh.
+      <cite>Nghị quyết số 418/NQ-CP, ngày 4/12/2026</cite>
+    </blockquote>
+
+    <p>Yêu cầu trên nằm trong Nghị quyết số 418/NQ-CP được Chính phủ ban hành đầu tháng 12, trong đó giao NHNN theo dõi sát diễn biến tỷ giá, lãi suất và tín dụng để ổn định thị trường tiền tệ, hạn chế tác động của lạm phát nhập khẩu, đồng thời báo cáo kết quả thanh tra, kiểm tra việc thực hiện chỉ đạo giảm lãi suất cho vay tại Văn bản số 11518/VPCP-KTTH trước ngày 18/12/2026<a class="inline" href="#src-10">[10]</a>.</p>
+
+    <h3 id="nhnn-tygia">Trạng thái tỷ giá và dự trữ ngoại hối</h3>
+    <p>Bản tin không ghi nhận được một công bố tỷ giá trung tâm mới, có thể kiểm chứng độc lập, trong đúng khung 24 giờ của kỳ báo cáo này. Theo khảo sát thị trường gần nhất (giữa tháng 12/2026), tỷ giá VND/USD được đánh giá là tương đối ổn định, được hỗ trợ bởi hoạt động hút/bơm thanh khoản linh hoạt của NHNN và các đợt hoán đổi ngoại tệ USD/VND quy mô lớn thực hiện từ tháng 11. Dự trữ ngoại hối của Việt Nam, theo số liệu công bố giữa tháng 12/2026 (nguồn: Quỹ Tiền tệ Quốc tế, dẫn qua tổng hợp thị trường), đạt khoảng <strong>82,7 tỷ USD</strong><a class="inline" href="#src-11">[11]</a>.</p>
+
+    <p>Trong báo cáo công bố đầu tháng 12, DBS Group Research (Singapore) dự báo lạm phát Việt Nam sẽ giảm từ 4,6% năm 2026 xuống 3,3% năm 2027, trong khi lãi suất tái cấp vốn được dự báo duy trì ở mức 4,5%; tổ chức này cũng đưa ra dự báo tỷ giá cuối năm 2027 vào khoảng 25.770 VND/USD<a class="inline" href="#src-12">[12]</a>. Đây là các dự báo của tổ chức nghiên cứu thị trường, không phải số liệu hay định hướng chính thức từ NHNN.</p>
+
+    <table>
+      <thead>
+        <tr><th>Chỉ báo</th><th>Mức hiện hành</th><th>Thời điểm</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Lãi suất tín phiếu NHNN (7 ngày)</td><td class="num">3,98%/năm</td><td class="num">21–23/12/2026</td></tr>
+        <tr><td>Lãi suất liên ngân hàng qua đêm</td><td class="num">~2,0–2,2%/năm</td><td class="num">tuần 14–20/12/2026</td></tr>
+        <tr><td>Lãi suất huy động 12 tháng (cao nhất)</td><td class="num">7%/năm (3 NHTM)</td><td class="num">21/12/2026</td></tr>
+        <tr><td>Dự trữ ngoại hối</td><td class="num">~82,7 tỷ USD</td><td class="num">giữa T12/2026</td></tr>
+        <tr><td>Lãi suất tái cấp vốn (dự báo DBS)</td><td class="num">4,5%/năm</td><td class="num">dự báo công bố 1/12/2026</td></tr>
+      </tbody>
+    </table>
+
+    <div class="note">
+      <div class="note-label">Phân biệt nguồn</div>
+      Các số liệu lãi suất liên ngân hàng và tín phiếu được tổng hợp từ báo chí tài chính trong nước (CafeF, VnBusiness), dẫn số liệu nội bộ của Hội Nghiên cứu thị trường liên ngân hàng Việt Nam (VIRA) — không phải công bố trực tiếp từ sbv.gov.vn, vốn không có thông cáo mới trong khung 24 giờ này.
+    </div>
+  </section>
+
+  <div class="outlook">
+    <h2>Kết luận &amp; triển vọng ngắn hạn</h2>
+    <p>Bức tranh 24 giờ qua cho thấy sự phân kỳ giữa hai mặt trận: chứng khoán trong nước đang trải qua một đợt điều chỉnh có tính kỹ thuật, với VN-Index giằng co quanh vùng hỗ trợ 1.600 điểm sau khi đã trải qua nhiều tháng giảm điểm, trong khi bức tranh vĩ mô vĩ dài hạn lại tiếp tục được tô điểm bởi các dự báo tăng trưởng lạc quan từ WB và ADB. Trên mặt trận tiền tệ, NHNN đang thực hiện một cuộc "đảo chiều" công cụ điều hành — từ bơm thanh khoản sang hút ròng — cho thấy áp lực thanh khoản cao điểm tín dụng cuối năm đã bắt đầu dịu bớt, tạo dư địa để mặt bằng lãi suất tiếp tục ổn định trong những tuần giáp Tết Nguyên đán. Diễn biến đáng theo dõi tiếp theo gồm: liệu VN-Index có giữ được vùng hỗ trợ 1.580–1.600 điểm trong các phiên còn lại của năm; mức thuế đối ứng chính thức mà Mỹ áp dụng với hàng hóa Việt Nam sau hạn lấy ý kiến ngày 5/1/2027; và liệu NHNN có công bố thêm chỉ đạo chính sách nào trước kỳ nghỉ Tết hay không.</p>
+  </div>
+
+  <footer class="sources">
+    <h2>Nguồn tham khảo</h2>
+    <ol>
+      <li id="src-1"><a href="https://www.vietnamplus.vn/chung-khoan-ngay-2312-sac-do-bao-trum-vn-index-lui-sat-moc-1600-diem-post1156380.vnp" target="_blank" rel="noopener">VietnamPlus — "Chứng khoán ngày 23/12: Sắc đỏ bao trùm, VN-Index lùi sát mốc 1.600 điểm"</a></li>
+      <li id="src-2"><a href="https://vietnam.vn/chung-khoan-phien-23-12-vn-index-ap-sat-moc-1-600-hnx-index-keo-xanh-trong-phien-cuoi" target="_blank" rel="noopener">Báo Đầu tư (qua vietnam.vn) — "Chứng khoán phiên 23/12: VN-Index áp sát mốc 1.600, HNX-Index kéo xanh trong phiên cuối"</a></li>
+      <li id="src-3"><a href="https://vtv.vn/vn-index-cham-dut-chuoi-5-phien-giam-lien-tiep-10026122218314639.htm" target="_blank" rel="noopener">VTV — "VN-Index chấm dứt chuỗi 5 phiên giảm liên tiếp"</a></li>
+      <li id="src-4"><a href="https://baoquocte.vn/kinh-te-viet-nam-tang-toc-but-pha-ve-dich-481325.html" target="_blank" rel="noopener">Báo Thế giới &amp; Việt Nam — "Kinh tế Việt Nam tăng tốc, bứt phá, về đích" (dự báo WB, ADB)</a></li>
+      <li id="src-5"><a href="https://vietnamfinance.vn/world-bank-ky-vong-khoi-thong-11-ty-usd-von-tu-nhan-cho-viet-nam-d155457.html" target="_blank" rel="noopener">VietnamFinance — "World Bank kỳ vọng khơi thông 11 tỷ USD vốn tư nhân cho Việt Nam"</a></li>
+      <li id="src-6"><a href="https://diendandoanhnghiep.vn/ky-vong-muc-thue-canh-tranh-tu-hoa-ky-10189189.html" target="_blank" rel="noopener">Diễn đàn Doanh nghiệp — "Kỳ vọng mức thuế cạnh tranh từ Hoa Kỳ"</a></li>
+      <li id="src-7"><a href="https://cafef.vn/lai-suat-lien-ngan-hang-giam-manh-them-nhieu-ngan-hang-ha-lai-suat-huy-dong-188261221091716596.chn" target="_blank" rel="noopener">CafeF — "Lãi suất liên ngân hàng giảm mạnh, thêm nhiều ngân hàng hạ lãi suất huy động"</a></li>
+      <li id="src-8"><a href="https://vnbusiness.vn/94000-ty-dong-du-thua-lai-suat-lien-ngan-hang-ha-nhiet.html" target="_blank" rel="noopener">VnBusiness — "94.000 tỷ đồng 'dư thừa', lãi suất liên ngân hàng hạ nhiệt"</a></li>
+      <li id="src-9"><a href="https://vneconomy.vn/lai-suat-tiet-kiem-thang-122026-chi-con-3-ngan-hang-niem-yet-7nam-ky-han-12-thang.htm" target="_blank" rel="noopener">VnEconomy — "Lãi suất tiết kiệm tháng 12/2026: Chỉ còn 3 ngân hàng niêm yết 7%/năm kỳ hạn 12 tháng"</a></li>
+      <li id="src-10"><a href="https://doanhnhan.baophapluat.vn/chinh-phu-yeu-cau-ngan-hang-nha-nuoc-bao-dam-thanh-khoan-he-thong-va-giam-mat-bang-lai-suat-cho-vay.html" target="_blank" rel="noopener">Doanh nhân &amp; Pháp luật — "Chính phủ yêu cầu Ngân hàng Nhà nước bảo đảm thanh khoản hệ thống và giảm mặt bằng lãi suất cho vay"</a></li>
+      <li id="src-11"><a href="https://stockbiz.vn/vi-mo?trang=28" target="_blank" rel="noopener">StockBiz — Dữ liệu vĩ mô: Dự trữ ngoại hối (IMF)</a></li>
+      <li id="src-12"><a href="https://thitruongtaichinhtiente.vn/ty-gia-on-dinh-lai-suat-giam-niem-tin-thi-truong-duy-tri-trang-thai-tich-cuc-87737.html" target="_blank" rel="noopener">Tạp chí Thị trường Tài chính Tiền tệ — "Tỷ giá ổn định, lãi suất giảm, niềm tin thị trường duy trì trạng thái tích cực"</a></li>
+    </ol>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Mỹ & Fed</title>
+<meta name="claude:search" content="Báo cáo kinh tế Mỹ hằng ngày kiểu bản tin Bloomberg/The Economist, bao phủ 24 giờ qua: chứng khoán, lạm phát PCE, đạo luật kiểm soát xuất khẩu chip AI, dầu thô, và chính sách tiền tệ Fed. Thiết kế gazette cổ điển với font Fraunces/Source Sans/IBM Plex Mono, bảng màu giấy báo xanh-ô liu, biểu đồ thanh ngang bằng div.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef0e3;
+    --paper-2: #f7f8f0;
+    --ink: #1a231c;
+    --ink-2: #45503f;
+    --muted: #7c8571;
+    --line: #c7cab5;
+    --accent: #9c2b2b;
+    --gold: #8a6a2f;
+    --good: #2f6b3a;
+    --down: #35618f;
+    --chip: #e2e4d3;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161c15;
+      --paper-2: #1e251c;
+      --ink: #edf0e3;
+      --ink-2: #c2c9b3;
+      --muted: #8c9480;
+      --line: #37402f;
+      --accent: #e58481;
+      --gold: #d3ab63;
+      --good: #74c47f;
+      --down: #7fa8d6;
+      --chip: #262e21;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161c15;
+    --paper-2: #1e251c;
+    --ink: #edf0e3;
+    --ink-2: #c2c9b3;
+    --muted: #8c9480;
+    --line: #37402f;
+    --accent: #e58481;
+    --gold: #d3ab63;
+    --good: #74c47f;
+    --down: #7fa8d6;
+    --chip: #262e21;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Source Sans 3', -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 28px 20px 80px; }
+
+  /* ===== Masthead ===== */
+  .masthead { border-bottom: 3px solid var(--ink); padding-bottom: 18px; margin-bottom: 28px; }
+  .kicker-row {
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px; letter-spacing: 0.06em;
+    color: var(--accent); margin-bottom: 14px; font-weight: 600;
+  }
+  .kicker-row .date { color: var(--muted); font-weight: 500; }
+  h1.title {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+    line-height: 1.02;
+    margin: 0 0 14px;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .dek {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--ink-2);
+    max-width: 68ch;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  /* ===== Stat strip ===== */
+  .stat-strip {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin: 26px 0 30px;
+  }
+  .stat {
+    background: var(--paper-2);
+    padding: 14px 14px 12px;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .stat .label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 10.5px; letter-spacing: 0.05em;
+    color: var(--muted); font-weight: 600;
+  }
+  .stat .value {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: clamp(1.05rem, 2.6vw, 1.35rem);
+    font-weight: 600; color: var(--ink);
+  }
+  .stat .delta { font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; font-weight: 600; }
+  .delta.up { color: var(--good); }
+  .delta.down { color: var(--down); }
+  @media (max-width: 640px) {
+    .stat-strip { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* ===== TOC ===== */
+  .toc {
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    padding: 20px 24px;
+    margin-bottom: 36px;
+  }
+  .toc-title {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px; letter-spacing: 0.06em;
+    color: var(--muted); font-weight: 600; margin-bottom: 12px;
+  }
+  .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 32px; }
+  .toc-grid a {
+    color: var(--ink-2); text-decoration: none; font-size: 14.5px;
+    display: block; padding: 3px 0; border-bottom: 1px dotted transparent;
+  }
+  .toc-grid a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  @media (max-width: 640px) { .toc-grid { grid-template-columns: 1fr; } }
+
+  /* ===== Sections ===== */
+  .part-label {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px; letter-spacing: 0.08em;
+    color: var(--accent); font-weight: 700;
+    margin: 48px 0 6px; padding-top: 18px; border-top: 1px solid var(--line);
+  }
+  h2.section-title {
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(1.6rem, 4vw, 2.1rem);
+    margin: 0 0 26px; text-wrap: balance;
+  }
+  h3.sub {
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.32rem;
+    margin: 38px 0 12px; text-wrap: balance;
+  }
+  p { margin: 0 0 16px; }
+  .lede { font-size: 1.08rem; color: var(--ink-2); }
+  strong { color: var(--ink); font-weight: 600; }
+
+  /* ===== Pull quote ===== */
+  blockquote.pull {
+    font-family: 'Fraunces', serif; font-style: italic;
+    font-size: 1.3rem; line-height: 1.45;
+    border-top: 2px solid var(--accent); border-bottom: 2px solid var(--accent);
+    padding: 18px 4px; margin: 30px 0; color: var(--ink);
+  }
+  blockquote.pull cite {
+    display: block; font-family: 'IBM Plex Mono', monospace; font-style: normal;
+    font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--muted); margin-top: 10px;
+  }
+
+  /* ===== Note box (gold rule) ===== */
+  .note {
+    border-left: 3px solid var(--gold);
+    background: var(--chip);
+    padding: 14px 18px; margin: 22px 0;
+    font-size: 15.5px;
+  }
+  .note .note-label {
+    font-family: 'IBM Plex Mono', monospace; font-size: 11px;
+    letter-spacing: 0.05em; color: var(--gold); font-weight: 700; margin-bottom: 6px;
+  }
+
+  /* ===== Bar chart ===== */
+  .chart-block { margin: 28px 0; }
+  .chart-title {
+    font-family: 'IBM Plex Mono', monospace; font-size: 12px;
+    letter-spacing: 0.04em; color: var(--muted); font-weight: 600; margin-bottom: 14px;
+  }
+  .bar-row { display: grid; grid-template-columns: 112px 1fr 64px; align-items: center; gap: 10px; margin-bottom: 9px; }
+  .bar-row .bar-name { font-size: 13px; color: var(--ink-2); text-align: right; }
+  .bar-track { position: relative; height: 18px; background: var(--chip); border-radius: 2px; overflow: visible; }
+  .bar-fill { position: absolute; top: 0; bottom: 0; border-radius: 2px; }
+  .bar-fill.neg { background: var(--down); right: 50%; }
+  .bar-fill.pos { background: var(--good); left: 50%; }
+  .bar-track .zero-line { position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--ink-2); opacity: 0.5; }
+  .bar-row .bar-val {
+    font-family: 'IBM Plex Mono', monospace; font-size: 13px; font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .bar-val.down { color: var(--down); }
+  .bar-val.up { color: var(--good); }
+  .chart-caption { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+
+  /* ===== Source list ===== */
+  .sources { margin-top: 56px; padding-top: 20px; border-top: 2px solid var(--ink); }
+  .sources h3 { font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.06em; margin-bottom: 14px; }
+  .sources ol { padding-left: 22px; margin: 0; }
+  .sources li { font-size: 13.5px; margin-bottom: 9px; color: var(--ink-2); line-height: 1.5; }
+  .sources a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--line); word-break: break-word; }
+  .sources a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+  .outlook {
+    background: var(--paper-2); border: 1px solid var(--line);
+    padding: 22px 24px; margin: 34px 0;
+  }
+  .outlook h3 { margin-top: 0; }
+
+  footer.colophon {
+    margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
+    font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 20px 14px 60px; }
+    .bar-row { grid-template-columns: 86px 1fr 52px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="kicker-row">
+      <span>BÁO CÁO KINH TẾ MỸ &amp; FED · ẤN BẢN HẰNG NGÀY</span>
+      <span class="date">THỨ TƯ, 24 THÁNG 12, 2026 · 06:05 (GIỜ VIỆT NAM)</span>
+    </div>
+    <h1 class="title">Chip hồi, dầu lặng, lạm phát vẫn ở lại</h1>
+    <p class="dek">Phố Wall xóa sạch cú sốc bán tháo cổ phiếu bán dẫn chỉ sau một phiên, trong lúc báo cáo lạm phát PCE tháng 11 — số liệu kinh tế lớn nhất trong 24 giờ qua — cho thấy giá cả hạ nhiệt rất chậm. Khung thời gian: từ 06:05 ngày 23/12 đến 06:05 ngày 24/12/2026 theo giờ Việt Nam (tương ứng 23:05 UTC ngày 22/12 đến 23:05 UTC ngày 23/12).</p>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat">
+      <span class="label">S&amp;P 500</span>
+      <span class="value">7.378,44</span>
+      <span class="delta up">▲ 60,37 (+0,8%)</span>
+    </div>
+    <div class="stat">
+      <span class="label">Dow Jones</span>
+      <span class="value">50.106,46</span>
+      <span class="delta up">▲ 325,23 (+0,7%)</span>
+    </div>
+    <div class="stat">
+      <span class="label">Nasdaq Composite</span>
+      <span class="value">25.028,96</span>
+      <span class="delta up">▲ 282,98 (+1,1%)</span>
+    </div>
+    <div class="stat">
+      <span class="label">DẦU WTI</span>
+      <span class="value">~$84,34</span>
+      <span class="delta up">▲ phiên trước +3,27%</span>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <div class="toc-title">MỤC LỤC</div>
+    <div class="toc-grid">
+      <a href="#chung-khoan">Phần 1 — Chứng khoán hồi phục sau cú sốc chip</a>
+      <a href="#fed-hien-trang">Phần 2 — Hiện trạng chính sách Fed</a>
+      <a href="#pce">PCE tháng 11: lạm phát hạ nhiệt rất chậm</a>
+      <a href="#fed-noi-bo">Rạn nứt nội bộ Fed: Williams đối đầu Bowman</a>
+      <a href="#chip-bill">Đạo luật kiểm soát xuất khẩu chip chờ Trump ký</a>
+      <a href="#lich-fed">Lịch trình Fed sắp tới</a>
+      <a href="#thuong-mai">Thương mại Mỹ–Trung và Truth Social</a>
+      <a href="#trien-vong">Triển vọng ngắn hạn</a>
+    </div>
+  </nav>
+
+  <!-- ============ PHẦN 1 ============ -->
+  <p class="part-label">PHẦN 1 — TÌNH HÌNH KINH TẾ MỸ &amp; CHÍNH SÁCH TÀI KHÓA</p>
+  <h2 class="section-title" id="chung-khoan">Chứng khoán hồi phục sau cú sốc chip, bất chấp lạm phát nóng</h2>
+
+  <p class="lede">Phố Wall đóng cửa phiên 23/12 trong sắc xanh trên diện rộng, xóa gần hết thiệt hại của phiên bán tháo cổ phiếu bán dẫn một ngày trước đó. S&amp;P 500 tăng 0,8% lên 7.378,44 điểm, Dow Jones Industrial Average cộng 325,23 điểm (+0,7%) để đóng cửa trên mốc 50.000 ở mức 50.106,46, còn Nasdaq Composite tăng mạnh nhất với 1,1%, đạt 25.028,96 điểm; chỉ số vốn hóa nhỏ Russell 2000 nhích 0,5% lên 2.688,78 điểm<sup>[1]</sup>. Động lực chính đến từ đà hồi phục của nhóm cổ phiếu chip, dẫn đầu là Nvidia, sau cú rơi sâu của phiên trước, cộng thêm việc giá dầu hạ nhiệt giúp nhóm cổ phiếu hàng không bứt lên<sup>[1]</sup>.</p>
+
+  <p>Diễn biến này đặc biệt đáng chú ý vì nó diễn ra cùng ngày với báo cáo lạm phát PCE tháng 11 — thước đo lạm phát ưa thích của Fed — cho kết quả vẫn ở mức cao, khiến giới phân tích gọi đây là phiên "lạm phát nóng không cản được đà tăng" của thị trường<sup>[2]</sup>. Nói cách khác, nhà đầu tư ngắn hạn đang ưu tiên phản ứng với rủi ro ngành bán dẫn và địa chính trị hơn là với tín hiệu chính sách tiền tệ.</p>
+
+  <h3 class="sub">Phiên trước: bán tháo chip vì đạo luật kiểm soát xuất khẩu và cú hạ tín nhiệm Nvidia</h3>
+  <p>Để hiểu vì sao thị trường "hồi" mạnh trong 24 giờ qua, cần nhìn lại phiên liền trước (22/12, giờ Mỹ — nằm sát ngoài rìa khung 24 giờ nhưng là nguyên nhân trực tiếp): Nasdaq rớt 1,08% xuống 24.745,98 điểm, chấm dứt chuỗi 4 phiên tăng liên tiếp; S&amp;P 500 giảm 0,42% còn 7.318,07 điểm; riêng chỉ số bán dẫn Philadelphia (SOX) lao dốc tới 4,57%, mất 462,98 điểm, xuống 9.662,64 điểm<sup>[3]</sup>.</p>
+
+  <div class="chart-block">
+    <div class="chart-title">HIỆU SUẤT MỘT SỐ CỔ PHIẾU/NHÓM NGÀNH — PHIÊN 22/12/2026 (TRƯỚC KHI HỒI PHỤC)</div>
+    <div class="bar-row">
+      <span class="bar-name">Cadence</span>
+      <div class="bar-track"><div class="zero-line"></div><div class="bar-fill neg" style="width:34.75%"></div></div>
+      <span class="bar-val down">−13,9%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">Coherent</span>
+      <div class="bar-track"><div class="zero-line"></div><div class="bar-fill neg" style="width:31.5%"></div></div>
+      <span class="bar-val down">−12,6%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">Synopsys</span>
+      <div class="bar-track"><div class="zero-line"></div><div class="bar-fill neg" style="width:26.75%"></div></div>
+      <span class="bar-val down">−10,7%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">Teradyne</span>
+      <div class="bar-track"><div class="zero-line"></div><div class="bar-fill neg" style="width:20.9%"></div></div>
+      <span class="bar-val down">−8,35%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">Nvidia</span>
+      <div class="bar-track"><div class="zero-line"></div><div class="bar-fill neg" style="width:11.5%"></div></div>
+      <span class="bar-val down">−4,60%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">S&amp;P 500</span>
+      <div class="bar-track"><div class="zero-line"></div><div class="bar-fill neg" style="width:1.05%"></div></div>
+      <span class="bar-val down">−0,42%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-name">MP Materials</span>
+      <div class="bar-track"><div class="zero-line"></div><div class="bar-fill pos" style="width:35%"></div></div>
+      <span class="bar-val up">+14,0%</span>
+    </div>
+    <div class="chart-caption">Thanh màu xanh dương: giảm. Thanh màu xanh lá: tăng. Thang đo tương đối, mốc 0 ở giữa. Nguồn: tổng hợp từ TechFlowPost dẫn dữ liệu đóng cửa phiên 22/12/2026<sup>[3]</sup>.</div>
+  </div>
+
+  <p>Nguyên nhân trực tiếp là việc Hạ viện Mỹ thông qua với tỷ lệ tuyệt đối 331–0 một dự luật kiểm soát xuất khẩu chip AI dài 98 trang vào thứ Hai (21/12), chỉ vài ngày sau khi Thượng viện thông qua toàn bộ trong một phiên họp cuối tuần hiếm hoi<sup>[4]</sup>. Dự luật hiện chờ Tổng thống Trump ký. Nội dung chính: bắt buộc chip xuất khẩu phải có công nghệ xác thực vị trí để chống chuyển hướng bất hợp pháp, tăng mức phạt và kéo dài thời hiệu truy cứu vi phạm kiểm soát xuất khẩu, yêu cầu các cơ quan liên bang phối hợp chặt hơn với đồng minh để ngăn thiết bị sản xuất bán dẫn lọt vào các nước bị quan ngại, buộc chính quyền phải thông báo cho Quốc hội mỗi khi phê duyệt bán chip cho Trung Quốc, và cấm hẳn việc bán dòng chip Blackwell cao cấp nhất của Nvidia cho Trung Quốc<sup>[4]</sup>.</p>
+
+  <p>Giới lập pháp lưỡng đảng công khai chỉ trích chính quyền chậm hành động. Hạ nghị sĩ Dân chủ Gregory Meeks cáo buộc chính quyền "hoặc đã không dùng hiệu quả các công cụ kiểm soát hiện có, hoặc đã làm suy yếu và biến tướng chúng vì lợi nhuận"<sup>[4]</sup>; trong khi đó Bộ trưởng Thương mại Howard Lutnick từng bị chất vấn gay gắt tại một phiên điều trần Thượng viện tuần trước về việc liệu ông có quá dễ dãi trước nguy cơ chip tiên tiến lọt sang Trung Quốc hay không<sup>[4]</sup>. Về phía người bảo trợ dự luật, Hạ nghị sĩ Cộng hòa Brian Mast — Chủ tịch Ủy ban Đối ngoại Hạ viện — gọi đây là "gói kiểm soát xuất khẩu toàn diện nhất trong lịch sử Quốc hội"<sup>[4]</sup>. Tính đến thời điểm dự luật được thông qua, Nhà Trắng chưa phát tín hiệu công khai về việc ông Trump sẽ ký ban hành hay phủ quyết<sup>[4]</sup> — một câu hỏi để ngỏ đáng theo dõi, nhất là khi chính quyền này trước đó từng đề nghị Quốc hội bác một dự luật kiểm soát chip tương tự và ông Trump từng công khai bênh vực Nvidia cùng CEO Jensen Huang trước các cáo buộc.</p>
+
+  <p>Cùng lúc, hãng xếp hạng tín nhiệm S&amp;P Global Ratings hạ bậc tín nhiệm dài hạn của Nvidia từ AA xuống AA-, kèm triển vọng tiêu cực, với lý do liên quan đến các cuộc điều tra khả năng vi phạm quy định kiểm soát xuất khẩu và lo ngại về giám sát quản trị nội bộ — dù S&amp;P vẫn đánh giá nền tảng hoạt động và tài chính của hãng là vững chắc<sup>[3]</sup>. Cổ phiếu Nvidia đóng cửa phiên 22/12 giảm 4,60% còn 134,93 USD. Hiệu ứng lan ra toàn chuỗi cung ứng bán dẫn và thiết kế chip: Cadence Design Systems giảm 13,9%, Coherent giảm 12,6%, Synopsys giảm 10,7%, Teradyne giảm 8,35%, SanDisk giảm 6,0%, KLA giảm 5,88%, AMD giảm 5,80%, Applied Materials giảm 5,60%, ASML giảm 4,16%, Intel giảm 3,94%, Micron giảm 3,26%, TSMC (ADR) giảm 3,06% và Broadcom giảm 2,71%<sup>[3]</sup>. Cổ phiếu Anthropic (ANT) — vừa gia nhập rổ Nasdaq 100 hôm thứ Hai — giảm thêm 7,17% xuống 137,85 USD, phiên giảm thứ hai liên tiếp<sup>[3]</sup>. Ở chiều ngược lại, nhóm cổ phiếu đất hiếm bật tăng mạnh sau khi một quy định mới của Lầu Năm Góc — cấm các nhà thầu quốc phòng dùng nam châm đất hiếm nguồn gốc Trung Quốc, có hiệu lực từ 1/1/2027 — được công bố: MP Materials tăng 14,0%, USA Rare Earth tăng 7,3%<sup>[3]</sup>.</p>
+
+  <p>Diễn biến giá dầu cũng góp phần vào biến động hai phiên: giá dầu tăng vọt trong phiên 22/12 sau thông tin hai tàu chở dầu trúng mìn gần Eo biển Hormuz, với dầu WTI đóng cửa tăng 3,27% lên 84,34 USD/thùng và Brent tăng 3,63% lên 93,90 USD/thùng<sup>[3]</sup>; sang phiên 23/12, đà tăng giá dầu chững lại, góp phần giúp nhóm cổ phiếu hàng không — vốn nhạy cảm với chi phí nhiên liệu — phục hồi và kéo thị trường chung đi lên<sup>[1]</sup>.</p>
+
+  <h3 class="sub" id="pce">PCE tháng 11: lạm phát hạ nhiệt rất chậm, vẫn gần gấp đôi mục tiêu của Fed</h3>
+  <p>Số liệu kinh tế quan trọng nhất công bố trong khung 24 giờ qua là báo cáo Thu nhập và Chi tiêu cá nhân (PCE) tháng 11 của Bộ Thương mại Mỹ, phát hành sáng thứ Tư 23/12 (giờ Mỹ). Đây là thước đo lạm phát mà Fed theo dõi sát nhất<sup>[2]</sup>:</p>
+  <ul>
+    <li><strong>PCE toàn phần:</strong> tăng 3,8% so với cùng kỳ năm trước (so với 3,9% của tháng 10), và chỉ tăng 0,1% so với tháng trước do giá xăng giảm mạnh.</li>
+    <li><strong>PCE lõi</strong> (loại trừ thực phẩm và năng lượng): tăng 0,2% so với tháng 10 và tăng 3,4% so với cùng kỳ năm trước — mức tăng theo năm cao nhất kể từ tháng 11/2023.</li>
+    <li><strong>Tỷ lệ thất nghiệp</strong> tháng 11 ở mức 4,0%.</li>
+    <li><strong>GDP quý III</strong> (ước tính cuối cùng, lần thứ ba): giữ nguyên ở mức tăng trưởng hàng năm hóa 4,3%, với chi tiêu tiêu dùng tăng 3,9% và đầu tư tư nhân phi nhà ở tăng tới 15,4% — con số mà báo cáo gắn với làn sóng đầu tư hạ tầng AI.</li>
+  </ul>
+  <p>Bài viết của hãng tin AP (đăng lại trên WAFB) nhấn mạnh rằng nền kinh tế và thị trường lao động Mỹ vẫn đứng vững bất chấp giá năng lượng từng bị đẩy lên do xung đột với Iran, trong khi giá năng lượng gần đây đã dịu bớt khi Hải quân Mỹ hộ tống tàu dầu qua Eo biển Hormuz — tuyến đường từng bị Iran phong tỏa trong nhiều tháng<sup>[2]</sup>.</p>
+
+  <blockquote class="pull">
+    "Lạm phát tiếp tục chạy ở mức cao hơn nhiều so với mục tiêu và chưa cho thấy dấu hiệu cải thiện. [Fed] nhiều khả năng sẽ tiếp tục tăng lãi suất và khó có khả năng đổi hướng chừng nào tỷ lệ thất nghiệp còn thấp."
+    <cite>Chris Zaccarelli, Giám đốc đầu tư, Northlight Asset Management — trả lời AP ngày 23/12/2026<sup>[2]</sup></cite>
+  </blockquote>
+
+  <h3 class="sub" id="thuong-mai">Thương mại Mỹ–Trung và các phát ngôn của Tổng thống Trump</h3>
+  <p>Về mặt đàm phán thương mại song phương, không ghi nhận cuộc điện đàm hay cuộc gặp mới nào giữa chính quyền Trump với lãnh đạo nước ngoài trong đúng khung 24 giờ qua. Bối cảnh gần nhất vẫn đang có hiệu lực: ngày 10/12, ông Trump tuyên bố Mỹ sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc, trước thời hạn áp thuế 10/1/2027 và trước cuộc gặp dự kiến với Chủ tịch Tập Cận Bình bên lề các sự kiện cuối năm<sup>[9]</sup>. Đây vẫn là khung pháp lý đang chi phối quan hệ thương mại hai nước tại thời điểm viết bài.</p>
+
+  <div class="note">
+    <div class="note-label">LƯU Ý VỀ NGUỒN TRUTH SOCIAL</div>
+    Nhóm biên tập đã cố gắng truy cập trực tiếp trang Truth Social của Tổng thống Trump cũng như kho lưu trữ của dự án Presidency (UCSB) để tìm bài đăng liên quan đến kinh tế/thương mại/tài khóa trong đúng khung 24 giờ qua, nhưng không thể xác minh được bài đăng mới nào trong cửa sổ này: kho lưu trữ công khai gần nhất mới cập nhật đến ngày 15/12/2026, và việc truy cập trực tiếp nền tảng không thực hiện được trong phiên làm việc tự động này. Bài đăng kinh tế gần nhất có thể xác minh được là từ ngày 10/12/2026 (ngoài khung 24 giờ), trong đó ông Trump tiếp tục chỉ trích chính sách lãi suất của Fed là "ĐIÊN RỒ" (INSANE) và cho rằng Fed đã khiến thị trường chứng khoán "bốc hơi" 1.500 điểm Dow, tương đương 2,3 nghìn tỷ USD<sup>[11]</sup>. Không có cơ sở để khẳng định ông có bài đăng mới về kinh tế/thương mại trong 24 giờ qua; báo cáo này không suy diễn hay trích dẫn nội dung đó như tin mới.
+  </div>
+
+  <!-- ============ PHẦN 2 ============ -->
+  <p class="part-label">PHẦN 2 — CHÍNH SÁCH TIỀN TỆ MỸ &amp; HOẠT ĐỘNG CỦA FED</p>
+  <h2 class="section-title" id="fed-hien-trang">Không có sự kiện FOMC mới — nhưng dư âm đợt tăng lãi suất đầu tháng vẫn chi phối thị trường</h2>
+
+  <div class="note">
+    <div class="note-label">KHÔNG CÓ SỰ KIỆN FED TRONG 24 GIỜ QUA</div>
+    Kiểm tra lịch sự kiện chính thức trên federalreserve.gov cho thấy <strong>không có cuộc họp FOMC, thông cáo báo chí, bài phát biểu hay số liệu thống kê G.17 nào được Fed hoặc các Fed khu vực công bố trong đúng khung 24 giờ qua</strong> (từ 23:05 UTC ngày 22/12 đến 23:05 UTC ngày 23/12/2026). Phần dưới đây tóm tắt ngắn gọn trạng thái chính sách hiện hành thay vì bịa đặt một sự kiện không tồn tại.
+  </div>
+
+  <h3 class="sub">Hiện trạng: lãi suất 4,00%–4,25%, chu kỳ tăng lãi suất đang tiếp diễn</h3>
+  <p>Tại cuộc họp gần nhất ngày 9/12/2026, Ủy ban Thị trường Mở Liên bang (FOMC) đã nâng biên độ lãi suất tham chiếu thêm 0,25 điểm phần trăm, lên 4,00%–4,25%, với tỷ lệ biểu quyết tuyệt đối 12-0, không có phiếu bất đồng<sup>[5]</sup>. Đây là lần tăng lãi suất thứ hai trong năm 2026, sau lần tăng đầu tiên vào ngày 16/9/2026 — lần tăng lãi suất đầu tiên của Fed trong ba năm — bất chấp sức ép liên tục từ Tổng thống Trump đòi cắt giảm lãi suất<sup>[6][10]</sup>. Thông cáo của FOMC mô tả lạm phát là "elevated" (ở mức cao) và hoạt động kinh tế đang "mở rộng với tốc độ mạnh", đồng thời khẳng định đợt tăng lãi suất lần này "sẽ hỗ trợ đưa lạm phát quay về mục tiêu 2% đúng thời hạn"<sup>[5]</sup>.</p>
+  <p>Đáng chú ý, trong Tóm tắt Dự báo Kinh tế (SEP/"dot plot") công bố cùng cuộc họp tháng 12, đa số quan chức Fed nghiêng về khả năng còn tiếp tục thắt chặt trong năm 2027: 9 thành viên dự báo sẽ có thêm 2 lần tăng lãi suất nữa, 8 thành viên dự báo tới 3 lần<sup>[7]</sup>. Chủ tịch Fed đương nhiệm là ông Kevin Warsh, người đã nhiều lần nhấn mạnh trọng tâm chính sách là kiểm soát giá cả, kể cả khi điều đó đồng nghĩa với việc đối đầu trực diện với các đòi hỏi cắt giảm lãi suất từ Nhà Trắng.</p>
+
+  <h3 class="sub" id="fed-noi-bo">Rạn nứt nội bộ Fed: Williams muốn tăng tiếp, Bowman muốn thận trọng</h3>
+  <p>Một tuần trước khung thời gian của báo cáo này (16/12), hai quan chức cấp cao của Fed đã công khai thể hiện quan điểm trái chiều về việc có cần tiếp tục tăng lãi suất trong năm 2027 hay không — một sự phân hóa mà giới quan sát gọi là "cuộc khẩu chiến nội bộ" của Fed<sup>[8]</sup>:</p>
+  <ul>
+    <li><strong>John Williams</strong>, Chủ tịch Fed chi nhánh New York, nghiêng về phía "diều hâu": ông cho rằng xu hướng lạm phát "chưa di chuyển theo hướng mong muốn" và nền kinh tế đang mạnh lên, dự báo tỷ lệ thất nghiệp có thể giảm từ 4% xuống khoảng 3,75%, đồng thời ủng hộ "thêm một số đợt thắt chặt" trong năm tới.</li>
+    <li><strong>Michelle Bowman</strong>, Phó Chủ tịch phụ trách giám sát của Fed, giữ lập trường "bồ câu" hơn: bà cho rằng phần lớn lạm phát năm nay bắt nguồn từ giá năng lượng, nên lạm phát có thể quay lại gần mục tiêu nếu giá năng lượng tiếp tục hạ; bà cũng cảnh báo rủi ro từ làn sóng xây dựng trung tâm dữ liệu AI, như khả năng điều chỉnh mạnh trên thị trường cổ phiếu hoặc thắt chặt tín dụng, và lưu ý tỷ lệ thất nghiệp hiện tại "đang đánh giá quá cao" sức khỏe thị trường lao động thực sự. Theo bà, chính sách "không đi theo một lộ trình định sẵn".</li>
+  </ul>
+  <p>Dù vậy, quan điểm đa số trong FOMC — phản ánh qua dot-plot tháng 12 — vẫn nghiêng về khả năng tăng thêm lãi suất trong năm 2027, trừ khi giá năng lượng hạ nhiệt rõ rệt hơn hoặc xuất hiện cú sốc tài chính từ lĩnh vực AI<sup>[8]</sup>.</p>
+
+  <h3 class="sub" id="lich-fed">Lịch trình sắp tới</h3>
+  <p>Biên bản cuộc họp FOMC tháng 12 sẽ được công bố vào ngày 30/12/2026 lúc 14:00 giờ miền Đông nước Mỹ. Cuộc họp FOMC tiếp theo — cũng là cuộc họp đầu tiên của năm 2027 — dự kiến diễn ra ngày 27/1/2027<sup>[7]</sup>. Giới phân tích cho rằng nếu số liệu lạm phát lõi tháng 12 (công bố cuối tháng 1) tiếp tục vượt 0,3% theo tháng, khả năng Fed tăng lãi suất thêm một lần nữa ngay tại cuộc họp tháng 1 sẽ tăng lên đáng kể<sup>[7]</sup>.</p>
+
+  <div class="outlook" id="trien-vong">
+    <h3 class="sub" style="margin-top:0;">Triển vọng ngắn hạn</h3>
+    <p>Thị trường đang đi vào giai đoạn giao dịch mỏng cuối năm (phiên 24/12 chỉ kéo dài đến 13:00 giờ miền Đông, nghỉ lễ Giáng sinh ngày 25/12), nên biến động có thể bị khuếch đại bởi thanh khoản thấp hơn bình thường. Ba lực đẩy-kéo sẽ tiếp tục chi phối tâm lý nhà đầu tư trong những phiên tới: (1) số phận của đạo luật kiểm soát xuất khẩu chip AI — việc ông Trump ký ban hành hay tìm cách trì hoãn/phủ quyết sẽ quyết định mức độ rủi ro định giá lại đối với toàn bộ chuỗi cung ứng bán dẫn Mỹ; (2) diễn biến giá dầu quanh Eo biển Hormuz, nơi rủi ro gián đoạn vẫn chưa được loại trừ hoàn toàn dù đã hạ nhiệt so với đỉnh điểm; và (3) liệu dữ liệu lạm phát PCE lõi 3,4% hôm nay có đủ sức nặng để các quan chức diều hâu của Fed — vốn đã chiếm đa số trong dot-plot — củng cố thêm khả năng tăng lãi suất tại cuộc họp 27/1/2027, bất chấp áp lực chính trị liên tục từ Nhà Trắng đòi nới lỏng.</p>
+  </div>
+
+  <footer class="colophon">
+    <span>Bản tin Kinh tế Mỹ &amp; Fed — ấn bản ngày 24/12/2026 (giờ VN)</span>
+    <span>Biên soạn từ các nguồn báo chí quốc tế và dữ liệu chính thức, liệt kê bên dưới</span>
+  </footer>
+
+  <div class="sources">
+    <h3>NGUỒN THAM KHẢO</h3>
+    <ol>
+      <li id="src1">[1] ABC News (AP wire) — "How major US stock indexes fared Wednesday 12/23/2026" — <a href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854" target="_blank" rel="noopener">abcnews.com</a></li>
+      <li id="src2">[2] Associated Press (đăng lại trên WAFB) — "Inflation eases slightly, but prices remain high as Fed signals more rate hikes" (23/12/2026) — <a href="https://www.wafb.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/" target="_blank" rel="noopener">wafb.com</a></li>
+      <li id="src3">[3] TechFlowPost — "U.S. Stock Market Trends (December 23): Nasdaq Falls Over 1%, Ending Four-Day Winning Streak; S&amp;P Downgrades Nvidia…" — <a href="https://www.techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57" target="_blank" rel="noopener">techflowpost.com</a></li>
+      <li id="src4">[4] The Associated Press, qua The Philadelphia Inquirer (Kevin Freking, 21/12/2026) — bài về việc Hạ viện thông qua đạo luật kiểm soát xuất khẩu chip — <a href="https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html" target="_blank" rel="noopener">inquirer.com</a></li>
+      <li id="src5">[5] Federal Reserve — Thông cáo báo chí FOMC ngày 9/12/2026 — <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">federalreserve.gov</a></li>
+      <li id="src6">[6] OPB — "The Federal Reserve raises key interest rate despite pressure from Trump to cut" (9/12/2026) — <a href="https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/" target="_blank" rel="noopener">opb.org</a></li>
+      <li id="src7">[7] Regards of Wall Street — "Stock Market Week Ahead" (21/12/2026) — <a href="https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026" target="_blank" rel="noopener">regardsofwallstreet.com</a></li>
+      <li id="src8">[8] Axios — "The Fed's 'family fight,' in two speeches" (16/12/2026) — <a href="https://axios.com/2026/12/16/fed-labor-market-bowman-williams" target="_blank" rel="noopener">axios.com</a></li>
+      <li id="src9">[9] CP24/The Canadian Press — "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi" (10/12/2026) — <a href="https://www.cp24.com/news/world/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/" target="_blank" rel="noopener">cp24.com</a></li>
+      <li id="src10">[10] Al Jazeera — "Why is the US Fed raising interest rates and will it curb inflation?" (10/12/2026) — <a href="https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation" target="_blank" rel="noopener">aljazeera.com</a></li>
+      <li id="src11">[11] The American Presidency Project (UCSB) — lưu trữ bài đăng Truth Social của Donald Trump, 10/12/2026 — <a href="https://www.presidency.ucsb.edu/node/397358" target="_blank" rel="noopener">presidency.ucsb.edu</a></li>
+      <li id="src12">[12] Al Jazeera — "US Senate passes chip export controls amid Nvidia scandal" (21/12/2026) — <a href="https://aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal" target="_blank" rel="noopener">aljazeera.com</a></li>
+    </ol>
+  </div>
+
+</div>
+</body>
+</html>
