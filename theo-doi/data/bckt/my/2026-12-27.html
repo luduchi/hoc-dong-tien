@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Mỹ &amp; Fed</title>
+<meta name="claude:search" content="Bản tin kinh tế Mỹ và Fed hằng ngày, phong cách báo chí gazette/bulletin. Số ra ngày 27/12/2026 tường thuật kỳ nghỉ Giáng sinh: thị trường Mỹ đóng cửa, chiến tranh Mỹ-Iran đẩy giá dầu biến động, Mỹ-Trung gia hạn đình chiến thương mại, dự luật chip chờ Trump ký, Fed vừa tăng lãi suất lên 4,00-4,25%.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef0e3;
+    --paper-2: #f7f8f0;
+    --ink: #1a231c;
+    --ink-2: #45503f;
+    --muted: #7c8571;
+    --line: #c7cab5;
+    --accent: #9c2b2b;
+    --gold: #8a6a2f;
+    --good: #2f6b3a;
+    --down: #35618f;
+    --chip: #e2e4d3;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Source Sans 3', -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+    /* layout: masthead -> stat strip -> contents -> part 1 -> part 2 -> outlook -> sources */
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161c15;
+      --paper-2: #1e251c;
+      --ink: #edf0e3;
+      --ink-2: #c2c9b3;
+      --muted: #8c9480;
+      --line: #37402f;
+      --accent: #e58481;
+      --gold: #d3ab63;
+      --good: #74c47f;
+      --down: #7fa8d6;
+      --chip: #262e21;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161c15;
+    --paper-2: #1e251c;
+    --ink: #edf0e3;
+    --ink-2: #c2c9b3;
+    --muted: #8c9480;
+    --line: #37402f;
+    --accent: #e58481;
+    --gold: #d3ab63;
+    --good: #74c47f;
+    --down: #7fa8d6;
+    --chip: #262e21;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  .wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 28px 20px 80px;
+  }
+
+  /* Masthead */
+  .masthead {
+    border-bottom: 3px solid var(--ink);
+    padding-bottom: 18px;
+    margin-bottom: 28px;
+  }
+  .kicker-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 10px;
+  }
+  .kicker-row .date {
+    color: var(--muted);
+  }
+  h1.title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(2.2rem, 5vw, 3.1rem);
+    line-height: 1.05;
+    margin: 0 0 12px;
+    text-wrap: balance;
+    letter-spacing: -0.01em;
+  }
+  .dek {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: var(--ink-2);
+    max-width: 68ch;
+    margin: 0;
+  }
+
+  /* Stat strip */
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin-bottom: 30px;
+  }
+  .stat {
+    background: var(--paper-2);
+    padding: 14px 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .stat-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .stat-value {
+    font-family: var(--font-mono);
+    font-weight: 600;
+    font-size: 1.3rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+  }
+  .stat-delta {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+  }
+  .up { color: var(--good); }
+  .down-c { color: var(--down); }
+  @media (max-width: 640px) {
+    .stat-strip { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* Table of contents */
+  .toc {
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    padding: 18px 22px;
+    margin-bottom: 36px;
+  }
+  .toc-title {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 12px;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 28px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .toc-grid a {
+    color: var(--ink-2);
+    text-decoration: none;
+    font-size: 15px;
+    border-bottom: 1px dotted var(--line);
+    display: block;
+    padding: 3px 0;
+  }
+  .toc-grid a:hover { color: var(--accent); }
+  @media (max-width: 640px) {
+    .toc-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Section structure */
+  section.part {
+    margin-bottom: 44px;
+  }
+  .part-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+  h2.part-title {
+    font-family: var(--font-display);
+    font-size: 1.9rem;
+    font-weight: 700;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 10px;
+    margin: 0 0 20px;
+  }
+  h3.sub {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin: 30px 0 10px;
+    color: var(--ink);
+  }
+  p { margin: 0 0 16px; color: var(--ink-2); }
+  strong { color: var(--ink); }
+  a.inline-link { color: var(--down); }
+
+  .pull-quote {
+    border-top: 2px solid var(--accent);
+    border-bottom: 2px solid var(--accent);
+    padding: 16px 4px;
+    margin: 26px 0;
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.25rem;
+    color: var(--ink);
+  }
+  .pull-quote cite {
+    display: block;
+    font-family: var(--font-mono);
+    font-style: normal;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+
+  .note-box {
+    border-left: 4px solid var(--gold);
+    background: var(--paper-2);
+    padding: 14px 18px;
+    margin: 22px 0;
+    font-size: 15.5px;
+  }
+  .note-box .note-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gold);
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .note-box p:last-child { margin-bottom: 0; }
+
+  .truth-box {
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    padding: 14px 18px;
+    margin: 18px 0;
+  }
+  .truth-box .truth-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 2px 8px;
+    margin-bottom: 8px;
+  }
+
+  /* Bar chart */
+  .bar-chart { margin: 24px 0; }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 150px 1fr 90px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+  }
+  .bar-name { color: var(--ink-2); }
+  .bar-track {
+    position: relative;
+    height: 16px;
+    background: var(--chip);
+    border-radius: 2px;
+    overflow: visible;
+  }
+  .bar-fill {
+    position: absolute;
+    top: 0; bottom: 0; left: 50%;
+    border-radius: 2px;
+  }
+  .bar-fill.pos { background: var(--good); }
+  .bar-fill.neg { background: var(--down); }
+  .bar-mid {
+    position: absolute;
+    left: 50%; top: -3px; bottom: -3px;
+    width: 1px; background: var(--muted);
+  }
+  .bar-val { text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* Line chart (SVG) */
+  .line-chart-wrap {
+    border: 1px solid var(--line);
+    background: var(--paper-2);
+    padding: 18px 20px 12px;
+    margin: 24px 0;
+  }
+  .line-chart-title {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .line-chart-caption {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14.5px;
+  }
+  table.data-table th, table.data-table td {
+    border-bottom: 1px solid var(--line);
+    padding: 8px 10px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-family: var(--font-mono);
+  }
+  table.data-table th:first-child, table.data-table td:first-child {
+    text-align: left;
+    font-family: var(--font-body);
+  }
+  table.data-table th {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  ul.plain-list, ol.plain-list {
+    padding-left: 22px;
+    color: var(--ink-2);
+  }
+  ul.plain-list li, ol.plain-list li { margin-bottom: 10px; }
+
+  /* Outlook */
+  .outlook-box {
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    padding: 20px 24px;
+    margin-top: 10px;
+  }
+
+  /* Sources */
+  footer.sources {
+    border-top: 3px solid var(--ink);
+    padding-top: 20px;
+    margin-top: 50px;
+  }
+  footer.sources h2 {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 14px;
+  }
+  footer.sources ol {
+    padding-left: 20px;
+    font-size: 13.5px;
+    color: var(--ink-2);
+  }
+  footer.sources li { margin-bottom: 7px; word-break: break-word; }
+  footer.sources a { color: var(--down); text-decoration: none; }
+  footer.sources a:hover { text-decoration: underline; }
+
+  .masthead-foot {
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="kicker-row">
+      <span>Báo cáo Kinh tế Mỹ &amp; Fed · Ấn bản hằng ngày</span>
+      <span class="date">Chủ nhật, 27 tháng 12, 2026 · 06:05 (GMT+7)</span>
+    </div>
+    <h1 class="title">Cuối tuần Giáng sinh lặng sóng, nhưng ba mặt trận vẫn âm ỉ</h1>
+    <p class="dek">Khung tin 24 giờ qua (06:05 ngày 26/12 – 06:05 ngày 27/12 giờ Việt Nam, tức khoảng 18:05 ngày 25/12 – 18:05 ngày 26/12 giờ miền Đông nước Mỹ): phố Wall đóng cửa trọn vẹn vì nghỉ lễ và cuối tuần, Cục Dự trữ Liên bang (Fed) không có phát ngôn hay số liệu mới nào — nhưng dầu mỏ, chip bán dẫn và quan hệ Mỹ–Trung vẫn là những điểm nóng chưa hạ nhiệt khi bước sang năm 2027.</p>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat">
+      <span class="stat-label">S&amp;P 500 (24/12)</span>
+      <span class="stat-value">7.430,93</span>
+      <span class="stat-delta up">▲ +0,7% phiên</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Dow Jones (24/12)</span>
+      <span class="stat-value">50.539,15</span>
+      <span class="stat-delta up">▲ +0,9% phiên</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Lợi suất TPCP 10 năm</span>
+      <span class="stat-value">&gt; 5,00%</span>
+      <span class="stat-delta down-c">▲ vùng đỉnh 2 tuần</span>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Vàng giao ngay (22/12)</span>
+      <span class="stat-value">~3.595 USD/oz</span>
+      <span class="stat-delta down-c">▼ -0,6% phiên · -17% từ đầu năm</span>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <p class="toc-title">Mục lục</p>
+    <ul class="toc-grid">
+      <li><a href="#p1-thi-truong">Phần 1 · Thị trường Mỹ nghỉ lễ, không phiên giao dịch mới</a></li>
+      <li><a href="#p1-dau">Chiến sự Mỹ–Iran tiếp tục chi phối giá dầu</a></li>
+      <li><a href="#p1-chip">Mỹ–Trung: đình chiến thương mại được gia hạn, dự luật chip chờ chữ ký</a></li>
+      <li><a href="#p1-truth">Truth Social: không có bài đăng kinh tế mới được xác nhận</a></li>
+      <li><a href="#p2-fed">Phần 2 · Fed: không có sự kiện trong 24 giờ qua</a></li>
+      <li><a href="#p2-review">Nhắc lại quyết định 9/12 và lịch họp FOMC kế tiếp</a></li>
+      <li><a href="#outlook">Triển vọng ngắn hạn</a></li>
+      <li><a href="#sources">Nguồn tham khảo</a></li>
+    </ul>
+  </nav>
+
+  <!-- PART 1 -->
+  <section class="part" id="p1-thi-truong">
+    <p class="part-label">Phần 1</p>
+    <h2 class="part-title">Tình hình kinh tế Mỹ &amp; chính sách tài khóa</h2>
+
+    <p>Trong đúng khung 24 giờ được khảo sát, thị trường tài chính Mỹ không có một phút giao dịch nào để tường thuật. Ngày 25/12/2026 (thứ Sáu) là ngày nghỉ lễ Giáng sinh — Sở Giao dịch Chứng khoán New York (NYSE) và thị trường trái phiếu đóng cửa hoàn toàn; ngày 26/12/2026 (thứ Bảy) thị trường đóng cửa theo lịch tuần thường lệ. Phiên giao dịch gần nhất là phiên rút gọn ngày thứ Năm 24/12, kết thúc trước khung 24 giờ của bản tin này nhưng là dữ liệu mới nhất hiện có.</p>
+
+    <h3 class="sub">Phiên 24/12: chứng khoán khép lại tuần tăng thứ hai liên tiếp</h3>
+    <p>Trong phiên giao dịch rút gọn trước kỳ nghỉ, cả ba chỉ số chính của Mỹ đều tăng điểm. S&amp;P 500 tăng 52,49 điểm (+0,7%) lên 7.430,93; chỉ số Dow Jones Industrial Average tăng 432,69 điểm (+0,9%) lên 50.539,15; Nasdaq Composite tăng 158,19 điểm (+0,6%) lên 25.187,15; chỉ số vốn hóa nhỏ Russell 2000 tăng 12,62 điểm (+0,5%) lên 2.701,40 <sup>[1]</sup>.</p>
+
+    <div class="bar-chart" aria-label="Hiệu suất các chỉ số chứng khoán Mỹ trong tuần, tính đến 24/12/2026">
+      <div class="bar-row">
+        <span class="bar-name">S&amp;P 500</span>
+        <span class="bar-track"><span class="bar-fill pos" style="width:21.6%"></span><span class="bar-mid"></span></span>
+        <span class="bar-val up">+1,8%</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-name">Dow Jones</span>
+        <span class="bar-track"><span class="bar-fill pos" style="width:22.8%"></span><span class="bar-mid"></span></span>
+        <span class="bar-val up">+1,9%</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-name">Nasdaq</span>
+        <span class="bar-track"><span class="bar-fill pos" style="width:14.4%"></span><span class="bar-mid"></span></span>
+        <span class="bar-val up">+1,2%</span>
+      </div>
+      <div class="bar-row">
+        <span class="bar-name">Russell 2000</span>
+        <span class="bar-track"><span class="bar-fill pos" style="width:6%"></span><span class="bar-mid"></span></span>
+        <span class="bar-val up">+0,5%</span>
+      </div>
+    </div>
+    <p style="font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-top:-10px;">Biểu đồ: mức tăng theo tuần tính đến hết phiên 24/12/2026 <sup>[1]</sup></p>
+
+    <p>Lũy kế từ đầu năm 2026, S&amp;P 500 tăng 8,6%, Dow Jones tăng 5,2%, Nasdaq tăng 8,4% và Russell 2000 tăng 8,8% <sup>[1]</sup>. Bài báo tường thuật phiên này mô tả không khí giao dịch "trầm lắng trên toàn cầu", với mức tăng khiêm tốn tại châu Âu và châu Á, trong khi lợi suất trái phiếu đi ngang sau một phiên giá dầu sụt giảm mạnh <sup>[1]</sup>.</p>
+
+    <div class="note-box">
+      <p class="note-label">Vì sao không có số liệu cho ngày 25–26/12</p>
+      <p>Thị trường chứng khoán và trái phiếu Mỹ đóng cửa cả hai ngày trong khung 24 giờ của bản tin này: 25/12 là ngày lễ liên bang (Giáng sinh), 26/12 rơi vào thứ Bảy. Phiên giao dịch tiếp theo sẽ diễn ra vào thứ Hai 28/12/2026. Mọi con số thị trường nêu trong bản tin đều lấy từ phiên gần nhất đã đóng cửa (24/12) và được ghi chú rõ ngày tháng.</p>
+    </div>
+
+    <h3 class="sub" id="p1-dau">Chiến sự Mỹ–Iran tiếp tục chi phối giá dầu và rủi ro lạm phát</h3>
+    <p>Bối cảnh bao trùm giá năng lượng những tuần gần đây là cuộc đối đầu quân sự Mỹ–Iran tại eo biển Hormuz, với các vụ tấn công tàu chở dầu khiến nguồn cung vùng Vịnh liên tục bị đe dọa trong nhiều tháng qua. Diễn biến này nằm ngoài khung 24 giờ của bản tin nhưng là bối cảnh tối thiểu cần thiết để hiểu biến động giá dầu gần đây.</p>
+    <p>Trong phiên 23/12 (ngoài khung 24 giờ, nêu làm dữ liệu mới nhất hiện có), giá dầu thô giảm mạnh: hợp đồng WTI giảm 3,05 USD (-3,62%) còn 81,29 USD/thùng; dầu Brent giảm 3,25 USD (-3,46%) còn 90,65 USD/thùng <sup>[2]</sup>. Nguyên nhân chính được báo chí dẫn lại là phát biểu của Tổng thống Donald Trump rằng Washington "chưa có kế hoạch tấn công Iran ngay lập tức", làm dịu lo ngại gián đoạn nguồn cung vùng Vịnh; đồng USD mạnh lên và tồn kho dầu thô Mỹ bất ngờ tăng cũng là các yếu tố góp phần kéo giá xuống <sup>[2]</sup>.</p>
+
+    <div class="pull-quote">
+      "Chúng tôi hoàn toàn chưa có kế hoạch nào. Chúng ta sẽ xem điều gì xảy ra."
+      <cite>Donald Trump, phát biểu với báo chí (không phải Truth Social), dẫn lại trong bài ngày 24/12/2026, về khả năng tấn công Iran <sup>[2]</sup></cite>
+    </div>
+
+    <p>Giá vàng cũng đi theo hướng giảm trong cùng giai đoạn: phiên 22/12, vàng giao ngay giảm 0,6% còn khoảng 3.594,62 USD/oz, có lúc chạm đáy 3.567,71 USD/oz — thấp nhất kể từ 27/11; hợp đồng tương lai vàng kỳ hạn tháng 2 giảm 0,8% còn 3.607,30 USD/oz <sup>[3]</sup>. Diễn biến này đáng chú ý vì trái ngược với xu hướng lập đỉnh liên tục của vàng hồi đầu năm: tính từ đầu năm 2026, vàng hiện giảm gần 17% và thấp hơn hơn 35% so với đỉnh kỷ lục khoảng 5.595 USD/oz hồi tháng 1 <sup>[3]</sup> — phản ánh áp lực từ lợi suất thực tăng khi Fed chuyển sang tăng lãi suất (xem Phần 2). Lợi suất trái phiếu Kho bạc Mỹ kỳ hạn 10 năm vẫn neo trên ngưỡng 5%, gần vùng đỉnh hai tuần, sau khi vượt mốc này từ ngày 21/12 <sup>[3]</sup>.</p>
+
+    <h3 class="sub" id="p1-chip">Mỹ–Trung: đình chiến thương mại gia hạn, dự luật kiểm soát xuất khẩu chip chờ Trump ký</h3>
+    <p>Hai diễn biến thương mại/tài khóa lớn nhất liên quan đến Trung Quốc đều xảy ra ngày 23–24/12, sát trước khung 24 giờ của bản tin, nhưng là bối cảnh cần thiết vì sẽ định hình các quyết định của chính quyền Trump trong tuần tới.</p>
+    <ul class="plain-list">
+      <li><strong>Gia hạn đình chiến thương mại:</strong> Ngày 24/12, chính quyền Trump xác nhận Mỹ và Trung Quốc đã nhất trí gia hạn thỏa thuận đình chiến thương mại (khuôn khổ Busan) thêm 6 tháng, đẩy hạn chót từ 10/1/2027 sang 10/7/2027. Hai bên đồng ý giữ nguyên mức thuế quan hiện hành và nới lỏng một số hạn chế xuất khẩu, trong đó có đất hiếm của Trung Quốc dùng trong xe điện và máy bay chiến đấu. Bộ Thương mại Trung Quốc xác nhận thông tin này; Bộ trưởng Tài chính Mỹ Scott Bessent và Đại diện Thương mại Jamieson Greer nói việc gia hạn giúp "tránh gián đoạn kinh tế không cần thiết" trong lúc Mỹ khôi phục các ngành công nghiệp then chốt <sup>[4]</sup>.</li>
+      <li><strong>Dự luật kiểm soát xuất khẩu chip AI:</strong> Quốc hội Mỹ đã thông qua dự luật siết xuất khẩu chip AI tiên tiến sang Trung Quốc với tỷ lệ tuyệt đối (Hạ viện 331-0 ngày 21/12, Thượng viện thông qua theo thể thức đồng thuận), và chuyển lên bàn Tổng thống. Ông Trump cho biết ngày 24/12 rằng ông sẽ ký ban hành dự luật dù thừa nhận nó "có thể gây ra nhiều vấn đề"; hạn chót hành động là 1/1/2027 nhưng tính đến thời điểm bản tin này được soạn, ông vẫn chưa đặt bút ký <sup>[5]</sup>. Dự luật sẽ từ chối cấp phép xuất khẩu các dòng chip AI tiên tiến nhất của Mỹ (như Nvidia B200, B300) cho các công ty hoạt động tại Trung Quốc, đồng thời trao Quốc hội quyền giám sát sâu hơn với việc cấp phép xuất khẩu và cho các đồng minh khoảng 150 ngày để đồng bộ hóa kiểm soát thiết bị chế tạo chip (có thể ảnh hưởng tới các nhà cung cấp như ASML, Tokyo Electron) <sup>[5]</sup>.</li>
+    </ul>
+    <p>Bộ Ngoại giao Trung Quốc tuyên bố dự luật này "gây tổn hại nghiêm trọng" đến quan hệ song phương và cảnh báo các biện pháp đáp trả; giới chức Bắc Kinh được cho là đang cân nhắc mở rộng hạn chế xuất khẩu đất hiếm để trả đũa <sup>[5][6]</sup>. Bà Wendy Cutler thuộc Viện Chính sách Hiệp hội châu Á nhận định việc gia hạn đình chiến dài hơn kỳ vọng cho thấy cả hai bên muốn giữ ổn định quan hệ, nhưng cảnh báo căng thẳng thương mại vẫn có thể leo thang trong năm 2027 khi Quốc hội Mỹ tiếp tục hành động về các vấn đề liên quan đến Trung Quốc <sup>[4]</sup>.</p>
+
+    <h3 class="sub" id="p1-truth">Truth Social: không tìm thấy bài đăng kinh tế/thương mại/tài khóa mới trong khung 24 giờ</h3>
+    <div class="truth-box">
+      <span class="truth-tag">Ghi chú nguồn — Truth Social</span>
+      <p>Nhóm biên tập đã cố gắng truy cập trực tiếp trang Truth Social của Tổng thống Trump và kho lưu trữ của American Presidency Project (một cơ sở dữ liệu học thuật tổng hợp các bài đăng Truth Social) để tìm bài đăng về kinh tế, thương mại hoặc tài khóa trong đúng khung 24 giờ (18:05 ngày 25/12 – 18:05 ngày 26/12 giờ miền Đông nước Mỹ). Bản lưu trữ công khai gần nhất có thể xác minh được dừng ở các bài đăng ngày 10–12/12/2026 (nội dung chủ yếu về Fed và chính trị nội bộ, không liên quan trực tiếp đến khung 24 giờ này) <sup>[7][8]</sup>. Một số bài báo về "thông điệp Giáng sinh" của ông Trump được tìm thấy qua tìm kiếm thực chất thuộc về Giáng sinh năm 2025, không phải 2026 — bản tin này loại bỏ các nguồn đó để tránh nhầm lẫn thời gian. Do đó, bản tin không có nội dung Truth Social nào để tường thuật cho khung 24 giờ hôm nay; đây là hạn chế về khả năng truy cập dữ liệu thời gian thực tới nguồn này tại thời điểm biên soạn, không phải khẳng định rằng ông Trump không đăng bài trong hai ngày qua.</p>
+    </div>
+    <p>Để rõ ràng, phát biểu của ông Trump về Iran được trích ở trên (mục giá dầu) đến từ các cuộc trao đổi với báo chí/truyền hình ngày 23–24/12, <strong>không phải</strong> từ bài đăng Truth Social.</p>
+  </section>
+
+  <!-- PART 2 -->
+  <section class="part" id="p2-fed">
+    <p class="part-label">Phần 2</p>
+    <h2 class="part-title">Chính sách tiền tệ Mỹ &amp; hoạt động của Fed</h2>
+
+    <div class="note-box">
+      <p class="note-label">Không có sự kiện Fed nào trong 24 giờ qua</p>
+      <p>Rà soát lịch sự kiện và danh mục thông cáo báo chí của federalreserve.gov cùng các Fed khu vực (New York, Atlanta, Dallas…) cho thấy <strong>không có</strong> quyết định, thông báo, bài phát biểu hay biên bản họp FOMC nào được công bố trong khung 24 giờ của bản tin này — phù hợp với lịch nghỉ lễ Giáng sinh và cuối tuần của chính Fed. Các bài phát biểu gần nhất của quan chức Fed (Thống đốc Michelle Bowman ngày 16/12, Chủ tịch Fed New York John Williams ngày 15/12) đều nằm ngoài khung 24 giờ <sup>[9][10]</sup>. Phần dưới đây tóm tắt trạng thái chính sách hiện hành thay vì bịa đặt sự kiện không tồn tại.</p>
+    </div>
+
+    <h3 class="sub" id="p2-review">Nhắc lại quyết định FOMC ngày 9/12/2026</h3>
+    <p>Quyết định chính sách gần nhất — và cũng là quyết định cuối cùng của năm 2026 — được FOMC công bố ngày 9/12/2026: nâng lãi suất quỹ liên bang thêm 0,25 điểm phần trăm, lên khoảng mục tiêu <strong>4,00%–4,25%</strong>, có hiệu lực từ 10/12 <sup>[11][12]</sup>. Đây là lần tăng lãi suất, không phải cắt giảm — một đảo chiều so với chu kỳ nới lỏng trước đó — với tỷ lệ biểu quyết tuyệt đối 12–0, không có phiếu bất đồng <sup>[12]</sup>.</p>
+
+    <p>Chủ tịch Fed Kevin Warsh — người đảm nhiệm cương vị này từ tháng 9/2026 — phát biểu rằng lạm phát "vẫn ở mức cao hơn đáng kể so với mục tiêu 2%" và đà tăng giá đã lan rộng sang cả hàng hóa lẫn dịch vụ <sup>[12]</sup>.</p>
+
+    <div class="pull-quote">
+      "Chúng ta phải tin chắc rằng lạm phát cơ bản đang tiến về mục tiêu của chúng ta, một cách rõ ràng và với tốc độ đủ nhanh."
+      <cite>Kevin Warsh, Chủ tịch Cục Dự trữ Liên bang, họp báo sau cuộc họp FOMC ngày 9/12/2026 <sup>[12]</sup></cite>
+    </div>
+
+    <p>Ông Warsh nói thêm rằng "cần thêm hành động" để kiềm chế lạm phát, đồng thời lưu ý chi phí vay thế chấp và tiêu dùng đã nhích lên nhẹ kể từ tháng 9 nhưng điều kiện tài chính nhìn chung vẫn tương đối thuận lợi <sup>[12]</sup>.</p>
+
+    <h3 class="sub">Dự báo 2027: hầu hết quan chức Fed nghiêng về tiếp tục tăng lãi suất</h3>
+    <table class="data-table" aria-label="Dự báo kinh tế của FOMC, công bố kèm quyết định 9/12/2026">
+      <thead>
+        <tr><th>Chỉ tiêu</th><th>Dự báo cuối năm 2027</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Lãi suất quỹ liên bang (trung vị)</td><td>4,6% <span style="color:var(--muted)">(so với 4,1% dự báo hồi tháng 9)</span></td></tr>
+        <tr><td>Tăng trưởng GDP</td><td>2,5%</td></tr>
+        <tr><td>Lạm phát PCE toàn phần</td><td>2,4%</td></tr>
+        <tr><td>Lạm phát PCE lõi</td><td>2,7%</td></tr>
+        <tr><td>Tỷ lệ thất nghiệp (cuối năm)</td><td>4,2%</td></tr>
+      </tbody>
+    </table>
+    <p>Trong số 18 quan chức nộp dự báo, 9 người dự kiến thêm hai lần tăng 0,25 điểm phần trăm trong năm 2027, 8 người dự kiến ba lần tăng, và chỉ 1 người dự báo sẽ cắt giảm lãi suất; riêng ông Warsh không nộp dự báo cá nhân <sup>[12]</sup>. Theo các dự báo này, lạm phát có thể phải đến năm 2029 mới quay về mục tiêu 2% <sup>[12]</sup>. Số liệu lạm phát PCE lõi tháng 11 công bố ngày 23/12 (ngoài khung 24 giờ, nêu làm bối cảnh) cho thấy mức tăng 3,4% so với cùng kỳ — đúng như dự báo nhưng vẫn cao hơn nhiều so với mục tiêu — trong khi PCE toàn phần ở mức 3,8% <sup>[13]</sup>, củng cố lý do để Fed duy trì lập trường thắt chặt.</p>
+
+    <h3 class="sub">Cuộc họp FOMC tiếp theo</h3>
+    <p>Cuộc họp chính sách tiếp theo của FOMC được ấn định vào ngày <strong>26–27/1/2027</strong>, với quyết định lãi suất công bố lúc 19:00 giờ UTC (tức khoảng 2 giờ sáng 28/1 giờ Việt Nam) ngày 27/1 <sup>[14]</sup>. Cho đến thời điểm đó, thị trường lãi suất tương lai (theo dữ liệu ngày 22/12) đã định giá khoảng 83% xác suất Fed sẽ tiếp tục tăng lãi suất thêm một bước nữa tại cuộc họp này <sup>[3]</sup>.</p>
+  </section>
+
+  <section class="part" id="outlook">
+    <p class="part-label">Kết luận</p>
+    <h2 class="part-title">Triển vọng ngắn hạn</h2>
+    <div class="outlook-box">
+      <p>Bức tranh cuối năm 2026 của kinh tế Mỹ khác biệt rõ rệt so với kịch bản "hạ cánh mềm, lãi suất giảm dần" nhiều người kỳ vọng đầu năm: Fed dưới thời Chủ tịch Kevin Warsh đã chuyển sang <strong>tăng</strong> lãi suất để đối phó lạm phát dai dẳng (3,4–3,8%, cao hơn nhiều so với mục tiêu 2%), trong khi chứng khoán vẫn neo gần vùng đỉnh lịch sử nhờ đà tăng trưởng GDP mạnh và lợi nhuận doanh nghiệp. Đồng USD mạnh lên, lợi suất trái phiếu 10 năm vượt 5% và giá vàng giảm gần 17% từ đầu năm là những dấu hiệu rõ nhất cho thấy thị trường đang định giá lại theo kịch bản lãi suất "cao hơn, lâu hơn".</p>
+      <p>Hai điểm cần theo dõi sát trong tuần tới: (1) liệu Tổng thống Trump có chính thức ký dự luật kiểm soát xuất khẩu chip AI trước hạn chót 1/1/2027 hay không, và phản ứng trả đũa (nếu có) từ Trung Quốc về đất hiếm; (2) diễn biến xung đột Mỹ–Iran tại eo biển Hormuz, vốn vẫn là biến số lớn nhất đối với giá dầu và do đó đối với triển vọng lạm phát mà Fed theo dõi. Phiên giao dịch đầu tiên của tuần — thứ Hai 28/12 — sẽ là dữ liệu thị trường mới đầu tiên kể từ kỳ nghỉ lễ.</p>
+    </div>
+  </section>
+
+  <footer class="sources" id="sources">
+    <h2>Nguồn tham khảo</h2>
+    <ol>
+      <li id="src1">[1] La Nación / AP, <em>"How major US stock indexes fared Thursday 12/24/2026"</em> — <a class="inline-link" href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/" target="_blank" rel="noopener">lanacion.com.ar</a></li>
+      <li id="src2">[2] The Nation Thailand, <em>"Oil falls over 3% on Dec 23 as fears of strikes on Iran ease"</em>, 24/12/2026 — <a class="inline-link" href="https://www.nationthailand.com/news/world/40075000" target="_blank" rel="noopener">nationthailand.com</a></li>
+      <li id="src3">[3] The Nation Thailand, <em>"Gold falls 0.6% on Dec 22 as oil surge fuels inflation fears"</em>, 23/12/2026 — <a class="inline-link" href="https://www.nationthailand.com/business/40074951" target="_blank" rel="noopener">nationthailand.com</a></li>
+      <li id="src4">[4] ABC13 Houston / AP, <em>"US and China extend trade truce 6 months as Trump plans new chip export restrictions"</em>, 24/12/2026 — <a class="inline-link" href="https://abc13.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/" target="_blank" rel="noopener">abc13.com</a></li>
+      <li id="src5">[5] Journal Arta, <em>"Trump says he will sign AI chip export curbs after Nvidia scandal"</em>, 24/12/2026 — <a class="inline-link" href="https://journalarta.com/en/2026/12/25/trump-says-he-will-sign-ai-chip-export-curbs-after-nvidia-scandal/" target="_blank" rel="noopener">journalarta.com</a></li>
+      <li id="src6">[6] SCMP, <em>"US-China extend Busan trade truce 6 months days after Trump-Xi meeting"</em> — <a class="inline-link" href="https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting" target="_blank" rel="noopener">scmp.com</a></li>
+      <li id="src7">[7] The American Presidency Project (UCSB), lưu trữ bài đăng Truth Social ngày 10/12/2026 — <a class="inline-link" href="https://www.presidency.ucsb.edu/node/397330" target="_blank" rel="noopener">presidency.ucsb.edu</a></li>
+      <li id="src8">[8] The American Presidency Project (UCSB), lưu trữ bài đăng Truth Social ngày 12/12/2026 — <a class="inline-link" href="https://www.presidency.ucsb.edu/documents/truth-social-posts-december-12-2026" target="_blank" rel="noopener">presidency.ucsb.edu</a></li>
+      <li id="src9">[9] Federal Reserve, bài phát biểu Thống đốc Michelle Bowman, 16/12/2026 — <a class="inline-link" href="https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm" target="_blank" rel="noopener">federalreserve.gov</a></li>
+      <li id="src10">[10] Federal Reserve Bank of New York, bài phát biểu Chủ tịch John Williams, 15/12/2026 — <a class="inline-link" href="https://www.newyorkfed.org/newsevents/speeches/2026/wil261215" target="_blank" rel="noopener">newyorkfed.org</a></li>
+      <li id="src11">[11] Federal Reserve, Thông cáo báo chí chính sách tiền tệ, 9/12/2026 — <a class="inline-link" href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">federalreserve.gov</a></li>
+      <li id="src12">[12] The Nation Thailand, <em>"Fed raises rates to 4%–4.25% on Dec 9 as Trump urges cuts"</em> — <a class="inline-link" href="https://www.nationthailand.com/news/world/40074464" target="_blank" rel="noopener">nationthailand.com</a></li>
+      <li id="src13">[13] StockAnalysis.com, <em>"US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%"</em> — <a class="inline-link" href="https://stockanalysis.com/news/us-pce-inflation-november-2026/" target="_blank" rel="noopener">stockanalysis.com</a></li>
+      <li id="src14">[14] Lịch họp FOMC 2027 — <a class="inline-link" href="https://thriveinmarkets.com/calendar/dates/fomc-2027/" target="_blank" rel="noopener">thriveinmarkets.com</a></li>
+    </ol>
+  </footer>
+
+  <p class="masthead-foot">Bản tin Kinh tế Mỹ &amp; Fed — tổng hợp tự động, kiểm chứng qua nhiều nguồn báo chí quốc tế. Không phải lời khuyên đầu tư.</p>
+</div>
+</body>
+</html>

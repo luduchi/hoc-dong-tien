@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Việt Nam</title>
+<meta name="claude:search" content="Bản tin kinh tế Việt Nam hằng ngày, phong cách gazette/bulletin, tổng hợp tình hình kinh tế, tài khóa và chính sách tiền tệ Ngân hàng Nhà nước trong 24 giờ qua. Có dải số liệu nóng, biểu đồ thanh, pull-quote phát biểu lãnh đạo và danh mục nguồn tham khảo đánh số.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Design tokens: gazette/bulletin system shared with "Bản tin Kinh tế Mỹ & Fed" */
+:root{
+  --paper:#eef0e3; --paper-2:#f7f8f0; --ink:#1a231c; --ink-2:#45503f; --muted:#7c8571;
+  --line:#c7cab5; --accent:#9c2b2b; --gold:#8a6a2f; --good:#2f6b3a; --down:#35618f; --chip:#e2e4d3;
+  --font-display:'Fraunces', Georgia, serif;
+  --font-body:'Source Sans 3', -apple-system, sans-serif;
+  --font-mono:'IBM Plex Mono', ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+    --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+  --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--paper); color:var(--ink); font-family:var(--font-body);
+  font-size:16.5px; line-height:1.62; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px; margin:0 auto; padding:0 20px 80px;}
+a{color:var(--accent);}
+img{max-width:100%;}
+.nums{font-variant-numeric:tabular-nums;}
+/* ---------- Masthead ---------- */
+.masthead{
+  border-bottom:3px solid var(--ink); padding:28px 0 18px; margin-bottom:28px;
+}
+.kicker{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.09em;
+  font-size:12px; color:var(--accent); display:flex; justify-content:space-between;
+  flex-wrap:wrap; gap:8px; margin-bottom:14px;
+}
+.kicker span.date{color:var(--muted);}
+h1.title{
+  font-family:var(--font-display); font-weight:700; font-size:clamp(34px,6vw,54px);
+  line-height:1.04; margin:0 0 14px; text-wrap:balance; letter-spacing:-.01em;
+}
+.dek{
+  font-family:var(--font-display); font-style:italic; font-size:19px; color:var(--ink-2);
+  max-width:66ch; margin:0; line-height:1.45;
+}
+/* ---------- Stat strip ---------- */
+.stat-strip{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+  border:1px solid var(--line); margin:26px 0 30px;
+}
+.stat-tile{background:var(--paper-2); padding:16px 14px;}
+.stat-label{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:10.5px; letter-spacing:.07em;
+  color:var(--muted); margin-bottom:8px;
+}
+.stat-value{font-family:var(--font-mono); font-size:22px; font-weight:600; line-height:1.1;}
+.stat-sub{font-family:var(--font-mono); font-size:12px; margin-top:6px;}
+.up{color:var(--good);} .down{color:var(--down);}
+@media (max-width:620px){ .stat-strip{grid-template-columns:repeat(2,1fr);} }
+/* ---------- TOC ---------- */
+.toc{
+  border:1px solid var(--line); background:var(--paper-2); padding:20px 24px; margin:0 0 36px;
+}
+.toc-title{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:11px; letter-spacing:.08em;
+  color:var(--muted); margin:0 0 12px;
+}
+.toc-grid{display:grid; grid-template-columns:1fr 1fr; gap:4px 28px;}
+.toc-grid a{color:var(--ink); text-decoration:none; font-size:14.5px; display:block; padding:3px 0; border-bottom:1px dotted var(--line);}
+.toc-grid a:hover{color:var(--accent);}
+@media (max-width:620px){ .toc-grid{grid-template-columns:1fr;} }
+/* ---------- Section structure ---------- */
+.part-head{
+  margin:54px 0 6px; padding-top:10px; border-top:3px solid var(--ink);
+}
+.part-eyebrow{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.08em;
+  font-size:12px; color:var(--accent); margin-bottom:6px;
+}
+h2.part-title{
+  font-family:var(--font-display); font-weight:600; font-size:clamp(24px,4vw,32px); margin:0 0 4px;
+}
+h3{
+  font-family:var(--font-display); font-weight:600; font-size:21px; margin:38px 0 10px; color:var(--ink);
+}
+p{margin:0 0 16px;}
+.lede{font-size:18px; color:var(--ink-2);}
+ul,ol{margin:0 0 16px; padding-left:22px;}
+li{margin-bottom:6px;}
+strong{color:var(--ink); font-weight:600;}
+/* ---------- Pull quote ---------- */
+blockquote.pull{
+  border-top:1px solid var(--accent); border-bottom:1px solid var(--accent);
+  padding:18px 4px; margin:28px 0; font-family:var(--font-display); font-style:italic;
+  font-size:21px; line-height:1.4; color:var(--ink);
+}
+blockquote.pull cite{
+  display:block; font-family:var(--font-mono); font-style:normal; font-size:12px;
+  text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin-top:10px;
+}
+/* ---------- Note box ---------- */
+.note{
+  border-left:3px solid var(--gold); background:var(--chip); padding:14px 18px; margin:20px 0;
+  font-size:14.5px; color:var(--ink-2);
+}
+.note strong{color:var(--ink);}
+/* ---------- Bar chart (div-based) ---------- */
+.chart{margin:26px 0 30px; border:1px solid var(--line); background:var(--paper-2); padding:20px 22px;}
+.chart-title{font-family:var(--font-mono); font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:16px;}
+.bar-row{display:flex; align-items:center; gap:12px; margin-bottom:12px;}
+.bar-label{width:120px; flex:0 0 120px; font-size:13px; color:var(--ink-2); font-family:var(--font-mono);}
+.bar-track{flex:1; background:var(--chip); height:22px; position:relative; border:1px solid var(--line);}
+.bar-fill{height:100%; background:var(--accent);}
+.bar-fill.alt{background:var(--good);}
+.bar-fill.muted{background:var(--muted);}
+.bar-value{font-family:var(--font-mono); font-size:13px; width:64px; flex:0 0 64px; text-align:right; font-weight:600;}
+/* ---------- Table ---------- */
+.data-table{width:100%; border-collapse:collapse; margin:22px 0; font-size:14.5px;}
+.data-table th{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:11px; letter-spacing:.05em;
+  text-align:left; color:var(--muted); border-bottom:2px solid var(--ink); padding:8px 10px;
+}
+.data-table td{padding:9px 10px; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums;}
+.data-table tr:last-child td{border-bottom:2px solid var(--ink);}
+/* ---------- Sources ---------- */
+.sources{margin-top:50px; padding-top:20px; border-top:3px solid var(--ink);}
+.sources h3{margin-top:0;}
+.sources ol{padding-left:20px; font-size:13.5px; color:var(--ink-2);}
+.sources li{margin-bottom:9px; word-break:break-word;}
+.sources a{color:var(--ink-2);}
+footer.colophon{
+  margin-top:40px; padding-top:16px; border-top:1px solid var(--line);
+  font-family:var(--font-mono); font-size:11.5px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="kicker">
+      <span>Báo cáo Kinh tế Việt Nam · Ấn bản hằng ngày</span>
+      <span class="date">Chủ Nhật, 27/12/2026</span>
+    </div>
+    <h1 class="title">Cuối tuần tĩnh lặng, nền kinh tế vẫn mang theo dư chấn cuối năm</h1>
+    <p class="dek">Khung tin từ 06:05 ngày 26/12 đến 06:05 ngày 27/12/2026 (giờ Hà Nội) — một ngày thứ Bảy không có phiên giao dịch chứng khoán và không có thông cáo mới từ Ngân hàng Nhà nước. Báo cáo dưới đây thuật lại chính xác những gì xảy ra trong 24 giờ đó, đồng thời tổng hợp bối cảnh gần nhất — họp báo điều hành chính sách tiền tệ của NHNN ngày 23/12 và Hội nghị triển khai nhiệm vụ ngành ngân hàng năm 2027 ngày 24/12 — để người đọc nắm được bức tranh đầy đủ lúc năm 2026 sắp khép lại.</p>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat-tile">
+      <div class="stat-label">VN-Index</div>
+      <div class="stat-value nums">1.571,11</div>
+      <div class="stat-sub down">▼ 34,48 đ (‑2,15%) · phiên 24/12</div>
+    </div>
+    <div class="stat-tile">
+      <div class="stat-label">Tỷ giá trung tâm</div>
+      <div class="stat-value nums">25.719</div>
+      <div class="stat-sub">VND/USD · niêm yết 23/12</div>
+    </div>
+    <div class="stat-tile">
+      <div class="stat-label">Vàng SJC (bán ra)</div>
+      <div class="stat-value nums">135,5</div>
+      <div class="stat-sub">triệu đ/lượng · sáng 25/12</div>
+    </div>
+    <div class="stat-tile">
+      <div class="stat-label">Tăng trưởng tín dụng</div>
+      <div class="stat-value nums up">+15,5%</div>
+      <div class="stat-sub">so với cuối 2025 · đến 21/12</div>
+    </div>
+  </div>
+
+  <nav class="toc">
+    <div class="toc-title">Mục lục</div>
+    <div class="toc-grid">
+      <a href="#p1-1">1.1 — Một cuối tuần tĩnh lặng về chính sách</a>
+      <a href="#p2-1">2.1 — Không có quyết sách mới của NHNN trong 24 giờ</a>
+      <a href="#p1-2">1.2 — Năm 2026 khép lại: bức tranh tăng trưởng</a>
+      <a href="#p2-2">2.2 — Họp báo NHNN 23/12: tổng kết năm điều hành</a>
+      <a href="#p1-3">1.3 — Chứng khoán rơi về đáy 16 tháng</a>
+      <a href="#p2-3">2.3 — Hội nghị ngành ngân hàng 2027</a>
+      <a href="#p1-4">1.4 — Ngoại thương, FDI và bàn cờ thuế quan Việt–Mỹ</a>
+      <a href="#p2-4">2.4 — Tỷ giá, thanh khoản và room tín dụng 2027</a>
+      <a href="#p1-5">1.5 — Ngoại giao kinh tế: hợp tác thống kê Việt Nam–Indonesia</a>
+      <a href="#ketluan">Kết luận &amp; triển vọng ngắn hạn</a>
+    </div>
+  </nav>
+
+  <!-- ================= PHẦN 1 ================= -->
+  <section>
+    <div class="part-head">
+      <div class="part-eyebrow">Phần 1</div>
+      <h2 class="part-title">Tình hình kinh tế Việt Nam &amp; chính sách tài khóa</h2>
+    </div>
+
+    <h3 id="p1-1">1.1 Một cuối tuần tĩnh lặng về chính sách</h3>
+    <p class="lede">Trong đúng 24 giờ được khảo sát — từ sáng thứ Bảy 26/12 đến sáng Chủ Nhật 27/12 — không có phiên giao dịch chứng khoán nào (Sở Giao dịch Chứng khoán TP.HCM và Hà Nội nghỉ cuối tuần), không có cuộc điện đàm hay cuộc gặp cấp cao nào giữa Chính phủ Việt Nam với một quốc gia hay tổ chức quốc tế được công bố, và không có thông cáo báo chí mới nào từ Cổng Thông tin điện tử Chính phủ hay Ngân hàng Nhà nước. Đây là điều có thật, không phải do thiếu sót trong quá trình tìm kiếm, và báo cáo này nêu rõ thay vì dựng chuyện để lấp đầy.</p>
+    <p>Vì vậy, nội dung bên dưới tập trung vào hai việc: (i) tường thuật trung thực diễn biến hẹp của chính 24 giờ này (chủ yếu là giá vàng trong nước tiếp tục neo quanh vùng đỉnh), và (ii) tổng hợp lại bối cảnh chính sách gần nhất — vài ngày cuối tháng 12/2026 — để người đọc hiểu được nền kinh tế đang đứng ở đâu khi bước vào tuần làm việc cuối cùng của năm.</p>
+
+    <h3 id="p1-2">1.2 Năm 2026 khép lại: bức tranh tăng trưởng</h3>
+    <p>Theo tổng hợp từ Cục Thống kê được các báo kinh tế trong nước đăng tải ngày 22/12, tăng trưởng GDP Việt Nam năm 2026 tăng tốc dần qua từng quý: quý I tăng 8,15%, quý II tăng 8,81% và quý III tăng 9,95% so với cùng kỳ năm trước. Khoảng 20 trong số 34 tỉnh, thành phố (sau sáp nhập địa giới hành chính) dự kiến đạt tăng trưởng GRDP hai con số, trong đó Hà Nội ước đạt 10,26% và TP.Hồ Chí Minh ước đạt 10,12%.</p>
+
+    <div class="chart">
+      <div class="chart-title">Tăng trưởng GDP theo quý 2026 và mục tiêu 2027 (% so với cùng kỳ)</div>
+      <div class="bar-row"><div class="bar-label">Quý I/2026</div><div class="bar-track"><div class="bar-fill" style="width:73%"></div></div><div class="bar-value nums">8,15%</div></div>
+      <div class="bar-row"><div class="bar-label">Quý II/2026</div><div class="bar-track"><div class="bar-fill" style="width:79%"></div></div><div class="bar-value nums">8,81%</div></div>
+      <div class="bar-row"><div class="bar-label">Quý III/2026</div><div class="bar-track"><div class="bar-fill alt" style="width:89%"></div></div><div class="bar-value nums">9,95%</div></div>
+      <div class="bar-row"><div class="bar-label">Mục tiêu 2027</div><div class="bar-track"><div class="bar-fill muted" style="width:90%"></div></div><div class="bar-value nums">≥10%</div></div>
+    </div>
+
+    <p>Các trụ cột khác của năm 2026, theo cùng nguồn tổng hợp:</p>
+    <ul>
+      <li><strong>FDI:</strong> vốn đăng ký tính đến 30/11 đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ; vốn thực hiện đạt 26,80 tỷ USD, tăng 13,6%.</li>
+      <li><strong>Đầu tư công:</strong> giải ngân đến ngày 10/12 đạt 841.959,5 tỷ đồng, tương đương 86,9% kế hoạch năm.</li>
+      <li><strong>Du lịch:</strong> khoảng 21,55 triệu lượt khách quốc tế trong 11 tháng, tăng 12,6%.</li>
+      <li><strong>Sản xuất:</strong> chỉ số PMI ngành sản xuất giữ trên ngưỡng 50 điểm trong 17 tháng liên tiếp — tín hiệu mở rộng kéo dài hiếm thấy trong khu vực.</li>
+      <li><strong>Tín nhiệm quốc gia:</strong> Moody's đã nâng xếp hạng tín nhiệm Việt Nam từ Ba2 lên Ba1, triển vọng ổn định.</li>
+    </ul>
+    <p>Giới chuyên gia trong nước nhìn nhận thành tích này một cách có điều kiện. TS Nguyễn Bích Lâm, nguyên Tổng cục trưởng Tổng cục Thống kê, cho rằng việc duy trì ổn định vĩ mô trong điều kiện tăng trưởng cao "là một thành tựu, góp phần củng cố niềm tin của doanh nghiệp và nhà đầu tư". Ngược lại, GS Hoàng Văn Cường, Phó Chủ tịch Hội Khoa học Kinh tế Việt Nam, lưu ý rằng mục tiêu tăng trưởng hai con số năm 2027 đòi hỏi ưu tiên hiệu quả sử dụng nguồn lực thay vì chỉ mở rộng quy mô đầu tư, và vốn FDI cần gắn chặt hơn với chuyển giao công nghệ.</p>
+
+    <h3 id="p1-3">1.3 Chứng khoán rơi về đáy 16 tháng</h3>
+    <p>Diễn biến đáng chú ý nhất trên thị trường tài chính trong tuần trước khi bước vào cuối tuần là phiên giảm mạnh ngày thứ Năm 24/12: VN-Index đóng cửa ở 1.571,11 điểm, mất 34,48 điểm (‑2,15%) — mức thấp nhất trong hơn 16 tháng. Thanh khoản tăng vọt, với khối lượng khớp lệnh trên HOSE tăng hơn 63% so với phiên trước, đạt gần 559 triệu đơn vị. Theo phân tích kỹ thuật được Vietstock công bố cùng ngày, chỉ số đã thủng vùng đáy cũ tháng 11/2025 (1.578–1.610 điểm) và đang bám sát dải dưới của Bollinger Bands, trong khi các chỉ báo Stochastic và MACD tiếp tục suy yếu — cho thấy rủi ro điều chỉnh ngắn hạn chưa được giải tỏa.</p>
+    <p>Trước đó, dữ liệu từ giữa tháng 12 cho thấy thị trường vốn đã suy yếu dần: thanh khoản bình quân chỉ đạt khoảng 8.954 tỷ đồng/phiên trên HOSE — thấp hơn 17,3% so với bình quân 5 tuần trước đó — trong khi khối ngoại bán ròng khoảng 2.329 tỷ đồng chỉ trong một tuần và khối tự doanh công ty chứng khoán cũng bán ròng mạnh. Theo nhận định của SSI Research được trích dẫn giữa tháng, nhịp hồi của thị trường từ đáy 1.629,7 điểm (26/11) nhiều khả năng chỉ kéo dài đến quý I/2027 chứ chưa phải khởi đầu một chu kỳ tăng mới, do dư địa giảm lãi suất không còn nhiều và tăng trưởng lợi nhuận doanh nghiệp niêm yết được dự báo chậm lại.</p>
+    <div class="note"><strong>Lưu ý về khung thời gian:</strong> Vì 26–27/12/2026 rơi vào thứ Bảy và Chủ Nhật, đây là dữ liệu của phiên giao dịch gần nhất (thứ Năm 24/12) chứ không phải phiên trong đúng 24 giờ khảo sát — được nêu lại để người đọc có điểm tham chiếu khi thị trường mở cửa trở lại.</div>
+
+    <h3 id="p1-4">1.4 Ngoại thương, FDI và bàn cờ thuế quan Việt–Mỹ</h3>
+    <p>Tại Hội nghị Tham tán thương mại năm 2026 do Bộ Công Thương tổ chức chiều 23/12 tại Hà Nội, Bộ này công bố tổng kim ngạch xuất nhập khẩu cả nước lần đầu vượt mốc 1.000 tỷ USD vào cuối tháng 10/2026, với ước tính cả năm đạt khoảng 1.255 tỷ USD — so với trên 930 tỷ USD của năm 2025. Trong 11 tháng đầu năm, xuất khẩu sang Mexico tăng gần 48%, sang Trung Á tăng gần 46% và sang khối MERCOSUR tăng hơn 36% — phản ánh rõ nỗ lực đa dạng hóa thị trường ngoài các đối tác truyền thống.</p>
+    <blockquote class="pull">
+      Thương vụ phải là tuyến đầu của kinh tế Việt Nam ở nước ngoài — lấy hiệu quả thực chất làm thước đo, thay vì đánh giá qua số chuyến công tác, hội nghị hay biên bản ghi nhớ.
+      <cite>Phó Thủ tướng Thường trực Phạm Gia Túc, Hội nghị Tham tán thương mại 2026 — 23/12/2026</cite>
+    </blockquote>
+    <p>Bộ trưởng Công Thương Lê Mạnh Hùng yêu cầu toàn bộ hệ thống Thương vụ — hiện có mặt tại 63 địa bàn — xây dựng kế hoạch công tác cho năm 2027, trong khi Thứ trưởng Lương Hoàng Thái đề nghị lượng hóa kết quả bằng số đơn hàng tạo ra, số doanh nghiệp vượt rào cản thương mại và số đơn vị được kết nối vào chuỗi cung ứng toàn cầu. Nếu kim ngạch xuất nhập khẩu tăng thêm 15% trong năm 2027, tổng kim ngạch có thể tiệm cận 1.450 tỷ USD.</p>
+    <p>Ở bình diện song phương, quan hệ thương mại Việt Nam – Hoa Kỳ tiếp tục là một trong những trục chính sách được theo dõi sát nhất. Theo các hãng tư vấn và báo chí quốc tế, hai bên đã ký tuyên bố/khuôn khổ về một hiệp định thương mại đối ứng, công bằng và cân bằng, với đàm phán được mô tả là "về cơ bản đã hoàn tất" trong những tuần gần đây; tuy nhiên, mức thuế suất cụ thể cuối cùng cùng một số chi tiết kỹ thuật của hiệp định vẫn chưa được công bố đầy đủ tính đến thời điểm báo cáo này được soạn. Đây là yếu tố mà giới phân tích trong nước — kể cả các báo cáo chiến lược thị trường chứng khoán dẫn ở mục 1.3 — liệt kê là một trong những biến số cần theo dõi sát nhất cho triển vọng kinh tế và dòng vốn năm 2027.</p>
+
+    <h3 id="p1-5">1.5 Ngoại giao kinh tế: hợp tác thống kê Việt Nam–Indonesia</h3>
+    <p>Một sự kiện hợp tác quốc tế đáng chú ý khác trong tuần, dù mang tính kỹ thuật hơn là thương mại, là chuyến công tác của Cơ quan Thống kê Indonesia (BPS) tới Cục Thống kê Việt Nam, kết thúc bằng phiên bế mạc và trao đổi Bản ghi nhớ hợp tác ngày 23/12 tại Hà Nội, trong khuôn khổ quan hệ Đối tác Chiến lược Toàn diện Việt Nam – Indonesia. Đoàn BPS do Phó Cục trưởng Moh Edy Mahmud dẫn đầu đã làm việc với Phó Cục trưởng Cục Thống kê Đỗ Thị Ngọc về kinh nghiệm đổi năm gốc tính GDP, tích hợp dữ liệu hành chính và cơ chế phối hợp bảo đảm tính nhất quán của thống kê kinh tế vĩ mô. Đại sứ Indonesia tại Việt Nam, ông Adam Mulawarman Tugio, đánh giá hợp tác thống kê song phương "góp phần làm sâu sắc quan hệ đối tác chiến lược" giữa hai nước.</p>
+  </section>
+
+  <!-- ================= PHẦN 2 ================= -->
+  <section>
+    <div class="part-head">
+      <div class="part-eyebrow">Phần 2</div>
+      <h2 class="part-title">Chính sách tiền tệ Việt Nam &amp; hoạt động của Ngân hàng Nhà nước</h2>
+    </div>
+
+    <h3 id="p2-1">2.1 Không có quyết sách mới của NHNN trong 24 giờ qua</h3>
+    <div class="note">
+      <strong>Xác nhận rõ ràng:</strong> Trong khung 24 giờ từ 06:05 ngày 26/12 đến 06:05 ngày 27/12/2026, Ngân hàng Nhà nước Việt Nam không ban hành thông cáo báo chí, quyết định hay bài phát biểu mới nào trên sbv.gov.vn. Đây là điều dự kiến vào một ngày cuối tuần. Phần dưới đây tóm tắt trạng thái chính sách tiền tệ hiện hành — dựa trên cuộc họp báo điều hành gần nhất ngày 23/12 và Hội nghị ngành ngân hàng ngày 24/12 — để thay cho một bản tin trống.
+    </div>
+
+    <h3 id="p2-2">2.2 Họp báo NHNN 23/12: tổng kết năm điều hành 2026</h3>
+    <p>Sáng 23/12, Phó Thống đốc Ngân hàng Nhà nước Phạm Thanh Hà chủ trì họp báo thông tin kết quả điều hành chính sách tiền tệ và hoạt động ngân hàng năm 2026. Theo nội dung được công bố:</p>
+    <ul>
+      <li>NHNN giữ nguyên toàn bộ các mức lãi suất điều hành trong suốt năm 2026.</li>
+      <li>Tháng 10/2026, các ngân hàng thương mại được chỉ đạo giảm thêm 0,5 điểm %/năm lãi suất huy động kỳ hạn từ 6 tháng trở lên, và giảm 1,5–2 điểm %/năm lãi suất cho vay ở một số lĩnh vực ưu tiên.</li>
+      <li>Dư nợ tín dụng toàn nền kinh tế tính đến 21/12 đạt khoảng <strong>21,49 triệu tỷ đồng</strong>, tăng <strong>15,5%</strong> so với cuối năm 2025 — tỷ lệ tín dụng/GDP ước khoảng 146–150%.</li>
+      <li>Trên kênh thị trường mở (OMO), NHNN đã tổ chức hơn 320 phiên chào thầu các kỳ hạn 7–91 ngày trong năm, với tổng khối lượng trúng thầu khoảng 2,8 triệu tỷ đồng.</li>
+      <li>Nghiệp vụ hoán đổi ngoại tệ (FX swap) đạt gần 20 tỷ USD, tương đương khoảng 480.000 tỷ đồng, hỗ trợ thanh khoản hệ thống.</li>
+      <li>Hai tỷ lệ an toàn được nới: tỷ lệ nguồn vốn ngắn hạn được dùng để cho vay trung, dài hạn nâng từ 30% lên 40%; tỷ lệ tiền gửi Kho bạc Nhà nước được tính vào tỷ lệ cho vay/huy động nâng từ 20% lên 50%.</li>
+    </ul>
+    <p>Về bối cảnh quốc tế, đại diện NHNN lưu ý Cục Dự trữ Liên bang Mỹ (Fed) đã tăng lãi suất hai lần trong năm 2026, đưa lãi suất mục tiêu lên vùng 4,0–4,25%, và được dự báo có thể tiếp tục tăng trong năm 2027 — một yếu tố đặt áp lực lên dư địa điều hành lãi suất và tỷ giá trong nước.</p>
+
+    <h3 id="p2-3">2.3 Hội nghị ngành ngân hàng 2027: thông điệp từ Thủ tướng và Thống đốc</h3>
+    <p>Chiều 24/12, Thủ tướng Chính phủ Lê Minh Hưng dự và chỉ đạo Hội nghị triển khai nhiệm vụ năm 2027 của ngành Ngân hàng tại Hà Nội, với sự điều hành khai mạc của Thống đốc Ngân hàng Nhà nước Phạm Đức Ấn.</p>
+    <blockquote class="pull">
+      Ngân hàng là huyết mạch của nền kinh tế, phải vừa kiểm soát lạm phát, bảo đảm an toàn hệ thống, vừa hỗ trợ tăng trưởng. Ngân hàng Nhà nước phải nâng cao năng lực dự báo, không được đi sau thị trường.
+      <cite>Thủ tướng Lê Minh Hưng, Hội nghị triển khai nhiệm vụ năm 2027 ngành Ngân hàng — 24/12/2026</cite>
+    </blockquote>
+    <p>Người đứng đầu Chính phủ nêu bốn ưu tiên cho ngành ngân hàng năm 2027: huy động và sử dụng hiệu quả nguồn lực cho tăng trưởng; phát triển doanh nghiệp nội địa; cắt giảm chi phí logistics; và tạo việc làm bền vững. Ông cũng yêu cầu xử lý từ sớm tình trạng sở hữu chéo, lợi ích nhóm và thao túng trong hệ thống tổ chức tín dụng, đồng thời đẩy nhanh tiến độ xử lý các ngân hàng yếu kém còn tồn đọng.</p>
+    <p>Về phần mình, Thống đốc Phạm Đức Ấn gọi năm 2026 là "năm bản lề" của ngành, chịu tác động từ xung đột tại Trung Đông gây sốc giá năng lượng, đứt gãy chuỗi cung ứng toàn cầu và xu hướng thắt chặt tiền tệ của các ngân hàng trung ương lớn. Ông chỉ ra ba nhóm rủi ro cần giám sát chặt trong năm tới: chất lượng quản trị rủi ro ở một số ngân hàng thương mại, tín dụng tập trung vào bất động sản, và tội phạm công nghệ cao — đặc biệt là lừa đảo trực tuyến có ứng dụng trí tuệ nhân tạo (AI), một rủi ro vận hành đang gia tăng nhanh. Mục tiêu năm 2027 của ngành được xác định là tăng trưởng GDP từ 10% trở lên, song hành với ổn định kinh tế vĩ mô và kiểm soát lạm phát — lạm phát năm 2026 được giữ quanh mức 4,5%, đúng mục tiêu Quốc hội đề ra. Thống đốc cũng cho biết một số ngân hàng thương mại hiện có trên 95% giao dịch thực hiện qua kênh số, và hệ thống thanh toán QR bán lẻ của Việt Nam đã kết nối với 6 quốc gia.</p>
+
+    <h3 id="p2-4">2.4 Tỷ giá, thanh khoản và room tín dụng 2027</h3>
+    <p>Trên thị trường ngoại hối, tỷ giá trung tâm VND/USD được NHNN niêm yết ở mức <strong>25.719 đồng/USD</strong> cho ngày 23/12 — phiên gần nhất có số liệu xác thực trước khi bước vào cuối tuần — trong bối cảnh giá mua và bán USD tại các ngân hàng thương mại đồng loạt giảm phổ biến 40–70 đồng so với phiên liền trước, phản ánh áp lực tỷ giá hạ nhiệt phần nào vào cuối năm.</p>
+
+    <table class="data-table">
+      <tr><th>Chỉ báo</th><th>Giá trị</th><th>Thời điểm</th></tr>
+      <tr><td>Tỷ giá trung tâm VND/USD</td><td class="nums">25.719</td><td class="nums">23/12/2026</td></tr>
+      <tr><td>Dư nợ tín dụng toàn hệ thống</td><td class="nums">~21,49 triệu tỷ đồng (+15,5%)</td><td class="nums">21/12/2026</td></tr>
+      <tr><td>Tỷ lệ tín dụng/GDP</td><td class="nums">~146–150%</td><td class="nums">23/12/2026</td></tr>
+      <tr><td>Lãi suất mục tiêu Fed (Mỹ)</td><td class="nums">4,00–4,25%</td><td class="nums">sau 2 lần tăng trong 2026</td></tr>
+      <tr><td>Lạm phát bình quân 2026</td><td class="nums">~4,5%</td><td class="nums">theo mục tiêu Quốc hội</td></tr>
+    </table>
+
+    <p>Một trong những công cụ điều hành được chú ý nhất khi bước sang năm 2027 là cách NHNN phân bổ chỉ tiêu tăng trưởng tín dụng ("room tín dụng"). Theo định hướng đã được NHNN truyền đạt, việc giao chỉ tiêu tăng trưởng tín dụng cho từng tổ chức tín dụng trong năm 2027 sẽ gắn với mức độ tuân thủ chỉ đạo giảm mặt bằng lãi suất cho vay: ngân hàng nào không thực hiện nghiêm túc chỉ đạo về lãi suất có nguy cơ bị cắt giảm room tín dụng được cấp. Đây được xem là một bước chuyển trong cách tiếp cận điều hành — gắn trực tiếp công cụ hạn mức tăng trưởng với mục tiêu chính sách lãi suất, thay vì chỉ phân bổ theo năng lực tài chính hay xếp hạng tín dụng của từng ngân hàng như trước đây.</p>
+    <p>Định hướng điều hành chính sách tiền tệ năm 2027 được NHNN nhắc lại tại cả hai sự kiện (họp báo 23/12 và hội nghị ngành 24/12) xoay quanh bốn trụ cột: (i) tiếp tục điều hành chủ động, linh hoạt, phối hợp chặt với chính sách tài khóa để kiểm soát lạm phát và hỗ trợ tăng trưởng; (ii) theo dõi sát lãi suất huy động và cho vay của từng tổ chức tín dụng; (iii) điều hành tỷ giá linh hoạt, hỗ trợ thanh khoản hệ thống kịp thời; và (iv) giao chỉ tiêu tăng trưởng tín dụng ngay từ đầu năm, ưu tiên vốn cho sản xuất, kinh doanh trong khi kiểm soát chặt các lĩnh vực rủi ro như bất động sản đầu cơ.</p>
+
+    <div class="note">
+      <strong>Phân biệt nguồn:</strong> Toàn bộ phát biểu và số liệu trong Phần 2 được tổng hợp từ tường thuật của báo chí trong nước (TTXVN/VietnamPlus, Đại biểu Nhân dân, Tuổi Trẻ, CafeF) về họp báo và hội nghị chính thức của NHNN — không phải trích dẫn trực tiếp từ các bài đăng mạng xã hội chính thức, vì không ghi nhận bài đăng nào như vậy trong đúng khung 24 giờ khảo sát.
+    </div>
+  </section>
+
+  <!-- ================= KẾT LUẬN ================= -->
+  <section id="ketluan">
+    <div class="part-head">
+      <div class="part-eyebrow">Kết luận</div>
+      <h2 class="part-title">Triển vọng ngắn hạn</h2>
+    </div>
+    <p>Bước vào tuần làm việc cuối cùng của năm 2026, bức tranh chính sách Việt Nam cho thấy hai mạch song song. Về tài khóa và tăng trưởng, nền kinh tế kết năm với các chỉ tiêu định lượng tích cực — tăng trưởng GDP tăng tốc qua từng quý, FDI và xuất nhập khẩu lập kỷ lục, tín nhiệm quốc gia được nâng hạng — nhưng thị trường chứng khoán lại phản ánh một tâm lý thận trọng rõ rệt, với VN-Index rơi về đáy 16 tháng ngay trước thềm năm mới. Về tiền tệ, NHNN giữ nguyên định hướng ổn định lãi suất điều hành nhưng siết chặt hơn công cụ phân bổ room tín dụng, đặt áp lực buộc hệ thống ngân hàng thương mại phải giảm thêm lãi suất cho vay nếu muốn giữ dư địa tăng trưởng tín dụng năm 2027.</p>
+    <p>Hai biến số đáng theo dõi nhất khi thị trường mở cửa trở lại vào đầu tuần: diễn biến cụ thể hóa của hiệp định thương mại đối ứng Việt Nam – Hoa Kỳ (đặc biệt là mức thuế suất cuối cùng), và khả năng dòng tiền có quay trở lại nhóm cổ phiếu ngân hàng – chứng khoán sau cú rơi của VN-Index hay không, trong bối cảnh thanh khoản thị trường vẫn ở mức thấp so với bình quân nhiều tuần.</p>
+  </section>
+
+  <div class="sources">
+    <h3>Nguồn tham khảo</h3>
+    <ol>
+      <li id="src1">Tuổi Trẻ — "VN-Index 'đỏ lửa' phiên Giáng sinh, lùi về vùng thấp nhất hơn 16 tháng", 24/12/2026. <a href="https://tuoitre.vn/vn-index-do-lua-phien-giang-sinh-lui-ve-vung-thap-nhat-hon-16-thang-100261224154101525.htm" target="_blank" rel="noopener">tuoitre.vn</a></li>
+      <li id="src2">Vietstock / 24hMoney — "Vietstock Daily 25/12/2026: Mây đen phủ bóng" (phân tích phiên 24/12/2026), 24/12/2026. <a href="https://24hmoney.vn/news/vietstock-daily-25-12-2026-may-den-phu-bong-c1a2874195.html" target="_blank" rel="noopener">24hmoney.vn</a></li>
+      <li id="src3">Báo Hà Tĩnh — "Giá vàng 9999 hôm nay 25/12/2026: Vàng miếng, nhẫn DOJI SJC BTMC BTMH Phú Quý", 25/12/2026. <a href="https://baohatinh.vn/tv/gia-vang-9999-hom-nay-25-12-2026-vang-mieng-nhan-doji-sjc-btmc-btmh-phu-quy-59637.html" target="_blank" rel="noopener">baohatinh.vn</a></li>
+      <li id="src4">VietNamNet — "Bảng giá vàng trong nước hôm nay 25/12: Phục hồi trước kỳ nghỉ Giáng sinh", 25/12/2026. <a href="https://vietnamnet.vn/gia-vang-hom-nay-25-12-phuc-hoi-truoc-ky-nghi-giang-sinh-2588371.html" target="_blank" rel="noopener">vietnamnet.vn</a></li>
+      <li id="src5">CafeF — "Sáng 23/12: Tỷ giá trung tâm và giá USD tại các ngân hàng đều giảm", 23/12/2026. <a href="https://cafef.vn/sang-23-12-ty-gia-trung-tam-va-gia-usd-tai-cac-ngan-hang-deu-giam-188261223102612973.chn" target="_blank" rel="noopener">cafef.vn</a></li>
+      <li id="src6">CafeF — "Sáng 23/12: NHNN họp báo thông tin về điều hành lãi suất, tỷ giá, tăng trưởng tín dụng", 23/12/2026. <a href="https://cafef.vn/sang-23-12-nhnn-hop-bao-thong-tin-ve-dieu-hanh-lai-suat-ty-gia-tang-truong-tin-dung-18826122310192903.chn" target="_blank" rel="noopener">cafef.vn</a></li>
+      <li id="src7">Tuổi Trẻ — "Tín dụng đạt gần 21,5 triệu tỉ đồng, Ngân hàng Nhà nước định hướng điều hành năm 2027", 23/12/2026. <a href="https://tuoitre.vn/tin-dung-dat-gan-215-trieu-ti-dong-ngan-hang-nha-nuoc-dinh-huong-dieu-hanh-nam-2027-100261223131411502.htm" target="_blank" rel="noopener">tuoitre.vn</a></li>
+      <li id="src8">VietnamPlus — "Thủ tướng Lê Minh Hưng dự Hội nghị triển khai nhiệm vụ năm 2027 ngành ngân hàng", 24/12/2026. <a href="https://www.vietnamplus.vn/thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-post1156576.amp" target="_blank" rel="noopener">vietnamplus.vn</a></li>
+      <li id="src9">Đại biểu Nhân dân — "Thủ tướng Lê Minh Hưng dự Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của ngành Ngân hàng", 24/12/2026. <a href="https://daibieunhandan.vn/thu-tuong-le-minh-hung-du-hoi-nghi-tong-ket-cong-tac-nam-2026-va-trien-khai-nhiem-vu-nam-2027-cua-nganh-ngan-hang-10449087.html" target="_blank" rel="noopener">daibieunhandan.vn</a></li>
+      <li id="src10">Nhà Đầu Tư — "NHNN sẽ giảm room tín dụng 2027 với ngân hàng không thực hiện đúng chỉ đạo về lãi suất", 13/08/2026. <a href="https://nhadautu.vn/nhnn-se-giam-room-tin-dung-2027-voi-ngan-hang-khong-thuc-hien-dung-chi-dao-ve-lai-suat-d106950.html" target="_blank" rel="noopener">nhadautu.vn</a></li>
+      <li id="src11">Thương Hiệu &amp; Công Luận (đăng lại trên VietBao) — "Kinh tế 2027: Tạo nền tảng cho bước tăng trưởng mới" (tổng kết KT-XH năm 2026), 22/12/2026. <a href="https://vietbao.vn/kinh-te-2027-tao-nen-tang-cho-buoc-tang-truong-moi-619619.html" target="_blank" rel="noopener">vietbao.vn</a></li>
+      <li id="src12">Tạp chí Kinh tế - Tài chính — "Đổi mới hoạt động Thương vụ góp phần thực hiện mục tiêu tăng trưởng kinh tế 2 con số" (Hội nghị Tham tán thương mại 2026), 24/12/2026. <a href="https://tapchikinhtetaichinh.vn/doi-moi-hoat-dong-thuong-vu-gop-phan-thuc-hien-muc-tieu-tang-truong-kinh-te-2-con-so-176309.html" target="_blank" rel="noopener">tapchikinhtetaichinh.vn</a></li>
+      <li id="src13">Tạp chí Kinh tế - Tài chính — "Thúc đẩy quan hệ hợp tác thiết thực và hiệu quả" (Thống kê Việt Nam – Indonesia), 24/12/2026. <a href="https://tapchikinhtetaichinh.vn/thuc-day-quan-he-hop-tac-thiet-thuc-va-hieu-qua-176284.html" target="_blank" rel="noopener">tapchikinhtetaichinh.vn</a></li>
+      <li id="src14">Baker McKenzie — "Vietnam and US Reciprocal Trade Agreement negotiations substantially concluded". <a href="https://www.bakermckenzie.com/es/insights/vietnam-and-us-reciprocal-trade-agreement-negotiations-substantially-concluded" target="_blank" rel="noopener">bakermckenzie.com</a></li>
+      <li id="src15">South China Morning Post — "What Vietnam's US trade deal leaves unresolved after G20 signing". <a href="https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing" target="_blank" rel="noopener">scmp.com</a></li>
+      <li id="src16">Cổng TTĐT Chính phủ — Tóm tắt tiểu sử Thủ tướng Chính phủ Lê Minh Hưng. <a href="https://chinhphu.vn/tom-tat-tieu-su?id=3670" target="_blank" rel="noopener">chinhphu.vn</a></li>
+      <li id="src17">Cổng TTĐT Chính phủ — Tóm tắt tiểu sử Thống đốc Ngân hàng Nhà nước Phạm Đức Ấn. <a href="https://chinhphu.vn/tom-tat-tieu-su?id=9742" target="_blank" rel="noopener">chinhphu.vn</a></li>
+    </ol>
+  </div>
+
+  <footer class="colophon">
+    <span>Bản tin Kinh tế Việt Nam — Ấn bản hằng ngày</span>
+    <span>Dựng bởi Claude · Phiên bản tự động</span>
+  </footer>
+
+</div>
+</body>
+</html>
