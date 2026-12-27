@@ -102,7 +102,8 @@ App riêng nằm trong `theo-doi/`, link https://luduchi.github.io/hoc-dong-tien
 
 ### Mục Báo Cáo Kinh Tế
 
-- Hai phần: Kinh tế Mỹ (`my`) và Kinh tế Việt Nam (`vn`). Báo cáo do hai tác vụ hằng sáng của Claude viết, một tác vụ thứ ba chép sang app.
+- Hai phần: Kinh tế Mỹ (`my`) và Kinh tế Việt Nam (`vn`). Báo cáo do tác vụ gộp hằng sáng của Claude viết và đưa lên app, cùng lượt với Fed Phát Biểu và kiểm tra số liệu.
+- Trước khi đưa lên, mở từng nguồn chính và kiểm tra **năm** đăng bài, không chỉ ngày và tháng. Bản Việt Nam 26/12/2026 từng lấy nhầm tin của 25–26/12/2025. So VN-Index, tỷ giá, giá vàng với báo cáo hôm trước trong app: lệch bất thường thì tra lại. Không chắc thì không đưa lên và báo lại.
 - Thêm báo cáo bằng `python3 scripts/bckt.py them`, cách dùng ghi ở đầu file. Không sửa tay `theo-doi/data/bckt/`.
 - Script bỏ mọi mã chạy trong báo cáo, app hiện ở dạng chỉ đọc. Giữ 60 bản mới nhất mỗi nước.
 
