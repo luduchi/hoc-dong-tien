@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Việt Nam</title>
+<meta name="claude:search" content="Bản tin kinh tế Việt Nam hằng ngày theo phong cách tờ công báo: tình hình kinh tế, tài khóa, ngoại giao kinh tế và chính sách tiền tệ của Ngân hàng Nhà nước trong 24 giờ qua. Có dải số liệu, biểu đồ thanh, bảng lãi suất và danh mục nguồn đánh số.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Design tokens: gazette/bulletin system shared with "Bản tin Kinh tế Mỹ & Fed" */
+:root{
+  --paper:#eef0e3; --paper-2:#f7f8f0; --ink:#1a231c; --ink-2:#45503f; --muted:#7c8571;
+  --line:#c7cab5; --accent:#9c2b2b; --gold:#8a6a2f; --good:#2f6b3a; --down:#35618f; --chip:#e2e4d3;
+  --font-display:'Fraunces', Georgia, serif;
+  --font-body:'Source Sans 3', -apple-system, sans-serif;
+  --font-mono:'IBM Plex Mono', ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+    --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+  --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--paper); color:var(--ink); font-family:var(--font-body);
+  font-size:16.5px; line-height:1.62; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px; margin:0 auto; padding:0 20px 80px;}
+a{color:var(--accent);}
+img{max-width:100%;}
+.nums{font-variant-numeric:tabular-nums;}
+/* ---------- Masthead ---------- */
+.masthead{
+  border-bottom:3px solid var(--ink); padding:28px 0 18px; margin-bottom:28px;
+}
+.kicker{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.09em;
+  font-size:12px; color:var(--accent); display:flex; justify-content:space-between;
+  flex-wrap:wrap; gap:8px; margin-bottom:14px;
+}
+.kicker span.date{color:var(--muted);}
+h1.title{
+  font-family:var(--font-display); font-weight:700; font-size:clamp(34px,6vw,54px);
+  line-height:1.04; margin:0 0 14px; text-wrap:balance; letter-spacing:-.01em;
+}
+.dek{
+  font-family:var(--font-display); font-style:italic; font-size:19px; color:var(--ink-2);
+  max-width:66ch; margin:0; line-height:1.45;
+}
+/* ---------- Stat strip ---------- */
+.stat-strip{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+  border:1px solid var(--line); margin:26px 0 30px;
+}
+.stat-tile{background:var(--paper-2); padding:16px 14px;}
+.stat-label{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:10.5px; letter-spacing:.07em;
+  color:var(--muted); margin-bottom:8px;
+}
+.stat-value{font-family:var(--font-mono); font-size:22px; font-weight:600; line-height:1.1;}
+.stat-sub{font-family:var(--font-mono); font-size:12px; margin-top:6px;}
+.up{color:var(--good);} .down{color:var(--down);}
+@media (max-width:620px){ .stat-strip{grid-template-columns:repeat(2,1fr);} }
+/* ---------- TOC ---------- */
+.toc{
+  border:1px solid var(--line); background:var(--paper-2); padding:20px 24px; margin:0 0 36px;
+}
+.toc-title{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:11px; letter-spacing:.08em;
+  color:var(--muted); margin:0 0 12px;
+}
+.toc-grid{display:grid; grid-template-columns:1fr 1fr; gap:4px 28px;}
+.toc-grid a{color:var(--ink); text-decoration:none; font-size:14.5px; display:block; padding:3px 0; border-bottom:1px dotted var(--line);}
+.toc-grid a:hover{color:var(--accent);}
+@media (max-width:620px){ .toc-grid{grid-template-columns:1fr;} }
+/* ---------- Section structure ---------- */
+.part-head{
+  margin:54px 0 6px; padding-top:10px; border-top:3px solid var(--ink);
+}
+.part-eyebrow{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.08em;
+  font-size:12px; color:var(--accent); margin-bottom:6px;
+}
+h2.part-title{
+  font-family:var(--font-display); font-weight:600; font-size:clamp(24px,4vw,32px); margin:0 0 4px;
+}
+h3{
+  font-family:var(--font-display); font-weight:600; font-size:21px; margin:38px 0 10px; color:var(--ink);
+}
+p{margin:0 0 16px;}
+.lede{font-size:18px; color:var(--ink-2);}
+ul,ol{margin:0 0 16px; padding-left:22px;}
+li{margin-bottom:6px;}
+strong{color:var(--ink); font-weight:600;}
+/* ---------- Pull quote ---------- */
+blockquote.pull{
+  border-top:1px solid var(--accent); border-bottom:1px solid var(--accent);
+  padding:18px 4px; margin:28px 0; font-family:var(--font-display); font-style:italic;
+  font-size:21px; line-height:1.4; color:var(--ink);
+}
+blockquote.pull cite{
+  display:block; font-family:var(--font-mono); font-style:normal; font-size:12px;
+  text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin-top:10px;
+}
+/* ---------- Note box ---------- */
+.note{
+  border-left:3px solid var(--gold); background:var(--chip); padding:14px 18px; margin:20px 0;
+  font-size:14.5px; color:var(--ink-2);
+}
+.note strong{color:var(--ink);}
+/* ---------- Bar chart (div-based) ---------- */
+.chart{margin:26px 0 30px; border:1px solid var(--line); background:var(--paper-2); padding:20px 22px;}
+.chart-title{font-family:var(--font-mono); font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:16px;}
+.bar-row{display:flex; align-items:center; gap:12px; margin-bottom:12px;}
+.bar-label{width:120px; flex:0 0 120px; font-size:13px; color:var(--ink-2); font-family:var(--font-mono);}
+.bar-track{flex:1; background:var(--chip); height:22px; position:relative; border:1px solid var(--line);}
+.bar-fill{height:100%; background:var(--accent);}
+.bar-fill.alt{background:var(--good);}
+.bar-fill.muted{background:var(--muted);}
+.bar-value{font-family:var(--font-mono); font-size:13px; width:64px; flex:0 0 64px; text-align:right; font-weight:600;}
+/* ---------- Table ---------- */
+.data-table{width:100%; border-collapse:collapse; margin:22px 0; font-size:14.5px;}
+.data-table th{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:11px; letter-spacing:.05em;
+  text-align:left; color:var(--muted); border-bottom:2px solid var(--ink); padding:8px 10px;
+}
+.data-table td{padding:9px 10px; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums;}
+.data-table tr:last-child td{border-bottom:2px solid var(--ink);}
+/* ---------- Sources ---------- */
+.sources{margin-top:50px; padding-top:20px; border-top:3px solid var(--ink);}
+.sources h3{margin-top:0;}
+.sources ol{padding-left:20px; font-size:13.5px; color:var(--ink-2);}
+.sources li{margin-bottom:9px; word-break:break-word;}
+.sources a{color:var(--ink-2);}
+footer.colophon{
+  margin-top:40px; padding-top:16px; border-top:1px solid var(--line);
+  font-family:var(--font-mono); font-size:11.5px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+}
+.bar-fill.dn{background:var(--down);}
+.bar-value{white-space:nowrap;}
+@media(max-width:620px){.bar-label{width:92px;flex-basis:92px;font-size:12px}.data-table{font-size:13.5px}.data-table th,.data-table td{padding:7px 6px}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <div class="kicker"><span>Báo cáo Kinh tế Việt Nam · Ấn bản hằng ngày</span><span class="date">Thứ Ba, 29/12/2026</span></div>
+  <h1 class="title">VN-Index mất hơn 16 điểm trong ngày sàn TP.HCM đón 299 mã từ Hà Nội</h1>
+  <p class="dek">Khung tin từ 03:40 ngày 28/12 đến 03:40 ngày 29/12/2026 (giờ Hà Nội). Thị trường mở lại sau cuối tuần. Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường tại Quế Lâm.</p>
+</header>
+
+<div class="stat-strip">
+  <div class="stat-tile"><div class="stat-label">VN-Index</div><div class="stat-value nums">1.556,94</div><div class="stat-sub down">▼ 16,20 điểm (−1,03%) · 28/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Tỷ giá trung tâm</div><div class="stat-value nums">25.696</div><div class="stat-sub">đồng/USD · −5 đồng · 28/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Vàng SJC (bán ra)</div><div class="stat-value nums">134,4</div><div class="stat-sub down">triệu đ/lượng · ▼ 1,1 triệu · 28/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Liên ngân hàng 2 tuần</div><div class="stat-value nums">8,75%</div><div class="stat-sub">qua đêm 4,2% · 25/12</div></div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">Mục lục</p>
+  <div class="toc-grid">
+    <a href="#p1-1">1.1 — Chứng khoán: tăng sáng, rơi chiều</a>
+    <a href="#p2-1">2.1 — NHNN trong khung 24 giờ</a>
+    <a href="#p1-2">1.2 — 299 mã đổi sàn, chỉ số gần như không đổi</a>
+    <a href="#p2-2">2.2 — Tiền đồng: rẻ qua đêm, đắt qua giao thừa</a>
+    <a href="#p1-3">1.3 — Quế Lâm: hội đàm với Trung Quốc</a>
+    <a href="#p2-3">2.3 — Lãi suất huy động ngày 28/12</a>
+    <a href="#p1-4">1.4 — Điện: nguồn mới chỉ đạt 5%</a>
+    <a href="#p2-4">2.4 — Tỷ giá và vàng</a>
+    <a href="#p1-5">1.5 — Nhà đất: giá giảm, lãi thả nổi cao</a>
+    <a href="#kl">Kết luận và triển vọng ngắn hạn</a>
+    <a href="#p1-6">1.6 — Nhìn lại 2026 và mục tiêu 2027</a>
+    <a href="#nguon">Nguồn tham khảo</a>
+  </div>
+</nav>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Phần 1</div><h2 class="part-title">Tình hình kinh tế Việt Nam và chính sách tài khóa</h2></div>
+
+<h3 id="p1-1">1.1 Chứng khoán: tăng sáng, rơi chiều</h3>
+<p class="lede">Buổi sáng trông như một nhịp hồi. VN-Index có lúc lên 1.583,65 điểm. Đến cuối phiên, chỉ số còn 1.556,94 điểm, giảm 16,20 điểm (−1,03%) <a href="#s1">[1]</a><a href="#s2">[2]</a>.</p>
+
+<div class="chart">
+  <div class="chart-title">VN-Index trong phiên 28/12 (điểm) <a href="#s1">[1]</a> <a href="#s3">[3]</a></div>
+  <svg viewBox="0 0 360 190" width="100%" role="img" aria-label="VN-Index từ 1.573,14 điểm lên 1.583,26 lúc 9:37, còn 1.577,62 lúc 10:30, 1.574,34 lúc nghỉ trưa và đóng cửa 1.556,94" style="display:block;height:auto;max-width:560px"><line x1="8" x2="352" y1="70" y2="70" stroke="var(--line)" stroke-dasharray="4 4"/><polyline points="14,70 72,28 130,52 196,66 346,136" fill="none" stroke="var(--down)" stroke-width="2"/><g fill="var(--down)"><circle cx="14" cy="70" r="4"/><circle cx="72" cy="28" r="4"/><circle cx="130" cy="52" r="4"/><circle cx="196" cy="66" r="4"/><circle cx="346" cy="136" r="4"/></g><g fill="var(--ink)" font-family="IBM Plex Mono, monospace" font-size="12"><text x="6" y="92" text-anchor="start">1.573,14</text><text x="72" y="16" text-anchor="middle">1.583,26</text><text x="136" y="42" text-anchor="start">1.577,62</text><text x="202" y="58" text-anchor="start">1.574,34</text><text x="354" y="158" text-anchor="end">1.556,94</text></g><g fill="var(--muted)" font-family="IBM Plex Mono, monospace" font-size="11"><text x="4" y="184" text-anchor="start">Mở đầu</text><text x="72" y="184" text-anchor="middle">9:37</text><text x="130" y="184" text-anchor="middle">10:30</text><text x="200" y="184" text-anchor="middle">Nghỉ trưa</text><text x="356" y="184" text-anchor="end">Đóng cửa</text></g></svg>
+  <div style="font-size:13px;color:var(--muted)">“Mở đầu” là mức đóng cửa phiên trước. Năm mốc được báo chí ghi lại, nối bằng đường thẳng. Diễn biến giữa các mốc không có trong hình.</div>
+</div>
+
+<p>Bề mặt chỉ số còn nhẹ hơn thực tế. Có 537 mã giảm so với 201 mã tăng <a href="#s1">[1]</a>, và trong rổ VN30 có 23 mã giảm, chỉ 6 mã tăng. Bốn cổ phiếu VIC, VPL, VJC và HCM đã đỡ khoảng 13,41 điểm; ở chiều ngược lại, VHM, VCB, BID và CTG lấy đi khoảng 7,46 điểm <a href="#s1">[1]</a>. Tính ra, nếu không có bốn mã đỡ, chỉ số đã mất gần 30 điểm. Riêng VIC tăng 7.200 đồng, lên 244.000 đồng <a href="#s3">[3]</a>.</p>
+
+<div class="chart">
+  <div class="chart-title">Ba nhóm ngành giảm mạnh nhất, 28/12 <a href="#s1">[1]</a></div>
+  <div class="bar-row"><div class="bar-label">Công nghệ</div><div class="bar-track"><div class="bar-fill dn" style="width:99%"></div></div><div class="bar-value nums">−4,99%</div></div>
+  <div class="bar-row"><div class="bar-label">Năng lượng</div><div class="bar-track"><div class="bar-fill dn" style="width:88%"></div></div><div class="bar-value nums">−4,43%</div></div>
+  <div class="bar-row"><div class="bar-label">Vật liệu</div><div class="bar-track"><div class="bar-fill dn" style="width:65%"></div></div><div class="bar-value nums">−3,25%</div></div>
+</div>
+
+<p>Nhóm công nghệ đổi vai nhanh: tuần trước gần như đứng ngoài đợt giảm, hôm qua giảm sâu nhất. FPT mất gần 5% và bị khối ngoại bán ròng gần 69 tỷ đồng <a href="#s4">[4]</a>.</p>
+<p><strong>Ai mua, ai bán.</strong> Khối ngoại mua ròng khoảng 177 tỷ đồng trên HOSE <a href="#s1">[1]</a><a href="#s2">[2]</a>; một thống kê khác ghi hơn 193 tỷ đồng. Tự doanh công ty chứng khoán mua ròng hơn 285 tỷ đồng, nhưng gần ba phần tư nằm ở một mã là GEX. Một phiên mua chưa đổi được bức tranh tháng: tính từ đầu tháng 12, khối ngoại vẫn bán ròng hơn 7.100 tỷ đồng <a href="#s4">[4]</a>.</p>
+
+<h3 id="p1-2">1.2 299 mã đổi sàn, chỉ số gần như không đổi</h3>
+<p>Ngày 28/12 là phiên đầu tiên toàn bộ cổ phiếu niêm yết giao dịch tập trung tại HOSE. Sàn nhận 299 mã từ HNX, nâng tổng số lên 712 mã <a href="#s5">[5]</a>.</p>
+<p>Số mã tăng nhiều nhưng trọng lượng thì nhỏ. Công ty chứng khoán SHS ước nhóm mới chỉ bằng khoảng 5% vốn hóa HOSE. Nếu cả 299 mã cùng tăng 1% còn các mã khác đứng yên, VN-Index chỉ nhích khoảng 0,8 điểm <a href="#s5">[5]</a>. Vì vậy khó đổ cú giảm 16 điểm cho việc đổi sàn; đây là suy luận của bản tin.</p>
+<p>Giá trị giao dịch trên HOSE đạt 13.802 tỷ đồng, tăng 5,9% so với phiên trước <a href="#s2">[2]</a>, trong đó khớp lệnh khoảng 10.400 tỷ đồng <a href="#s1">[1]</a>. Con số này nay gồm cả các mã từ Hà Nội, nên mức tăng chưa chứng tỏ tiền vào thị trường nhiều hơn.</p>
+<p>Các công ty chứng khoán nhắc nhà đầu tư phân biệt hai chuyện. SSI nói tiêu chí vào Bảng Chính dựa trên vốn điều lệ, room ngoại, tỷ lệ cổ phiếu tự do và tình trạng giao dịch, không nói lên khả năng sinh lời. DNSE lưu ý những mã đã tăng mạnh trước khi chuyển có thể bị chốt lời. Mốc kế tiếp là kỳ rà soát các bộ chỉ số trong tháng 1/2027 <a href="#s5">[5]</a>.</p>
+
+<h3 id="p1-3">1.3 Quế Lâm: hội đàm với Trung Quốc</h3>
+<p>Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Lý Cường ngày 28/12 tại Quế Lâm, Quảng Tây <a href="#s6">[6]</a>. Những điểm chạm tới kinh tế, theo TTXVN:</p>
+<ul>
+  <li><strong>Cửa khẩu:</strong> hai bên nhất trí sớm triển khai mô hình cửa khẩu thông minh và thí điểm khu hợp tác kinh tế qua biên giới.</li>
+  <li><strong>Đường sắt:</strong> Việt Nam đề nghị đẩy nhanh kết nối đường sắt khổ tiêu chuẩn; Trung Quốc nói muốn tăng hợp tác.</li>
+  <li><strong>Hàng hóa:</strong> Việt Nam đề nghị được ưu tiên trong chương trình mở cửa thị trường năm 2027 của Trung Quốc, và được tạo thuận lợi cho nông, thủy sản.</li>
+  <li><strong>Đầu tư:</strong> Trung Quốc ủng hộ doanh nghiệp mạnh sang Việt Nam; Hà Nội đề nghị đầu tư chất lượng hơn và đẩy nhanh các dự án viện trợ.</li>
+</ul>
+<blockquote class="pull">“Trung Quốc sẵn sàng mở rộng nhập khẩu các mặt hàng chất lượng cao của Việt Nam.”<cite>Lập trường phía Trung Quốc tại hội đàm, 28/12/2026 · TTXVN tường thuật [6]</cite></blockquote>
+<p>TTXVN cho biết Việt Nam lần đầu là đối tác thương mại lớn thứ ba của Trung Quốc <a href="#s6">[6]</a>. Bài tường thuật không nêu kim ngạch, khoản vay hay văn kiện nào được ký trong cuộc hội đàm. Vì thế kết quả nên đọc là định hướng, chưa phải cam kết có số.</p>
+<p>Cùng ngày, hội nghị cấp cao Mekong – Lan Thương thông qua Tuyên bố Quế Lâm và tài liệu khái niệm cho giai đoạn hợp tác “2.0”. Việt Nam đề xuất lập chuỗi cung ứng nông sản chất lượng cao giữa sáu nước, và sẽ đồng chủ trì cơ chế này trong 2027–2028 <a href="#s7">[7]</a>.</p>
+
+<h3 id="p1-4">1.4 Điện: nguồn mới chỉ đạt 5%</h3>
+<p>Văn bản đáng đọc nhất từ Chính phủ hôm qua là Thông báo 646/TB-VPCP, ghi kết luận của Phó Thủ tướng Thường trực Phạm Gia Túc về nguồn và lưới điện. Theo thông báo này, sau ba năm thực hiện, các dự án nguồn điện đã vận hành mới đạt 5% quy hoạch <a href="#s8">[8]</a>.</p>
+<div class="chart">
+  <div class="chart-title">Tiến độ theo Quy hoạch điện VIII điều chỉnh (%) <a href="#s8">[8]</a></div>
+  <div class="bar-row"><div class="bar-label">Nguồn điện đã chạy</div><div class="bar-track"><div class="bar-fill" style="width:5%"></div></div><div class="bar-value nums">5%</div></div>
+  <div class="bar-row"><div class="bar-label">Lưới điện đã làm</div><div class="bar-track"><div class="bar-fill" style="width:28.6%"></div></div><div class="bar-value nums">28,6%</div></div>
+</div>
+<p>Có 18 dự án nhiệt điện khí LNG chậm tiến độ, chỉ 3 dự án đang thi công. Chính phủ đặt các mốc sát nhau: xong việc điều chỉnh quy hoạch trước 31/12/2026, báo cáo chính sách pin lưu trữ trước 15/1/2027, và ban hành hỗ trợ điện mặt trời cho hộ gia đình trong tháng 1/2027 <a href="#s8">[8]</a>.</p>
+<p>Trước mắt chưa thiếu điện: dự phòng năm 2026 ước 24,2%, cao hơn mục tiêu 21,8% <a href="#s9">[9]</a>. Rủi ro nằm ở những năm sau, nếu kinh tế tăng hai chữ số mà nhà máy mới vẫn chậm. Ngân hàng UOB cũng xếp hạn chế về điện và hạ tầng vào nhóm rủi ro của năm 2027 <a href="#s9">[9]</a>.</p>
+<div class="note"><strong>Hạ tầng phía Nam.</strong> TP.HCM thông xe 17 km đường Vành đai 3 trên cao ngày 28/12, nối cao tốc TP.HCM – Long Thành – Dầu Giây với nút giao Tân Vạn. Toàn đoạn qua thành phố dự kiến xong trong năm 2027 <a href="#s10">[10]</a>.</div>
+
+<h3 id="p1-5">1.5 Nhà đất: giá giảm, lãi thả nổi cao</h3>
+<p>Hai bài đăng hôm qua cho cùng một bức tranh. Báo cáo cuối năm của Bộ Xây dựng, được Vietstock dẫn lại, và Hiệp hội Bất động sản TP.HCM (HoREA) đều ghi giá năm 2026 giảm <a href="#s11">[11]</a><a href="#s12">[12]</a>. Các mức giảm giống hệt nhau, nên có thể hai bên dùng chung một nguồn số liệu:</p>
+<table class="data-table"><thead><tr><th>Loại</th><th>Mức giảm 2026</th><th>Giá ở Hà Nội (triệu đ/m²)</th></tr></thead><tbody>
+<tr><td>Căn hộ chung cư</td><td>5–15%</td><td>90–105</td></tr>
+<tr><td>Nhà riêng lẻ</td><td>10–20%</td><td>140–281</td></tr>
+<tr><td>Đất nền</td><td>10–20%</td><td>25–52 (Mê Linh)</td></tr>
+</tbody></table>
+<p>Cả năm có 464.078 giao dịch thành công. Nhà ở xã hội xong 74.861 căn, đạt 77% chỉ tiêu; mục tiêu năm 2027 là hơn 176.000 căn <a href="#s11">[11]</a>, tức gấp hơn hai lần.</p>
+<p>HoREA chỉ vào chi phí vốn: nhiều khoản vay mua nhà chỉ ưu đãi 6–12 tháng, rồi thả nổi lên tới 14–15%/năm <a href="#s12">[12]</a>. HoREA là tiếng nói của doanh nghiệp địa ốc và đang kiến nghị một gói tín dụng, nên cần đọc con số này với lưu ý đó.</p>
+
+<h3 id="p1-6">1.6 Nhìn lại 2026 và mục tiêu 2027</h3>
+<p>TTXVN hôm qua tổng kết kinh tế năm 2026. Số cả năm chưa có; GDP chín tháng tăng 9,01%, và quý sau nhanh hơn quý trước <a href="#s9">[9]</a>:</p>
+<div class="chart">
+  <div class="chart-title">Tăng trưởng GDP theo quý, 2026 (% so với cùng kỳ) <a href="#s9">[9]</a></div>
+  <div class="bar-row"><div class="bar-label">Quý I</div><div class="bar-track"><div class="bar-fill alt" style="width:81.5%"></div></div><div class="bar-value nums">8,15%</div></div>
+  <div class="bar-row"><div class="bar-label">Quý II</div><div class="bar-track"><div class="bar-fill alt" style="width:88.1%"></div></div><div class="bar-value nums">8,81%</div></div>
+  <div class="bar-row"><div class="bar-label">Quý III</div><div class="bar-track"><div class="bar-fill alt" style="width:99.5%"></div></div><div class="bar-value nums">9,95%</div></div>
+</div>
+<p>Vốn FDI đăng ký đến hết tháng 11 đạt 58,11 tỷ USD, tăng 72,5%; vốn thực hiện 26,8 tỷ USD, cao nhất trong năm năm. Bán lẻ và dịch vụ tiêu dùng cả năm ước tăng 14,3%. Về tài khóa, tổng các khoản miễn, giảm thuế, phí và tiền thuê đất khoảng 420.700 tỷ đồng <a href="#s9">[9]</a>.</p>
+<p>Năm 2027 Chính phủ nhắm GDP tăng từ 10%, lạm phát quanh 4,5%. Các chuyên gia được TTXVN dẫn lời nhìn chung lạc quan, có kèm điều kiện. Ông Cấn Văn Lực cho rằng tăng trưởng cân bằng giữa xuất khẩu, đầu tư và tiêu dùng, nhưng cần để mắt tới thanh khoản và lãi suất. Bà Tehmina Khan của Ngân hàng Thế giới xem 2026 là một năm đặc biệt tích cực, nhờ sức chống chịu trước cú sốc bên ngoài và đầu tư hạ tầng <a href="#s9">[9]</a>.</p>
+</section>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Phần 2</div><h2 class="part-title">Chính sách tiền tệ và Ngân hàng Nhà nước</h2></div>
+
+<h3 id="p2-1">2.1 NHNN trong khung 24 giờ</h3>
+<p>Không tìm thấy quyết định mới nào về lãi suất điều hành hay hạn mức tín dụng trong ngày 28/12. Những việc có thật trong ngày là:</p>
+<ul>
+  <li><strong>Tỷ giá trung tâm</strong> xuống 25.696 đồng/USD, giảm 5 đồng <a href="#s13">[13]</a><a href="#s14">[14]</a>.</li>
+  <li><strong>Nhân sự:</strong> NHNN chấp thuận bà Nguyễn Thị Kiều Anh làm Tổng Giám đốc Sacombank. Bà giữ quyền điều hành từ 2/11 <a href="#s15">[15]</a>.</li>
+  <li><strong>Ngân hàng Chính sách xã hội</strong> có cơ chế tài chính mới theo Nghị định 455/2026/NĐ-CP. Dự phòng chung bằng 0,75% dư nợ cho vay; các tổ chức tín dụng nhà nước gửi tại đây 2% số dư huy động bằng đồng Việt Nam <a href="#s8">[8]</a>. Đây là văn bản của Chính phủ, không phải của NHNN.</li>
+</ul>
+<div class="note"><strong>Trạng thái hiện hành.</strong> Lãi suất cho vay trên thị trường mở là 4,5%/năm <a href="#s16">[16]</a>. Tín dụng đến 21/12 khoảng 21,49 triệu tỷ đồng, tăng 15,5% so với cuối 2025; tiền gửi khoảng 20,4 triệu tỷ đồng. Cả năm tín dụng ước tăng trên 17% <a href="#s17">[17]</a>.</div>
+
+<h3 id="p2-2">2.2 Tiền đồng: rẻ qua đêm, đắt qua giao thừa</h3>
+<p>Hôm qua là ngày khoản hoán đổi ngoại tệ 7 ngày bắt đầu có hiệu lực. NHNN chào tối đa 1 tỷ USD; nếu dùng hết, ngân hàng nhận khoảng 24.478 tỷ đồng và phải trả lại ngày 4/1/2027 <a href="#s16">[16]</a><a href="#s17">[17]</a>. Đến lúc viết bài, chưa thấy nguồn nào công bố số thực dùng.</p>
+<div class="chart">
+  <div class="chart-title">Lãi suất VND liên ngân hàng ngày 25/12 (%/năm) <a href="#s17">[17]</a></div>
+  <div class="bar-row"><div class="bar-label">Qua đêm</div><div class="bar-track"><div class="bar-fill alt" style="width:46.7%"></div></div><div class="bar-value nums">4,20</div></div>
+  <div class="bar-row"><div class="bar-label">1 tuần</div><div class="bar-track"><div class="bar-fill alt" style="width:47.2%"></div></div><div class="bar-value nums">4,25</div></div>
+  <div class="bar-row"><div class="bar-label">2 tuần</div><div class="bar-track"><div class="bar-fill" style="width:97.2%"></div></div><div class="bar-value nums">8,75</div></div>
+</div>
+<p>So với ngày 24/12, qua đêm giảm từ 4,27% và một tuần giảm từ 4,45%, còn hai tuần nhích lên từ 8,66% <a href="#s16">[16]</a><a href="#s17">[17]</a>. Tiền NHNN bơm ra có vẻ đã làm dịu đầu ngắn, chưa làm dịu kỳ hạn dài hơn.</p>
+<p>Một dấu hiệu khác nằm ở kỳ hạn hoán đổi, ngày càng ngắn: 63 ngày hôm 16/12, 14 ngày hôm 22/12, rồi 7 ngày hôm 25/12. Bài báo coi đây là cách làm linh hoạt, không phải thắt chặt <a href="#s17">[17]</a>. Ông Phạm Chí Quang, Vụ trưởng Vụ Chính sách tiền tệ, giải thích việc kết hợp nhiều công cụ là để đáp ứng thanh khoản và giúp ngân hàng giữ các tỷ lệ an toàn, còn kiểm soát lạm phát vẫn là ưu tiên <a href="#s17">[17]</a>.</p>
+<p><strong>Suy luận của bản tin.</strong> Gốc của việc căng tiền là tín dụng lớn hơn tiền gửi khoảng 1 triệu tỷ đồng và năm nay cho vay tăng nhanh. Bơm 7 ngày giúp qua kỳ chốt sổ, không thu hẹp được khoảng cách đó. Sau 4/1, lãi suất hai tuần có hạ nhanh hay không sẽ cho biết đây là chuyện mùa vụ hay chuyện dài hơn.</p>
+
+<h3 id="p2-3">2.3 Lãi suất huy động ngày 28/12</h3>
+<p>ACB giảm 0,05–0,4 điểm phần trăm ở nhiều kỳ hạn. ABBank giảm thêm 0,2 điểm với tiền gửi trực tuyến từ 6 đến 36 tháng <a href="#s18">[18]</a>. Bảng dưới là lãi suất trực tuyến tối 28/12 (%/năm) <a href="#s19">[19]</a>:</p>
+<table class="data-table"><thead><tr><th>Ngân hàng</th><th>3 tháng</th><th>6 tháng</th><th>12 tháng</th></tr></thead><tbody>
+<tr><td>Sacombank</td><td>4,75</td><td>6,70</td><td>7,00</td></tr>
+<tr><td>Vietcombank, BIDV, VietinBank</td><td>4,75</td><td>6,60</td><td>6,80</td></tr>
+<tr><td>VPBank</td><td>4,65</td><td>6,50</td><td>6,60</td></tr>
+<tr><td>Techcombank</td><td>4,55</td><td>6,05</td><td>6,25</td></tr>
+<tr><td>MB</td><td>4,70</td><td>5,30</td><td>5,85</td></tr>
+<tr><td>Agribank</td><td>2,90</td><td>3,50</td><td>5,40</td></tr>
+<tr><td>ACB</td><td>4,50</td><td>4,50</td><td>5,30</td></tr>
+<tr><td>HDBank</td><td>4,30</td><td>4,50</td><td>4,80</td></tr>
+</tbody></table>
+<p>Hai lực đang kéo ngược nhau. Một số ngân hàng hạ lãi niêm yết theo định hướng của NHNN, trong khi vay lẫn nhau hai tuần tốn 8,75%. Phía người vay cũng chưa thấy nhẹ: ở khu vực Đồng Tháp và Tây Ninh, lãi suất cho vay bình quân cuối tháng 10 là 9,30%/năm, còn doanh nghiệp mong về 5–6% <a href="#s20">[20]</a>.</p>
+
+<h3 id="p2-4">2.4 Tỷ giá và vàng</h3>
+<p>Đồng USD ở ngân hàng tiếp tục hạ. Vietcombank niêm yết 25.710 đồng mua chuyển khoản và 26.090 đồng bán ra, giảm 60 đồng so với 25/12 <a href="#s13">[13]</a><a href="#s14">[14]</a>. BIDV bán ở 26.079 đồng theo bảng của Báo Tin tức <a href="#s14">[14]</a>. Đây là giá buổi sáng 28/12.</p>
+<p>Vàng miếng SJC giảm 1,1 triệu đồng mỗi chiều, còn 130,4 triệu đồng mua vào và 134,4 triệu đồng bán ra. Vàng thế giới ở 3.601,6 USD/ounce, giảm 35,2 USD <a href="#s21">[21]</a>. Quy đổi theo giá bán USD của Vietcombank, giá thế giới tương đương khoảng 113,3 triệu đồng/lượng, vậy vàng trong nước đắt hơn khoảng 21 triệu đồng. Đây là phép tính của bản tin, chưa gồm thuế và phí.</p>
+<div class="note"><strong>Về bài đăng mạng xã hội.</strong> Bản tin không truy cập được các trang mạng xã hội chính thức của Chính phủ và các bộ, cũng không tìm thấy báo nào trích lại một bài đăng kinh tế trong khung 24 giờ. Mọi phát biểu ở trên lấy từ báo chí tường thuật hoặc văn bản của Chính phủ.</div>
+</section>
+
+<section>
+<div class="part-head" id="kl"><div class="part-eyebrow">Kết luận</div><h2 class="part-title">Triển vọng ngắn hạn</h2></div>
+<p>Chỉ số đóng cửa ở 1.556,94 điểm, chỉ cao hơn đáy trong phiên thứ Sáu tuần trước (1.556,44 điểm <a href="#s22">[22]</a>) nửa điểm. Còn ba phiên nữa là hết năm. Những việc cần theo dõi:</p>
+<ul>
+  <li><strong>29–31/12:</strong> chỉ số giữ hay thủng vùng 1.556 điểm; NHNN có bơm thêm để qua kỳ chốt sổ không.</li>
+  <li><strong>31/12:</strong> hạn hoàn thành điều chỉnh Quy hoạch điện VIII. Cũng là ngày cuối của mức thuế giá trị gia tăng 8%: Bộ Tài chính đã xác nhận từ 1/1/2027 các mặt hàng này trở lại 10% <a href="#s23">[23]</a>.</li>
+  <li><strong>3/1/2027:</strong> công bố GDP cả năm và CPI tháng 12 <a href="#s24">[24]</a>.</li>
+  <li><strong>4/1/2027:</strong> khoản hoán đổi 7 ngày đáo hạn, tiền đồng chảy ngược về NHNN.</li>
+</ul>
+</section>
+
+<section class="sources" id="nguon">
+<h3>Nguồn tham khảo</h3>
+<ol>
+<li id="s1">Vietstock, “Nhịp đập Thị trường 28/12”, 28/12/2026. <a href="https://vietstock.vn/2026/12/nhip-dap-thi-truong-2812-co-phieu-bat-dong-san-giam-san-hang-loat-vn-index-tiep-tuc-lao-doc-1636-1528225.htm">vietstock.vn</a></li>
+<li id="s2">Nhân Dân, “[Infographic] Chứng khoán ngày 28/12…”, 28/12/2026. <a href="https://nhandan.vn/infographic-chung-khoan-ngay-2812-vn-index-giam-162-diem-khoi-ngoai-mua-rong-gan-177-ty-dong-post1013659.html">nhandan.vn</a></li>
+<li id="s3">CafeBiz, “Ngày đầu HoSE đón 299 mã từ Hà Nội…”, 28/12/2026 (chỉ dùng số trong phiên và giá VIC; điểm đóng cửa trong bài không khớp các nguồn khác). <a href="https://cafebiz.vn/ngay-dau-hose-don-299-ma-tu-ha-noi-ty-phu-pham-nhat-vuong-co-them-762-trieu-usd-176261228160728764.chn">cafebiz.vn</a></li>
+<li id="s4">Vietstock (qua Investing.com), “Theo dấu dòng tiền cá mập 28/12”, 28/12/2026. <a href="https://vn.investing.com/news/stock-market-news/theo-dau-dong-tien-ca-map-2812-khoi-ngoai-va-tu-doanh-cung-mua-rong-ngay-vnindex-mat-16-diem-2792899">vn.investing.com</a></li>
+<li id="s5">VietnamPlus, “299 cổ phiếu chuyển sang HOSE, cơ hội hút dòng vốn mới”, 28/12/2026. <a href="https://www.vietnamplus.vn/gan-300-co-phieu-chuyen-sang-hose-mo-rong-co-hoi-tiep-can-dong-von-post1157209.vnp">vietnamplus.vn</a></li>
+<li id="s6">VietnamPlus (TTXVN), “Thủ tướng Chính phủ Lê Minh Hưng hội đàm với Thủ tướng Quốc Vụ viện Trung Quốc Lý Cường”, 28/12/2026. <a href="https://www.vietnamplus.vn/thu-tuong-chinh-phu-le-minh-hung-hoi-dam-voi-thu-tuong-quoc-vu-vien-trung-quoc-ly-cuong-post1157177.vnp">vietnamplus.vn</a></li>
+<li id="s7">Thời báo Ngân hàng, “Thủ tướng Lê Minh Hưng đề xuất ba định hướng lớn và hai sáng kiến mới…”, 28/12/2026. <a href="https://thoibaonganhang.vn/thu-tuong-le-minh-hung-de-xuat-ba-dinh-huong-lon-va-hai-sang-kien-moi-cua-viet-nam-cho-hop-tac-mekong-lan-thuong-192764.html">thoibaonganhang.vn</a></li>
+<li id="s8">Báo Chính phủ, “Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 28/12/2026”, 28/12/2026. <a href="https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-28-12-2026-102261228174423881.htm">baochinhphu.vn</a></li>
+<li id="s9">VietnamPlus, “Kinh tế 2026, dự báo 2027: Bước ngoặt tăng trưởng từ quyết sách chiến lược”, 28/12/2026. <a href="https://www.vietnamplus.vn/kinh-te-2026-du-bao-2027-buoc-ngoat-tang-truong-tu-quyet-sach-chien-luoc-post1157118.vnp">vietnamplus.vn</a></li>
+<li id="s10">Thời báo Ngân hàng, “17 km đường Vành đai 3 thông xe…”, 28/12/2026. <a href="https://thoibaonganhang.vn/17-km-duong-vanh-dai-3-thong-xe-giai-toa-cua-ngo-phia-dong-noi-san-bay-long-thanh-192761.html">thoibaonganhang.vn</a></li>
+<li id="s11">Vietstock, “Giá chung cư giảm 5-15% trong năm 2026…”, 28/12/2026. <a href="https://vietstock.vn/2026/12/gia-chung-cu-giam-5-15-trong-nam-2026-bo-xay-dung-tang-giam-sat-phong-chong-rua-tien-4220-1528159.htm">vietstock.vn</a></li>
+<li id="s12">CafeF, “Giá bất động sản giảm, áp lực ‘vốn’ đè nặng doanh nghiệp”, 28/12/2026. <a href="https://cafef.vn/gia-bat-dong-san-giam-ap-luc-von-de-nang-doanh-nghiep-188261228110842695.chn">cafef.vn</a></li>
+<li id="s13">Hànộimới, “Tỷ giá USD tại các ngân hàng đồng loạt giảm 60-70 đồng/USD”, 28/12/2026. <a href="https://hanoimoi.vn/ty-gia-usd-tai-cac-ngan-hang-dong-loat-giam-60-70-dong-usd-1772801.html">hanoimoi.vn</a></li>
+<li id="s14">Báo Tin tức, “Tỷ giá hôm nay 28/12: Giá USD và NDT đồng loạt đi xuống”, 28/12/2026. <a href="https://baotintuc.vn/ty-gia-hom-nay-2812-gia-usd-va-ndt-dong-loat-di-xuong-post1414456.html">baotintuc.vn</a></li>
+<li id="s15">CafeF, “Biến động nhân sự cấp cao tại nhiều ngân hàng”, 28/12/2026. <a href="https://cafef.vn/bien-dong-nhan-su-cap-cao-tai-nhieu-ngan-hang-188261228153036178.chn">cafef.vn</a></li>
+<li id="s16">Thời báo Ngân hàng, “Tỷ giá giảm, ngân hàng hạ lãi suất ở nhiều kỳ hạn”, 27/12/2026 (bối cảnh). <a href="https://thoibaonganhang.vn/ty-gia-giam-ngan-hang-ha-lai-suat-o-nhieu-ky-han-192733.html">thoibaonganhang.vn</a></li>
+<li id="s17">Người Quan Sát, “Thấy gì từ việc NHNN cung ứng gần 480.000 tỷ đồng qua hoán đổi ngoại tệ…”, 28/12/2026. <a href="https://nguoiquansat.vn/thay-gi-tu-viec-nhnn-cung-ung-gan-480-000-ty-dong-qua-hoan-doi-ngoai-te-dong-thoi-bom-tien-qua-omo-335612.html">nguoiquansat.vn</a></li>
+<li id="s18">Index.vn, “Lãi suất ngân hàng ngày 28/12/2026: ACB, ABBank tiếp tục giảm”, 28/12/2026. <a href="https://index.vn/tin-tuc/lai-suat-ngay-hom-nay-28-12-2026-acb-ab-bank-giam-lai-suat-tien-gui-van-phan-hoa">index.vn</a></li>
+<li id="s19">Kenh14 (dẫn An ninh tiền tệ), “Lãi suất ngân hàng 28/12…”, 28/12/2026. <a href="https://kenh14.vn/lai-suat-ngan-hang-28-12-tai-mb-vpbanktechcombank-sacombank-hdbank-agribank-vietcombank-bidv-vietinbank-215261228193250272.chn">kenh14.vn</a></li>
+<li id="s20">Báo Tin tức, “Đưa dòng vốn hướng mạnh vào sản xuất, kinh doanh, hỗ trợ tăng trưởng năm 2027”, 28/12/2026. <a href="https://baotintuc.vn/dua-dong-von-huong-manh-vao-san-xuat-kinh-doanh-ho-tro-tang-truong-nam-2027-post1414658.html">baotintuc.vn</a></li>
+<li id="s21">Thể thao 247, “Giá vàng hôm nay chiều 28/12”, 28/12/2026. <a href="https://thethao247.vn/395-gia-vang-hom-nay-chieu-28-12-gia-ban-vang-mieng-giu-moc-1344-trieu-dong-luong-c123-d453717.html">thethao247.vn</a></li>
+<li id="s22">HDBS, “Bản tin thị trường ngày 28.12.2026”, số liệu phiên 25/12/2026 (bối cảnh). <a href="https://hdbs.vn/ban-tin-thi-truong-ngay-28-12-2026/">hdbs.vn</a></li>
+<li id="s23">Nhân Dân, “Từ ngày 1/1/2027, dừng áp dụng chính sách giảm 2% thuế giá trị gia tăng”, 26/12/2026 (bối cảnh). <a href="https://nhandan.vn/tu-ngay-112027-dung-ap-dung-chinh-sach-giam-2-thue-gia-tri-gia-tang-post1013513.html">nhandan.vn</a></li>
+<li id="s24">Báo Chính phủ, “Chính phủ thay đổi lịch phổ biến một số thông tin thống kê quan trọng”, 14/1/2026 (bối cảnh). <a href="https://baochinhphu.vn/chinh-phu-thay-doi-lich-pho-bien-mot-so-thong-tin-thong-ke-quan-trong-102260114171529601.htm">baochinhphu.vn</a></li>
+</ol>
+</section>
+<footer class="colophon"><span>Bản tin Kinh tế Việt Nam</span><span>Tổng hợp để học, không phải khuyến nghị đầu tư</span></footer>
+</div>
+</body>
+</html>
