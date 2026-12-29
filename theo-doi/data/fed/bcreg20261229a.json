@@ -1,0 +1,107 @@
+{
+"id": "bcreg20261229a",
+"kind": "quy-dinh",
+"date": "2026-12-29",
+"title": "Ngưỡng tài sản để xếp loại ngân hàng nhỏ theo luật CRA được nâng cho năm 2027",
+"en": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+"who": "",
+"note": "Công bố ngày 29/12/2026, thông cáo chung của Fed và FDIC",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+"added": "2026-12-30",
+"sum": [
+"Fed và FDIC công bố ngưỡng tài sản năm 2027 dùng cho Đạo luật Tái đầu tư Cộng đồng (CRA).",
+"Ngân hàng nhỏ là nơi có tài sản dưới 1,707 tỷ USD; ngân hàng nhỏ cỡ trung là từ 426 triệu đến dưới 1,707 tỷ USD.",
+"Ngưỡng được điều chỉnh theo mức tăng 3,49% của chỉ số giá CPI-W, áp dụng từ 1/1 đến 31/12/2027."
+],
+"q": "Nếu giá cả tăng mà ngưỡng tài sản đứng yên, số ngân hàng được xếp là \"nhỏ\" sẽ thay đổi thế nào?",
+"hint": [
+"Lời Fed: ngưỡng được điều chỉnh hằng năm theo thay đổi bình quân của CPI-W, một thước đo lạm phát.",
+"Suy luận: nếu ngưỡng đứng yên, tài sản của ngân hàng phình theo giá cả sẽ dần vượt ngưỡng, nên số ngân hàng \"nhỏ\" ít đi dù quy mô thực không đổi.",
+"Với dòng tiền: không liên quan. Đây là quy định về cách chấm điểm ngân hàng phục vụ cộng đồng, không chạm tới vốn, thanh khoản, dự trữ hay repo.",
+"Con số 3,49% là mức điều chỉnh theo công thức của CRA, không phải một nhận định của Fed về lãi suất."
+],
+"parts": [
+{
+"t": "h",
+"x": "Thông báo"
+},
+{
+"t": "s",
+"s": [
+[
+"Hội đồng Thống đốc Fed và Tổng công ty Bảo hiểm Tiền gửi Liên bang (FDIC) hôm nay công bố các ngưỡng tài sản cập nhật cho năm 2027 của “ngân hàng nhỏ” và “ngân hàng nhỏ cỡ trung” theo Đạo luật Tái đầu tư Cộng đồng (CRA), căn cứ các quy định CRA hiện đang áp dụng của hai cơ quan.",
+"The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds under their currently applicable CRA regulations."
+]
+]
+},
+{
+"t": "h",
+"x": "CRA là gì"
+},
+{
+"t": "s",
+"s": [
+[
+"Các quy định CRA đặt ra khuôn khổ và tiêu chí để các cơ quan liên quan đánh giá kết quả của một tổ chức tài chính trong việc đáp ứng nhu cầu tín dụng của toàn bộ cộng đồng nơi mình hoạt động, gồm cả các khu dân cư thu nhập thấp và trung bình, phù hợp với hoạt động an toàn và lành mạnh.",
+"The CRA regulations establish the framework and criteria by which the relevant agencies assess a financial institution's record of meeting the credit needs of its entire community, including low- and moderate-income neighborhoods, consistent with safe and sound operations."
+],
+[
+"Các tổ chức tài chính được đánh giá theo những quy trình kiểm tra CRA khác nhau, tùy theo phân loại quy mô tài sản.",
+"Financial institutions are evaluated under different CRA examination procedures based upon their asset-size classification."
+],
+[
+"Các ngưỡng tài sản được điều chỉnh hằng năm dựa trên mức thay đổi bình quân của Chỉ số giá tiêu dùng dành cho người làm công ăn lương và nhân viên văn phòng ở thành thị (CPI-W), một thước đo lạm phát.",
+"The asset-size thresholds are adjusted annually based on the average change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), which is a measure of inflation."
+]
+]
+},
+{
+"t": "h",
+"x": "Ngưỡng mới"
+},
+{
+"t": "s",
+"s": [
+[
+"Do CPI-W tăng 3,49 phần trăm trong giai đoạn kết thúc vào tháng 11/2026, các ngưỡng tài sản CRA đối với ngân hàng nhỏ và ngân hàng nhỏ cỡ trung được điều chỉnh như sau:",
+"As a result of the 3.49 percent increase in the CPI-W for the period ending in November 2026, the CRA asset-size thresholds for small banks and intermediate small banks are adjusted as follows:"
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Ngân hàng nhỏ là tổ chức có tài sản dưới 1,707 tỷ USD tại ngày 31/12 của một trong hai năm dương lịch liền trước.",
+"A small bank is an institution that, as of December 31 of either of the prior two calendar years, had assets of less than $1.707 billion."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Ngân hàng nhỏ cỡ trung là tổ chức có tài sản ít nhất 426 triệu USD tại ngày 31/12 của cả hai năm dương lịch liền trước, và dưới 1,707 tỷ USD tại ngày 31/12 của một trong hai năm dương lịch liền trước.",
+"An intermediate small bank is an institution with assets of at least $426 million as of December 31 of both of the prior two calendar years and less than $1.707 billion as of December 31 of either of the prior two calendar years."
+]
+]
+},
+{
+"t": "h",
+"x": "Hiệu lực"
+},
+{
+"t": "s",
+"s": [
+[
+"Các ngưỡng này có hiệu lực từ ngày 1/1/2027 đến hết ngày 31/12/2027.",
+"These thresholds are in effect from January 1, 2027 through December 31, 2027."
+],
+[
+"Danh sách các ngưỡng tài sản hiện hành và trước đây có tại đây.",
+"A list of the current and historical asset-size thresholds is available here."
+]
+]
+}
+]
+}
