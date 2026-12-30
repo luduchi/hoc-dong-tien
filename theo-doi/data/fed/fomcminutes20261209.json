@@ -1,0 +1,439 @@
+{
+"id": "fomcminutes20261209",
+"kind": "bien-ban",
+"date": "2026-12-30",
+"title": "Biên bản họp tháng 12/2026: tất cả ủng hộ nâng lãi, gần như tất cả thấy còn phải nâng tiếp",
+"en": "Minutes of the Federal Open Market Committee",
+"who": "",
+"note": "Họp 8–9/12/2026, công bố 30/12/2026 (rạng sáng 31/12 giờ Việt Nam)",
+"url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+"added": "2026-12-31",
+"sum": [
+"Tất cả người tham dự ủng hộ nâng 0,25 điểm % lên 4,00–4,25%. Phiếu là 12–0.",
+"Gần như tất cả cho rằng nâng thêm nhiều khả năng sẽ thích hợp. Một hai người thấy nâng hẳn 0,50 điểm % cũng có phần hợp lý.",
+"Fed mua lại tín phiếu để quản lý dự trữ, 10 tỷ USD cho kỳ tới, sau bốn kỳ bằng 0, vì dự trữ có vẻ đã về giữa vùng dồi dào."
+],
+"q": "Suốt bốn kỳ trước, Fed không mua tín phiếu để quản lý dự trữ. Tháng 12 Fed định mua lại 10 tỷ USD. Điều gì trên thị trường tiền tệ đã đổi, và Fed mua như vậy có phải là nới lỏng không?",
+"hint": [
+"Lời Fed: dự trữ trước đây gần mép trên của vùng dồi dào, nay có vẻ ở giữa vùng. Muốn giữ ở đó thì phải bù cho phần nợ phải trả ngoài dự trữ đang tăng.",
+"Lời Fed: lãi thị trường ngắn hạn tăng vài điểm cơ bản, bình quân cao hơn IORB một chút. TGCR bình quân cao hơn IORB 1 điểm cơ bản. Cuối tháng 11, công cụ repo thường trực (SRP) được dùng đáng kể.",
+"Suy luận: đây là mua để giữ lượng dự trữ, không phải để hạ lãi. Cùng cuộc họp đó Fed nâng lãi, nên hai việc đi song song mà không mâu thuẫn.",
+"Fed dự kiến dự trữ giảm nhiều quanh mùa thuế tháng 4 nhưng có vẻ không xuống dưới mức dồi dào. Đây là mốc đáng theo dõi ở ô TGA và ô dự trữ.",
+"So với biên bản tháng 10: nhóm ủng hộ nâng đi từ “some” lên “all”. Cụm “almost all” về việc nâng tiếp thì vẫn giữ nguyên."
+],
+"parts": [
+{
+"t": "h",
+"x": "Thị trường kỳ vọng gì về lãi suất"
+},
+{
+"t": "s",
+"s": [
+[
+"Người quản lý lưu ý rằng đường đi kỳ vọng của lãi suất quỹ liên bang suy ra từ thị trường, tính chung, ít thay đổi kể từ cuộc họp tháng 10 của Ủy ban, và gần khớp với ba lần nâng khung mục tiêu, mỗi lần 25 điểm cơ bản, cho đến cuối năm 2027.",
+"The manager noted that the market-implied expected path of the federal funds rate had changed little, on net, since the Committee's October meeting and was roughly consistent with three 25 basis point increases in the target range through late 2027."
+],
+[
+"Kỳ vọng thị trường cho thấy một lần nâng 25 điểm cơ bản tại cuộc họp này và các lần nâng tiếp theo trong quý 1 và quý 2 năm 2027.",
+"Market expectations suggested a 25 basis point increase at the current meeting and further hikes during the first and second quarters of 2027."
+],
+[
+"Kỳ vọng lãi suất chính sách trong Khảo sát Kỳ vọng Thị trường của Bàn giao dịch cũng ít thay đổi, và đường lãi suất trong khảo sát thấp hơn một chút so với đường suy ra từ thị trường.",
+"Policy rate expectations reported in the Open Market Desk Survey of Market Expectations were also little changed, and the survey's rate trajectory was somewhat below the market-implied path."
+],
+[
+"Đường đi có khả năng xảy ra nhất theo khảo sát cho thấy hai lần nâng lãi, một lần tại cuộc họp này và một lần nữa vào tháng 3/2027.",
+"The survey's modal path indicated two rate increases, one at this meeting and another in March 2027."
+],
+[
+"Người trả lời ở mức giữa dự kiến ba lần giảm lãi suất chính sách trong hai năm 2028 và 2029.",
+"The median respondent expected three policy rate reductions over 2028 and 2029."
+],
+[
+"Một phần đáng kể của chênh lệch giữa đường lãi suất của thị trường và của khảo sát có vẻ phản ánh phần bù kỳ hạn nằm trong giá thị trường.",
+"A substantial portion of the discrepancy between the market and survey rate paths appeared to reflect a term premium embedded in market pricing."
+]
+]
+},
+{
+"t": "h",
+"x": "Thị trường tiền tệ"
+},
+{
+"t": "s",
+"s": [
+[
+"Về thị trường tiền tệ, người quản lý lưu ý rằng các lãi suất chủ chốt trên thị trường vốn ngắn hạn đã tăng vài điểm cơ bản trong kỳ giữa hai cuộc họp, lên mức bình quân cao hơn một chút so với lãi trả cho dự trữ (IORB), trong khi lãi suất quỹ liên bang hiệu dụng (EFFR) nhích lên 1 điểm cơ bản.",
+"With regard to money markets, the manager noted that key interest rates in short-term funding markets had risen several basis points over the intermeeting period to average somewhat above the interest on reserve balances (IORB) rate, while the effective federal funds rate (EFFR) had moved up 1 basis point."
+],
+[
+"Người quản lý cho rằng lãi thị trường tăng do nhiều yếu tố, gồm lượng phát hành nợ lớn của Kho bạc Mỹ và tác động cuối tháng cộng dồn với kỳ nghỉ Lễ Tạ ơn.",
+"The manager attributed the increases in market rates to various factors, including high levels of debt issuance by the U.S. Treasury and month-end effects compounded by the Thanksgiving holiday."
+],
+[
+"Lãi repo cao hơn quanh thời điểm cuối tháng 11 đã khiến các nghiệp vụ repo thường trực (SRP) được sử dụng đáng kể.",
+"Higher repurchase agreement (repo) rates around the end of November prompted significant usage of standing repo (SRP) operations."
+],
+[
+"Người quản lý lưu ý rằng việc sử dụng này là diễn biến đáng khích lệ đối với việc thực thi chính sách tiền tệ.",
+"The manager noted that this usage was an encouraging development for the implementation of monetary policy."
+],
+[
+"Mức sử dụng tăng lên dù lãi repo không đặc biệt cao, và điều đó gợi ý rằng các bên đã sẵn lòng dùng SRP hơn.",
+"Increased willingness to draw on the SRP was suggested by the fact that the rise in usage occurred despite repo rates not being especially elevated."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Điều kiện trên thị trường vốn ngắn hạn tiếp tục ổn định.",
+"Conditions in short-term funding markets continued to be stable."
+],
+[
+"Ở thị trường có tài sản bảo đảm, lãi suất repo ba bên có tài sản bảo đảm chung (TGCR) bình quân cao hơn IORB 1 điểm cơ bản.",
+"In secured markets, the Tri-Party General Collateral Rate averaged 1 basis point above the IORB rate."
+],
+[
+"Lãi có tài sản bảo đảm tăng quanh cuối tháng 10 và cuối tháng 11, phản ánh lượng phát hành lớn của Kho bạc và áp lực cuối tháng thường thấy, trong đó đợt tăng tháng 11 dẫn tới mức sử dụng SRP đáng kể.",
+"Secured rates rose around the October and November month-ends, reflecting considerable Treasury issuance and typical month-end pressures, with the November increase leading to material take-up of SRP operations."
+],
+[
+"Ở thị trường không có tài sản bảo đảm, EFFR tăng 1 điểm cơ bản vào cuối kỳ giữa hai cuộc họp, lên mức thấp hơn IORB 1 điểm cơ bản.",
+"In unsecured markets, the EFFR rose 1 basis point late in the intermeeting period to 1 basis point below the IORB rate."
+],
+[
+"Chênh lệch lãi thương phiếu qua đêm cũng tăng quanh cuối tháng 10 và cuối tháng 11, trong bối cảnh chênh lệch lãi repo cao hơn một chút.",
+"Overnight commercial paper spreads also increased around the October and November month-ends amid somewhat higher repo spreads."
+]
+]
+},
+{
+"t": "h",
+"x": "Dự trữ: Fed mua lại tín phiếu"
+},
+{
+"t": "s",
+"s": [
+[
+"Người quản lý lưu ý rằng lượng mua để quản lý dự trữ (RMP) của Cục Dự trữ Liên bang đã được giữ bằng không trong bốn kỳ mua hằng tháng trước đó, phản ánh điều kiện thị trường tiền tệ nhìn chung dễ chịu và dự trữ ở gần mép trên của các ước tính về mức dồi dào.",
+"The manager noted that the Federal Reserve's reserve management purchases (RMPs) had been held at zero over the preceding four monthly purchasing periods, reflecting generally soft money market conditions and reserves being near the upper end of estimates of their ample level."
+],
+[
+"Tuy nhiên, trong kỳ sắp tới, Bàn giao dịch dự định thực hiện 10 tỷ USD RMP.",
+"For the coming period, however, the Desk planned to conduct $10 billion of RMPs."
+],
+[
+"Vì dự trữ có vẻ đang ở giữa vùng dồi dào, người quản lý đánh giá rằng muốn giữ dự trữ ở đó thì cần bù lại tác động lên tổng dự trữ của việc các khoản nợ phải trả ngoài dự trữ của Cục Dự trữ Liên bang tăng lên.",
+"Because reserves appeared to be in the middle of the ample range, the manager judged that keeping them there would require offsetting the effect on total reserves of growth in the Federal Reserve's nonreserve liabilities."
+],
+[
+"Các giao dịch mua này cũng có thể đem lại một chút bảo hiểm trước áp lực cuối năm lớn ngoài dự kiến, dù việc sử dụng SRP vẫn là cách hóa giải hiệu quả nhất.",
+"Those purchases might also provide some modest insurance against excessive unexpected year-end pressures, although SRP usage remained the most effective antidote."
+],
+[
+"Người quản lý cũng lưu ý rằng dù dự trữ được dự báo giảm đáng kể quanh mùa thuế vào tháng 4, có vẻ ít khả năng dự trữ xuống dưới mức dồi dào.",
+"The manager also noted that although reserves were projected to decline substantially around tax season in April, they did not appear likely to dip below ample levels."
+],
+[
+"Người quản lý nhắc lại rằng RMP trong tương lai có thể được điều chỉnh thích hợp theo điều kiện thay đổi.",
+"The manager reiterated that future RMPs could be adjusted appropriately in light of evolving conditions."
+]
+]
+},
+{
+"t": "h",
+"x": "Kinh tế và lạm phát theo bộ phận chuyên môn"
+},
+{
+"t": "tom",
+"x": "Lạm phát PCE 12 tháng tăng lên 3,8% trong tháng 10, lạm phát lõi lên 3,3%. Thất nghiệp tháng 11 giảm còn 4,0%, việc làm tăng bình quân khoảng 60.000 mỗi tháng trong sáu tháng. GDP quý 3 tăng mạnh. Cổ phiếu công nghệ giảm vì thị trường đánh giá lại rủi ro lợi nhuận của ngành AI, còn chỉ số USD lên cao nhất kể từ tháng 4/2025. Dự báo lạm phát của bộ phận chuyên môn cao hơn lần tháng 10. Họ dự kiến lạm phát giảm rõ trong 2027 và về khoảng 2% vào năm 2029, nhưng coi rủi ro nghiêng về phía cao hơn."
+},
+{
+"t": "h",
+"x": "Lạm phát hiện tại"
+},
+{
+"t": "s",
+"s": [
+[
+"Những người tham dự nhận thấy lạm phát vẫn ở mức cao và ba tháng số liệu lạm phát gần nhất đều cao hơn dự kiến.",
+"Participants observed that inflation remained elevated and that the most recent three months of inflation data had come in higher than expected."
+],
+[
+"Những người tham dự [[nhìn chung|generally]] nhận thấy nhu cầu đối với các đầu vào dùng cho làn sóng xây trung tâm dữ liệu đang đẩy giá hàng hóa và dịch vụ liên quan lên.",
+"Participants generally observed that the demand for inputs used in the data center buildout was driving up prices for related goods and services."
+],
+[
+"[[Phần lớn người tham dự|Most participants]] đánh giá rằng giá năng lượng cao tiếp tục góp phần vào lạm phát.",
+"Most participants assessed that high energy prices continued to contribute to inflation."
+],
+[
+"[[Vài người tham dự|A few participants]] lưu ý rằng số liệu gần đây có vẻ cho thấy các đợt tăng thuế quan trước đó tiếp tục truyền thêm vào giá.",
+"A few participants noted that recent data appeared to show additional pass-through to prices of earlier increases in tariffs."
+],
+[
+"[[Quá nửa số người tham dự|A majority of participants]] nhấn mạnh rằng lạm phát có tính lan rộng.",
+"A majority of participants emphasized that inflation was broad based."
+],
+[
+"[[Nhiều người tham dự|Many participants]] nhận thấy tốc độ tăng giá của dịch vụ lõi ngoài nhà ở vẫn cao.",
+"Many participants observed that the rate of price increases in core services excluding housing remained elevated."
+],
+[
+"[[Dăm người|Several]] coi diễn biến này chủ yếu do áp lực giá gắn với năng lượng, thuế quan hoặc làn sóng xây trung tâm dữ liệu, trong khi [[vài người khác|a few others]] cho rằng nó có thể là dấu hiệu của áp lực cầu rộng hơn.",
+"Several viewed this development as being primarily due to price pressures associated with energy, tariffs, or the data center buildout, while a few others suggested that it could indicate broader demand pressures."
+]
+]
+},
+{
+"t": "h",
+"x": "Kỳ vọng lạm phát"
+},
+{
+"t": "s",
+"s": [
+[
+"Những người tham dự [[nhìn chung|generally]] đánh giá kỳ vọng lạm phát trung và dài hạn tiếp tục phù hợp với mục tiêu 2% của Ủy ban.",
+"Participants generally assessed that medium- and longer-term inflation expectations continued to be consistent with the Committee's 2 percent goal."
+],
+[
+"[[Nhiều người tham dự|Many participants]] lo rằng lạm phát cao có thể đang ăn sâu, khi cách định giá của doanh nghiệp thay đổi để phản ứng với áp lực chi phí và lạm phát kéo dài.",
+"Many participants worried that elevated inflation may be becoming entrenched as firms' price-setting behavior shifted in response to the persistence of cost pressures and price inflation."
+],
+[
+"[[Nhiều người tham dự|Many participants]] nhấn mạnh rằng các đầu mối doanh nghiệp của họ cho biết chi phí tăng ở nhiều loại hàng hóa và dịch vụ, và các doanh nghiệp cho biết đang tìm cách giữ biên lợi nhuận bằng tăng giá, thay đổi hợp đồng hoặc cách mua hàng.",
+"Many participants emphasized that their business contacts reported increased costs across a range of goods and services and that firms indicated they were seeking to preserve margins through price increases, changes in contracts, or procurement practices."
+],
+[
+"[[Một hai người tham dự|A couple of participants]] nhận xét rằng nếu kỳ vọng lạm phát dài hạn tăng lên, có thể sẽ là quá muộn để chính sách tiền tệ lập lại ổn định giá cả mà không gây tổn thất kinh tế lớn.",
+"A couple of participants remarked that if longer-term inflation expectations were to move higher, it may be too late for monetary policy to reestablish price stability without large economic costs."
+],
+[
+"[[Một hai người tham dự|A couple of participants]] nhận thấy chương trình Harvest Fuel Relief của liên bang (hỗ trợ nhiên liệu mùa thu hoạch) đã giúp bù một phần tác động của giá nhiên liệu cao hơn trong ngành nông nghiệp.",
+"A couple of participants observed that the federal Harvest Fuel Relief program had helped offset the effects of higher fuel prices in the agricultural sector."
+]
+]
+},
+{
+"t": "h",
+"x": "Lạm phát sắp tới"
+},
+{
+"t": "s",
+"s": [
+[
+"Những người tham dự dự kiến lạm phát vẫn cao trong ngắn hạn nhưng sẽ giảm dần về 2% nếu chính sách tiền tệ thích hợp.",
+"Participants expected inflation to remain elevated in the near term but to decline gradually to 2 percent under appropriate monetary policy."
+],
+[
+"Do thị trường năng lượng toàn cầu vẫn chưa trở lại bình thường, nhu cầu đầu tư AI vẫn mạnh và có thuế quan mới được công bố trong kỳ giữa hai cuộc họp, những người tham dự [[nhìn chung|generally]] đánh giá rằng áp lực lạm phát nhiều khả năng sẽ tiếp diễn trong ngắn hạn.",
+"With global energy markets still not normalized, AI investment demand still strong, and new tariffs announced over the intermeeting period, participants generally assessed that the inflationary pressures would likely continue in the near term."
+],
+[
+"[[Phần lớn người tham dự|Most participants]] lưu ý rằng giá nhiên liệu hoặc hàng hóa cơ bản đã giảm từ tháng 10, dù vẫn ở mức cao.",
+"Most participants noted that fuel or commodity prices had dropped since October, though prices remained elevated."
+],
+[
+"[[Dăm người tham dự|Several participants]] nhấn mạnh rằng các đầu mối và doanh nghiệp được khảo sát dự kiến chi phí đầu vào sẽ còn tăng nhanh sang năm sau.",
+"Several participants emphasized that contacts and business survey respondents expected input cost growth to remain high into next year."
+],
+[
+"[[Nhiều người tham dự|Many participants]] lưu ý rằng khả năng định giá của doanh nghiệp hiện cao, trong bối cảnh nhu cầu mạnh, tỷ lệ cộng lãi tăng, và có các ghi nhận rằng doanh nghiệp tin hơn vào việc người tiêu dùng sẵn lòng chịu phần chi phí tăng.",
+"Many participants noted that firms' pricing power was currently high amid robust demand, rising markups, and reports of companies' increased confidence about consumer willingness to absorb cost increases."
+],
+[
+"[[Vài người tham dự khác|A few other participants]] lưu ý rằng mức chuyển chi phí sang giá bán có lẽ sẽ khác nhau giữa các doanh nghiệp, và độ nhạy của người tiêu dùng với giá vẫn là một yếu tố kìm hãm quan trọng, nhất là với doanh nghiệp phục vụ hộ thu nhập thấp và trung bình.",
+"A few other participants noted that cost pass-through to prices would likely vary across firms and that consumer price sensitivity remained an important restraining factor, particularly for businesses serving low- and middle-income households."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"[[Gần như tất cả người tham dự|Almost all participants]] coi rủi ro lạm phát là cao và nghiêng về phía tăng.",
+"Almost all participants viewed inflation risks as elevated and tilted to the upside."
+],
+[
+"Các rủi ro có thể làm lạm phát cao hơn được nêu gồm thuế quan cao hơn, năng lượng và địa chính trị, áp lực giá thêm từ làn sóng xây trung tâm dữ liệu, nguy cơ lạm phát tăng dai dẳng qua các quyết định định giá, và lương tăng nhanh hơn dự kiến.",
+"Potential upside risks mentioned included higher tariffs, energy and geopolitics, additional price pressures from the data center buildout, the risk of a persistent rise in inflation through price-setting decisions, and higher-than-expected wage growth."
+],
+[
+"[[Vài người tham dự|A few participants]] ngày càng nghiêng về quan điểm rằng các số liệu lạm phát cao gần đây giữa lúc tăng trưởng mạnh một phần do tổng cầu cao, điều có thể hàm ý áp lực lạm phát dai dẳng hơn.",
+"A few participants were increasingly of the view that recent elevated inflation readings amid strong growth were driven in part by high aggregate demand, possibly implying more persistent inflation pressures."
+],
+[
+"[[Một hai người tham dự|A couple of participants]] cho rằng các cú sốc cầu có thể gây lạm phát đặc biệt mạnh nếu những hạn chế về nguồn cung hiện làm đường tổng cung của nền kinh tế dốc hơn bình thường.",
+"A couple of participants suggested that demand shocks could be particularly inflationary if supply constraints were currently making the economy's aggregate supply curve steeper than normal."
+]
+]
+},
+{
+"t": "h",
+"x": "Việc làm, tài chính và tăng trưởng"
+},
+{
+"t": "tom",
+"x": "Những người tham dự nhìn chung coi thị trường lao động ổn định và gần mức việc làm tối đa; nhiều người thấy thị trường này có thể đã vững lên một chút. Họ nhìn chung thấy điều kiện tài chính đã thắt lại trong những tháng gần đây, do lãi vay tư nhân cao hơn, thị trường biến động hơn và USD mạnh hơn. Trong số người bàn về mức độ, không ai coi điều kiện tài chính nói chung là đang kìm hãm kinh tế. Kinh tế vẫn mở rộng mạnh nhờ tiêu dùng, đầu tư và năng suất. Phần lớn thấy rủi ro đối với tăng trưởng và việc làm nhìn chung cân bằng."
+},
+{
+"t": "h",
+"x": "Bàn về lãi suất: vì sao nâng"
+},
+{
+"t": "s",
+"s": [
+[
+"Khi xem xét chính sách tiền tệ tại cuộc họp này, [[tất cả người tham dự|all participants]] ủng hộ nâng khung mục tiêu của lãi suất quỹ liên bang thêm 1/4 điểm phần trăm, lên 4 đến 4,25%, để giúp lạm phát trở lại mục tiêu một cách kịp thời.",
+"In their consideration of monetary policy at this meeting, all participants supported raising the target range for the federal funds rate 1/4 percentage point to 4 to 4-1/4 percent to help support a timely return of inflation to its target."
+],
+[
+"Những người tham dự [[nhìn chung|generally]] lưu ý rằng hoạt động kinh tế tiếp tục mở rộng mạnh và điều kiện thị trường lao động nhìn chung vẫn cân bằng.",
+"Participants generally noted that economic activity had continued to expand strongly and that labor market conditions remained broadly balanced."
+],
+[
+"[[Phần lớn người tham dự|Most participants]] đánh giá rằng tiến triển đưa lạm phát xuống mục tiêu 2% của Ủy ban đã chững lại.",
+"Most participants assessed that progress on lowering inflation toward the Committee's 2 percent goal had stalled."
+],
+[
+"[[Nhiều người tham dự|Many participants]] lưu ý rằng áp lực giá vẫn dai dẳng, và [[dăm người tham dự|several participants]] cũng lưu ý rằng áp lực giá gần đây đã lan rộng hơn giữa các ngành.",
+"Many participants noted that price pressures had remained persistent, and several participants also noted that recent price pressures had become more widespread across sectors."
+],
+[
+"[[Nhiều người tham dự|Many participants]] nhận thấy điều kiện tài chính đã thắt lại đôi chút từ cuộc họp FOMC trước nhưng, tính chung, không kìm hãm tổng cầu.",
+"Many participants observed that financial conditions had tightened somewhat since the previous FOMC meeting but, on balance, were not restraining aggregate demand."
+],
+[
+"[[Dăm người tham dự|Several participants]] cho biết họ đã nâng ước tính về lãi suất trung tính do nhu cầu đầu tư và tăng năng suất mạnh, và đánh giá rằng cần lãi suất chính sách cao hơn để đạt lập trường đủ thắt chặt.",
+"Several participants noted that they had raised their estimates of the neutral rate in response to strong investment demand and productivity growth and assessed that a higher policy rate would be needed to achieve a sufficiently restrictive policy stance."
+],
+[
+"[[Gần như tất cả người tham dự|Almost all participants]] nhận định rằng theo kịch bản họ cho là dễ xảy ra nhất, thắt chặt chính sách là cần thiết, trong khi [[dăm người|several]] cũng coi việc nâng lãi là thận trọng trước nguy cơ áp lực lạm phát lan rộng có thể dai dẳng hơn dự kiến.",
+"Almost all participants judged that policy firming was necessary under their modal outlooks, while several also viewed the increase in the policy rate as prudent in light of the risk that broad-based inflation pressures could prove more persistent than anticipated."
+],
+[
+"[[Dăm người tham dự|Several participants]] nhấn mạnh rằng chính sách tiền tệ thắt chặt sẽ giúp tiết chế áp lực cầu và hạn chế nguy cơ cầu vượt cung, góp phần gây áp lực lạm phát rộng hơn.",
+"Several participants emphasized that monetary policy restraint would help moderate demand pressures and limit the risk that demand would outpace supply and contribute to broader inflation pressures."
+],
+[
+"[[Một số người tham dự|Some participants]] nhận định rằng lãi suất chính sách cao hơn sẽ giúp hạn chế nguy cơ lạm phát cao ăn sâu, và do đó giảm nguy cơ kỳ vọng lạm phát dài hạn mất neo.",
+"Some participants judged that a higher policy rate would help limit the risk that elevated inflation would become entrenched and would therefore lower the risk of longer-term inflation expectations becoming unanchored."
+],
+[
+"[[Một hai người tham dự|A couple of participants]] cũng nhấn mạnh rằng chính sách thắt chặt có thể giúp hạn chế nguy cơ các đợt tăng giá do sốc cung trở nên dai dẳng hơn hoặc lan sang lạm phát chung.",
+"A couple of participants also emphasized that policy restraint could help limit the risk that price increases due to supply shocks would become more persistent or spill over into broader inflation."
+]
+]
+},
+{
+"t": "h",
+"x": "Bàn về lãi suất: 25 hay 50 điểm cơ bản"
+},
+{
+"t": "s",
+"s": [
+[
+"[[Một số người tham dự|Some participants]] lưu ý rằng mức nâng 25 điểm cơ bản tại cuộc họp này sẽ cho phép Ủy ban tiếp tục đánh giá tác động của thắt chặt chính sách lên kinh tế và thị trường tài chính, nhất là khi triển vọng còn bất định.",
+"Some participants noted that a 25 basis point increase at this meeting would allow the Committee to continue to assess the effects of policy tightening on the economy and financial markets, particularly in light of uncertainty surrounding the outlook."
+],
+[
+"[[Không ít người tham dự|A number of participants]] cũng nhận thấy Bản tóm tắt Dự phóng Kinh tế (SEP) sẽ giúp truyền đạt thông điệp rằng nhiều khả năng cần thắt chặt chính sách thêm, và sẽ cho phép Ủy ban nâng khung mục tiêu từ từ.",
+"A number of participants also observed that the SEP would help convey the message that further policy firming was likely to be needed and would allow the Committee to proceed with gradual increases in the target range."
+],
+[
+"[[Dăm người tham dự|Several participants]] bàn về cách tốt nhất để truyền đạt những gì Ủy ban đã rút ra từ số liệu nhận được trong kỳ giữa hai cuộc họp, và nhận thấy việc ghi nhận các diễn biến liên quan trong thông cáo sau họp có thể giúp làm rõ lý do của hành động chính sách.",
+"Several participants discussed the best way of communicating what the Committee had learned from the data received over the intermeeting period and observed that acknowledging relevant developments in the postmeeting statement could help clarify the rationale for the policy action."
+],
+[
+"[[Một hai người tham dự|A couple of participants]] cho biết họ thấy mức nâng 50 điểm cơ bản tại cuộc họp này cũng có phần hợp lý, nhưng quyết định rằng mức nâng 25 điểm cơ bản tại cuộc họp này là thích hợp.",
+"A couple of participants indicated that they saw some merit in an increase of 50 basis points in the target range at this meeting but decided that an increase of 25 basis points at this meeting was appropriate."
+]
+]
+},
+{
+"t": "h",
+"x": "Sắp tới sẽ thế nào"
+},
+{
+"t": "s",
+"s": [
+[
+"Về triển vọng chính sách tiền tệ sau cuộc họp này, [[gần như tất cả người tham dự|almost all participants]] nhận định rằng theo kịch bản cơ sở của họ, việc nâng thêm khung mục tiêu của lãi suất quỹ liên bang nhiều khả năng sẽ là thích hợp.",
+"With regard to the outlook for monetary policy beyond the current meeting, almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks."
+],
+[
+"[[Một số người tham dự|Some participants]] cho biết họ đã nâng đánh giá về đường đi thích hợp của lãi suất chính sách so với bản nộp cho SEP tháng 9, phản ánh hoạt động kinh tế mạnh hơn, áp lực lạm phát rộng hơn và dai dẳng hơn, và rủi ro lạm phát cao hơn.",
+"Some participants noted that they had raised their assessments of the appropriate policy rate path relative to their submissions to the September SEP, reflecting stronger economic activity, broader and more persistent inflation pressures, and upside risks to inflation."
+],
+[
+"[[Một hai người tham dự|A couple of participants]] nhận định rằng các mức nâng lớn hơn 25 điểm cơ bản có thể trở nên thích hợp nếu lạm phát không cho thấy tiến triển thuyết phục về 2%.",
+"A couple of participants judged that increases in the target range larger than 25 basis points could become appropriate if inflation failed to show convincing progress toward 2 percent."
+],
+[
+"Những người tham dự lưu ý rằng còn nhiều bất định về mức độ mà giá năng lượng thấp hơn hoặc đầu tư trung tâm dữ liệu chậm lại có thể giúp giảm lạm phát.",
+"Participants noted considerable uncertainty about the extent to which lower energy prices or a moderation in investment related to the data center buildout could help reduce inflation."
+],
+[
+"Những người tham dự cũng nêu các rủi ro làm hoạt động kinh tế yếu đi, gắn với việc đánh giá lại triển vọng ngành công nghệ, biến động thị trường tài chính hoặc diễn biến địa chính trị.",
+"Participants also cited downside risks to activity associated with a reassessment of technology-sector prospects, financial market volatility, or geopolitical developments."
+],
+[
+"[[Vài người tham dự|A few participants]] lưu ý rằng một lập trường chính sách tiền tệ đủ thắt chặt để đạt mục tiêu lạm phát 2% của Ủy ban một cách kịp thời có thể đi kèm với việc thị trường lao động yếu đi phần nào.",
+"A few participants noted that a monetary policy stance sufficiently restrictive to achieve the Committee's 2 percent objective for inflation in a timely manner may be associated with some softening in labor market conditions."
+],
+[
+"[[Không ít người tham dự|A number of participants]] cũng lưu ý rằng các sự cố an ninh mạng có thể làm trầm trọng thêm những rủi ro giảm khác, hoặc nhấn mạnh sự sẵn sàng vận hành và việc theo dõi kỹ hơn số liệu hệ thống thanh toán.",
+"A number of participants also noted that cybersecurity incidents could exacerbate other downside risks or emphasized operational readiness and enhanced monitoring of payment system data."
+],
+[
+"Những người tham dự nhấn mạnh rằng các quyết định trong tương lai sẽ phụ thuộc vào toàn bộ thông tin nhận được, triển vọng đang thay đổi và cán cân rủi ro đối với các mục tiêu trong nhiệm vụ kép của Ủy ban.",
+"Participants emphasized that future decisions would depend on the totality of incoming information, the evolving outlook, and the balance of risks to the Committee's dual-mandate goals."
+]
+]
+},
+{
+"t": "h",
+"x": "Quyết định và bỏ phiếu"
+},
+{
+"t": "s",
+"s": [
+[
+"Nhằm thực hiện các mục tiêu trong nhiệm vụ kép của Ủy ban, [[tất cả thành viên|all members]] đồng ý nâng khung mục tiêu của lãi suất quỹ liên bang thêm 1/4 điểm phần trăm, lên 4 đến 4,25%, và tái khẳng định chính sách duy trì dự trữ dồi dào trong hệ thống ngân hàng của FOMC.",
+"In support of the Committee's dual-mandate goals, all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 4 to 4-1/4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system."
+],
+[
+"Các thành viên lưu ý rằng thị trường lao động ổn định và hoạt động kinh tế tiếp tục tăng trưởng vững nhờ chi tiêu trong nước bền bỉ, trong khi lạm phát vẫn cao so với mục tiêu 2% của Ủy ban.",
+"Members noted that the labor market was stable and that solid growth in economic activity continued amid resilient domestic spending, while inflation remained elevated relative to the Committee's 2 percent goal."
+],
+[
+"Ủy ban nhấn mạnh quyết tâm đạt các mục tiêu trong nhiệm vụ kép bằng cách nêu trong thông cáo sau họp rằng Ủy ban “sẽ mang lại ổn định giá cả”.",
+"The Committee underlined its continuing resolve to achieve its dual-mandate goals by indicating in its postmeeting statement that it \"will deliver price stability.\""
+],
+[
+"Các thành viên đồng ý rằng hành động chính sách này sẽ hỗ trợ lạm phát trở lại mục tiêu 2% của Ủy ban một cách kịp thời.",
+"Members agreed that the policy action taken would support a timely return of inflation to the Committee's 2 percent goal."
+]
+]
+},
+{
+"t": "s",
+"s": [
+[
+"Phù hợp với quyết định của Ủy ban nâng khung mục tiêu của lãi suất quỹ liên bang lên 4 đến 4,25%, Hội đồng Thống đốc Cục Dự trữ Liên bang bỏ phiếu nhất trí nâng lãi trả cho số dư dự trữ lên 4,15%, có hiệu lực từ ngày 10/12/2026.",
+"Consistent with the Committee's decision to raise the target range for the federal funds rate to 4 to 4-1/4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026."
+],
+[
+"Hội đồng Thống đốc Cục Dự trữ Liên bang bỏ phiếu nhất trí thông qua việc nâng lãi suất tín dụng cấp một thêm 1/4 điểm phần trăm, lên 4,25%, có hiệu lực từ ngày 10/12/2026.",
+"The Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.25 percent, effective December 10, 2026."
+]
+]
+},
+{
+"t": "tom",
+"x": "Chỉ thị cho Bàn giao dịch: repo thường trực ở lãi 4,25%; reverse repo qua đêm (ON RRP) ở lãi 4,0%, tối đa 160 tỷ USD mỗi đối tác mỗi ngày; mua tín phiếu Kho bạc khi cần để giữ dự trữ dồi dào. Phiếu 12–0. Cuộc họp tới: 26–27/1/2027."
+}
+]
+}
