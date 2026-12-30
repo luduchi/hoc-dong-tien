@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Mỹ &amp; Fed</title>
+<meta name="claude:search" content="Bản tin kinh tế Mỹ và Cục Dự trữ Liên bang hằng ngày theo phong cách tờ công báo: thị trường, thương mại, tài khóa và chính sách tiền tệ trong 24 giờ qua. Có dải số liệu, biểu đồ thanh, bảng lịch tuần và danh mục nguồn đánh số.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Design tokens: gazette/bulletin system shared with "Bản tin Kinh tế Mỹ & Fed" */
+:root{
+  --paper:#eef0e3; --paper-2:#f7f8f0; --ink:#1a231c; --ink-2:#45503f; --muted:#7c8571;
+  --line:#c7cab5; --accent:#9c2b2b; --gold:#8a6a2f; --good:#2f6b3a; --down:#35618f; --chip:#e2e4d3;
+  --font-display:'Fraunces', Georgia, serif;
+  --font-body:'Source Sans 3', -apple-system, sans-serif;
+  --font-mono:'IBM Plex Mono', ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+    --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+  --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--paper); color:var(--ink); font-family:var(--font-body);
+  font-size:16.5px; line-height:1.62; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px; margin:0 auto; padding:0 20px 80px;}
+a{color:var(--accent);}
+img{max-width:100%;}
+.nums{font-variant-numeric:tabular-nums;}
+/* ---------- Masthead ---------- */
+.masthead{
+  border-bottom:3px solid var(--ink); padding:28px 0 18px; margin-bottom:28px;
+}
+.kicker{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.09em;
+  font-size:12.5px; color:var(--accent); display:flex; justify-content:space-between;
+  flex-wrap:wrap; gap:8px; margin-bottom:14px;
+}
+.kicker span.date{color:var(--muted);}
+h1.title{
+  font-family:var(--font-display); font-weight:700; font-size:clamp(34px,6vw,54px);
+  line-height:1.04; margin:0 0 14px; text-wrap:balance; letter-spacing:-.01em;
+}
+.dek{
+  font-family:var(--font-display); font-style:italic; font-size:19px; color:var(--ink-2);
+  max-width:66ch; margin:0; line-height:1.45;
+}
+/* ---------- Stat strip ---------- */
+.stat-strip{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+  border:1px solid var(--line); margin:26px 0 30px;
+}
+.stat-tile{background:var(--paper-2); padding:16px 14px;}
+.stat-label{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:12.5px; letter-spacing:.07em;
+  color:var(--muted); margin-bottom:8px;
+}
+.stat-value{font-family:var(--font-mono); font-size:22px; font-weight:600; line-height:1.1;}
+.stat-sub{font-family:var(--font-mono); font-size:12.5px; margin-top:6px;}
+.up{color:var(--good);} .down{color:var(--down);}
+@media (max-width:620px){ .stat-strip{grid-template-columns:repeat(2,1fr);} }
+/* ---------- TOC ---------- */
+.toc{
+  border:1px solid var(--line); background:var(--paper-2); padding:20px 24px; margin:0 0 36px;
+}
+.toc-title{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:12.5px; letter-spacing:.08em;
+  color:var(--muted); margin:0 0 12px;
+}
+.toc-grid{display:grid; grid-template-columns:1fr 1fr; gap:4px 28px;}
+.toc-grid a{color:var(--ink); text-decoration:none; font-size:14.5px; display:block; padding:3px 0; border-bottom:1px dotted var(--line);}
+.toc-grid a:hover{color:var(--accent);}
+@media (max-width:620px){ .toc-grid{grid-template-columns:1fr;} }
+/* ---------- Section structure ---------- */
+.part-head{
+  margin:54px 0 6px; padding-top:10px; border-top:3px solid var(--ink);
+}
+.part-eyebrow{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.08em;
+  font-size:12.5px; color:var(--accent); margin-bottom:6px;
+}
+h2.part-title{
+  font-family:var(--font-display); font-weight:600; font-size:clamp(24px,4vw,32px); margin:0 0 4px;
+}
+h3{
+  font-family:var(--font-display); font-weight:600; font-size:21px; margin:38px 0 10px; color:var(--ink);
+}
+p{margin:0 0 16px;}
+.lede{font-size:18px; color:var(--ink-2);}
+ul,ol{margin:0 0 16px; padding-left:22px;}
+li{margin-bottom:6px;}
+strong{color:var(--ink); font-weight:600;}
+/* ---------- Pull quote ---------- */
+blockquote.pull{
+  border-top:1px solid var(--accent); border-bottom:1px solid var(--accent);
+  padding:18px 4px; margin:28px 0; font-family:var(--font-display); font-style:italic;
+  font-size:21px; line-height:1.4; color:var(--ink);
+}
+blockquote.pull cite{
+  display:block; font-family:var(--font-mono); font-style:normal; font-size:12.5px;
+  text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin-top:10px;
+}
+/* ---------- Note box ---------- */
+.note{
+  border-left:3px solid var(--gold); background:var(--chip); padding:14px 18px; margin:20px 0;
+  font-size:14.5px; color:var(--ink-2);
+}
+.note strong{color:var(--ink);}
+/* ---------- Bar chart (div-based) ---------- */
+.chart{margin:26px 0 30px; border:1px solid var(--line); background:var(--paper-2); padding:20px 22px;}
+.chart-title{font-family:var(--font-mono); font-size:12.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:16px;}
+.bar-row{display:flex; align-items:center; gap:12px; margin-bottom:12px;}
+.bar-label{width:120px; flex:0 0 120px; font-size:13px; color:var(--ink-2); font-family:var(--font-mono);}
+.bar-track{flex:1; background:var(--chip); height:22px; position:relative; border:1px solid var(--line);}
+.bar-fill{height:100%; background:var(--accent);}
+.bar-fill.alt{background:var(--good);}
+.bar-fill.muted{background:var(--muted);}
+.bar-value{font-family:var(--font-mono); font-size:13px; width:64px; flex:0 0 64px; text-align:right; font-weight:600;}
+/* ---------- Table ---------- */
+.data-table{width:100%; border-collapse:collapse; margin:22px 0; font-size:14.5px;}
+.data-table th{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:12.5px; letter-spacing:.05em;
+  text-align:left; color:var(--muted); border-bottom:2px solid var(--ink); padding:8px 10px;
+}
+.data-table td{padding:9px 10px; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums;}
+.data-table tr:last-child td{border-bottom:2px solid var(--ink);}
+/* ---------- Sources ---------- */
+.sources{margin-top:50px; padding-top:20px; border-top:3px solid var(--ink);}
+.sources h3{margin-top:0;}
+.sources ol{padding-left:20px; font-size:13.5px; color:var(--ink-2);}
+.sources li{margin-bottom:9px; word-break:break-word;}
+.sources a{color:var(--ink-2);}
+footer.colophon{
+  margin-top:40px; padding-top:16px; border-top:1px solid var(--line);
+  font-family:var(--font-mono); font-size:12.5px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+}
+.bar-fill.dn{background:var(--down);}
+.bar-value{white-space:nowrap;}
+@media(max-width:620px){.bar-label{width:92px;flex-basis:92px;font-size:12.5px}.data-table{font-size:13.5px}.data-table th,.data-table td{padding:7px 6px}}
+blockquote.pull cite{line-height:1.5}
+.data-table{overflow-wrap:break-word}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <div class="kicker"><span>Báo cáo Kinh tế Mỹ &amp; Fed · Ấn bản hằng ngày</span><span class="date">Thứ Năm, 31/12/2026</span></div>
+  <h1 class="title">Biên bản Fed: gần như tất cả thấy lãi suất nhiều khả năng còn tăng</h1>
+  <p class="dek">Khung tin từ 04:20 ngày 30/12 đến 04:20 ngày 31/12/2026 (giờ Việt Nam). Biên bản cuộc họp tháng 12 xóa bớt nghi ngờ về hướng đi của lãi suất. Phố Wall giảm phiên thứ ba, dầu mất hơn 3% dù eo biển Hormuz vẫn nóng.</p>
+</header>
+
+<div class="stat-strip">
+  <div class="stat-tile"><div class="stat-label">S&amp;P 500</div><div class="stat-value nums">7.331,17</div><div class="stat-sub down">▼ 0,84% · 30/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Lợi suất 10 năm</div><div class="stat-value nums">5,06%</div><div class="stat-sub">−0,01 điểm % · 30/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Dầu Brent</div><div class="stat-value nums">84,35</div><div class="stat-sub down">USD/thùng · ▼ 3,2% · chiều 30/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Chỉ số USD (DXY)</div><div class="stat-value nums">107,00</div><div class="stat-sub up">▲ 0,2% · trưa 30/12</div></div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">Mục lục</p>
+  <div class="toc-grid">
+    <a href="#p1-1">1.1 — Phố Wall: bán trước, bán thêm, rồi gỡ</a>
+    <a href="#p2-1">2.1 — Biên bản: từ “một số” đến “tất cả”</a>
+    <a href="#p1-2">1.2 — Trái phiếu, USD và vàng</a>
+    <a href="#p2-2">2.2 — Đoạn ít người đọc: Fed mua lại tín phiếu</a>
+    <a href="#p1-3">1.3 — Dầu: kho đầy thắng tàu cháy</a>
+    <a href="#p2-3">2.3 — Lãi suất qua đêm trước giao thừa</a>
+    <a href="#p1-4">1.4 — Số liệu: Chicago PMI hụt</a>
+    <a href="#p2-4">2.4 — Thị trường cược gì cho tháng 1</a>
+    <a href="#p1-5">1.5 — Đối ngoại: Canada, Iran, Mỹ Latinh</a>
+    <a href="#kl">Kết luận và lịch tuần</a>
+    <a href="#p1-6">1.6 — Truth Social và một phán quyết</a>
+    <a href="#nguon">Nguồn tham khảo</a>
+  </div>
+</nav>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Phần 1</div><h2 class="part-title">Tình hình kinh tế Mỹ và chính sách tài khóa</h2></div>
+
+<h3 id="p1-1">1.1 Phố Wall: bán trước, bán thêm, rồi gỡ</h3>
+<table class="data-table">
+<thead><tr><th>Chỉ số</th><th>Đóng cửa 30/12</th><th>Thay đổi</th></tr></thead>
+<tbody>
+<tr><td>S&amp;P 500</td><td>7.331,17</td><td class="down">−0,84%</td></tr>
+<tr><td>Dow Jones</td><td>49.961,35</td><td class="down">−0,98%</td></tr>
+<tr><td>Nasdaq Composite</td><td>24.729,82</td><td class="down">−0,83%</td></tr>
+</tbody></table>
+<p>Mức điểm lấy từ Yahoo Finance sau giờ đóng cửa <a href="#s1">[1]</a>. Tỷ lệ khớp với số làm tròn của AP: −0,8%, −1% và −0,8% <a href="#s2">[2]</a>. Dow lùi về dưới 50.000 điểm.</p>
+<p>Dễ kể rằng biên bản Fed làm thị trường rơi. Trình tự trong ngày phức tạp hơn thế. Đến trưa, trước khi biên bản ra hai tiếng, S&amp;P 500 đã mất 0,6% và 88% cổ phiếu trong chỉ số đang giảm <a href="#s3">[3]</a>. Biên bản công bố lúc 14:00. Lúc 14:42, AP ghi mức giảm 1,3% <a href="#s4">[4]</a>. Sau đó chỉ số gỡ lại được hơn một phần ba.</p>
+<div class="chart">
+  <div class="chart-title">S&amp;P 500 ngày 30/12, thay đổi so với hôm trước (%) <a href="#s1">[1]</a> <a href="#s3">[3]</a> <a href="#s4">[4]</a></div>
+  <svg viewBox="0 0 360 200" width="100%" role="img" aria-label="S&amp;P 500 tăng 0,1 phần trăm sau giờ mở cửa, giảm 0,6 phần trăm lúc 12:00, giảm 1,3 phần trăm lúc 14:42 và đóng cửa giảm 0,84 phần trăm" style="display:block;height:auto;max-width:560px"><line x1="8" x2="352" y1="46" y2="46" stroke="var(--line)" stroke-dasharray="4 4"/><polyline points="30,36 140,95 232,152 336,114" fill="none" stroke="var(--down)" stroke-width="2"/><g fill="var(--down)"><circle cx="30" cy="36" r="4"/><circle cx="140" cy="95" r="4"/><circle cx="232" cy="152" r="4"/><circle cx="336" cy="114" r="4"/></g><g fill="var(--ink)" font-family="IBM Plex Mono, monospace" font-size="12"><text x="10" y="24">+0,1</text><text x="140" y="84" text-anchor="middle">−0,6</text><text x="232" y="172" text-anchor="middle">−1,3</text><text x="350" y="104" text-anchor="end">−0,84</text></g><g fill="var(--ink-2)" font-family="IBM Plex Mono, monospace" font-size="11"><text x="6" y="194">Đầu phiên</text><text x="140" y="194" text-anchor="middle">12:00</text><text x="232" y="194" text-anchor="middle">14:42</text><text x="354" y="194" text-anchor="end">Đóng cửa</text></g></svg>
+  <div style="font-size:13px;color:var(--ink-2)">Giờ miền Đông. Đường đứt là mức đóng cửa hôm trước. Bốn mốc được báo chí ghi lại, nối bằng đường thẳng; không phải diễn biến liên tục.</div>
+</div>
+<p><strong>Ai giảm.</strong> Nvidia mất 2,5%, Alphabet 1,2%, còn Meta giảm 3,1% theo số buổi chiều <a href="#s2">[2]</a>. Nhưng đây không phải chuyện riêng của công nghệ: đến trưa cả 11 nhóm ngành đều đỏ, và Russell 2000, chỉ số của doanh nghiệp nhỏ, giảm 1,5% <a href="#s3">[3]</a>. Doanh nghiệp nhỏ thường vay lãi thả nổi nhiều hơn, nên chịu đòn nặng hơn khi lãi được dự báo còn tăng. Đó là suy luận của bản tin.</p>
+<p><strong>Ai tăng.</strong> Cổ phiếu an ninh mạng đi ngược thị trường sau vụ Alphabet bị lấy cắp mã nguồn: Okta tăng 5,3%, CrowdStrike 3,1% theo số buổi chiều của AP <a href="#s4">[4]</a>.</p>
+<blockquote class="pull">“Đợt tăng giá Giáng sinh của chúng ta đâu rồi? Chúng ta không có được nó.”<cite>Thomas Martin, Globalt Investments · nói với AP, 30/12/2026 [4]</cite></blockquote>
+<p>Nhìn cả năm, S&amp;P 500 vẫn tăng khoảng 6,7% theo tính toán của AP vào buổi chiều, nhưng đang trên đường có tháng giảm thứ tư liên tiếp. Riêng Nvidia giảm khoảng 27% từ đầu năm <a href="#s4">[4]</a>.</p>
+
+<h3 id="p1-2">1.2 Trái phiếu, USD và vàng</h3>
+<p>Lợi suất 10 năm có lúc lên 5,09% rồi đóng cửa quanh 5,06%, thấp hơn hôm trước một chút <a href="#s1">[1]</a><a href="#s3">[3]</a>. Một biên bản cứng rắn mà lợi suất dài không tăng nghe có vẻ ngược. Có hai cách hiểu, và số liệu hôm nay chưa đủ để chọn. Một là nội dung đã nằm sẵn trong giá: đúng cụm “gần như tất cả” đã có trong biên bản tháng 10. Hai là tiền rời cổ phiếu tìm chỗ trú ở trái phiếu.</p>
+<p>Chỉ số USD ở 107,00 vào buổi trưa, tăng 0,2% <a href="#s3">[3]</a>. Hôm trước đó, ở mức 106,76, Reuters đã gọi là cao nhất 22 tháng <a href="#s5">[5]</a>. Đồng euro lùi về vùng 1,06 USD <a href="#s6">[6]</a>. Yên Nhật có lúc bật mạnh vì giới giao dịch sợ Tokyo can thiệp <a href="#s6">[6]</a>, nhưng chưa có xác nhận nào.</p>
+<p>Vàng giao dịch quanh 3.536 USD/ounce lúc trưa, giảm 0,8% <a href="#s3">[3]</a>, rồi có lúc còn khoảng 3.518 USD <a href="#s7">[7]</a>. USD mạnh và trái phiếu trả hơn 5% tiếp tục là sức ép lên một tài sản không sinh lãi.</p>
+
+<h3 id="p1-3">1.3 Dầu: kho đầy thắng tàu cháy</h3>
+<p>Brent giảm 3,2%, còn 84,35 USD/thùng vào buổi chiều <a href="#s4">[4]</a>. WTI ở 76,83 USD lúc trưa, giảm 2,7% <a href="#s3">[3]</a>. Đây là giá trong phiên, bản tin chưa tìm được giá chốt.</p>
+<p>Nguyên nhân gần nhất là kho dầu. Cơ quan Thông tin Năng lượng Mỹ (EIA) báo tồn kho dầu thô tăng 4,96 triệu thùng trong tuần kết thúc 25/12, trong khi giới phân tích chờ một mức giảm 2,1 triệu <a href="#s8">[8]</a>. Đêm trước, số của ngành (API) còn cho thấy mức tăng 8,5 triệu thùng <a href="#s9">[9]</a>.</p>
+<div class="chart">
+  <div class="chart-title">Tồn kho dầu thô Mỹ, tuần đến 25/12 (triệu thùng) <a href="#s8">[8]</a> <a href="#s9">[9]</a></div>
+  <div class="bar-row"><div class="bar-label">API báo</div><div class="bar-track"><div class="bar-fill alt" style="width:85%"></div></div><div class="bar-value">+8,50</div></div>
+  <div class="bar-row"><div class="bar-label">EIA báo</div><div class="bar-track"><div class="bar-fill alt" style="width:49.6%"></div></div><div class="bar-value">+4,96</div></div>
+  <div class="bar-row"><div class="bar-label">Dự báo</div><div class="bar-track"><div class="bar-fill dn" style="width:21%"></div></div><div class="bar-value">−2,10</div></div>
+  <div style="font-size:13px;color:var(--ink-2)">Độ dài thanh là độ lớn của thay đổi. Hết thang là 10 triệu thùng.</div>
+</div>
+<p>Bà Priyanka Sachdeva của Phillip Nova nói mức tăng này “phản ánh nguồn cung tương đối dễ chịu trong nước Mỹ”. Theo bà, thị trường đang học cách tách lời lẽ chính trị khỏi gián đoạn nguồn cung thật. MUFG nói thêm rằng dự báo thừa cung toàn cầu năm 2027 cũng đang đè lên giá, dù rủi ro leo thang quân sự vẫn còn <a href="#s9">[9]</a>.</p>
+<p>Điểm này nối thẳng với Fed. Trong biên bản, người tham dự coi giá năng lượng là một nguồn lạm phát, nhưng nói rõ họ không chắc giá năng lượng thấp hơn sẽ giúp được bao nhiêu <a href="#s10">[10]</a>.</p>
+
+<h3 id="p1-4">1.4 Số liệu: Chicago PMI hụt</h3>
+<p>Chỉ số quản lý mua hàng vùng Chicago tháng 12 còn 53,9 điểm, giảm từ 57,4 và thấp hơn dự báo 56,6 <a href="#s3">[3]</a><a href="#s11">[11]</a>. Trên 50 điểm vẫn là mở rộng, nên đây là chậm lại chứ chưa phải thu hẹp. Doanh số bán lẻ theo Redbook thì vẫn nóng, tăng 12,1% so với cùng kỳ trong tuần đến 26/12 <a href="#s3">[3]</a>; con số này chưa trừ lạm phát.</p>
+<p>Về tài khóa, không có quyết định mới trong 24 giờ. Việc lớn đang tới gần là trần nợ khoảng 41,1 nghìn tỷ USD. Deutsche Bank, trong một nhận định từ tuần trước, dự báo Mỹ chạm trần vào tháng 2/2027 <a href="#s12">[12]</a>.</p>
+
+<h3 id="p1-5">1.5 Đối ngoại: Canada, Iran, Mỹ Latinh</h3>
+<p><strong>Canada.</strong> Mức thuế 50% với ô tô và phụ tùng được hẹn vào ngày 1/1. Đến tối 29/12 giờ Mỹ, ông Trump vẫn chưa ký sắc lệnh. Đại diện Thương mại Jamieson Greer được dẫn lời rằng có thể hoãn vài tuần nếu thỏa thuận trong tầm tay. Bộ trưởng Thương mại bang Ontario, ông Vic Fedeli, sẽ ở Mỹ gần hết tháng 1 để gặp các nghị sĩ. Ông nói về tác động của mức thuế này: “Nó có thể đơn giản là làm mọi thứ dừng lại” <a href="#s13">[13]</a>.</p>
+<p><strong>Iran.</strong> Chiều 30/12, các quan chức cấp nội các họp về Iran, theo CBS News. Axios đưa tin tổng thống có thể đang cân nhắc hành động quân sự trở lại <a href="#s14">[14]</a>. Vệ binh Cách mạng Iran nói ba tàu chở dầu trúng thủy lôi khi đi qua Hormuz bằng tuyến không được phép; đây là tuyên bố của phía Iran, chưa được kiểm chứng độc lập <a href="#s15">[15]</a>. Giá dầu giảm trong đúng ngày này cho thấy thị trường chưa tính tới kịch bản xấu, nên cũng dễ bị bất ngờ.</p>
+<p><strong>Mỹ Latinh.</strong> Tối 29/12, tức sáng 30/12 giờ Việt Nam, ông Trump tiếp lãnh đạo nhóm “Lá chắn châu Mỹ” tại Mar-a-Lago và hứa tiếp tục cho tới khi có “một Cuba tự do”. Tổng thống Argentina Javier Milei ủng hộ cuộc không kích Cuba <a href="#s16">[16]</a>. Bản tin không tìm thấy kết quả nào về thương mại hay đầu tư từ cuộc gặp.</p>
+
+<h3 id="p1-6">1.6 Truth Social và một phán quyết</h3>
+<p>Bản tin không tìm được bài đăng Truth Social nào về kinh tế, thương mại hay tài khóa trong khung 24 giờ này, và không mở được kho lưu trữ Trump’s Truth. Điều đó không có nghĩa là ông không đăng gì. Bài gần nhất được báo chí trích đăng sáng 29/12 giờ Mỹ, trước khung tin này vài giờ, và bản hôm qua chưa có. Trong đó ông viết về Iran:</p>
+<blockquote class="pull">“Thứ duy nhất chưa mất là Lạm phát, hiện ở mức 301%.”<cite>Donald Trump · bài đăng Truth Social, 29/12/2026 · trích qua Mediaite [17]</cite></blockquote>
+<p>Con số 301% là lời của ông Trump, không phải số thống kê.</p>
+<p>Tin đáng chú ý hơn là về chính kênh này. Một thẩm phán liên bang ở New York, ông Paul Oetken, nhận định ông Trump “có khả năng” đã vi phạm Hiến pháp khi công ty của ông bán quyền xem sớm các bài đăng. Gói này giá 100.000 USD mỗi tháng, và ít nhất 12 tổ chức được cho là đã mua. Quyết định về lệnh cấm tạm thời được hoãn tới 15/1; Nhà Trắng nói sẽ kháng cáo <a href="#s18">[18]</a>. Cổ phiếu Trump Media giảm 10,1% <a href="#s4">[4]</a>. Với thị trường, câu hỏi là có ai được biết trước tin về thuế quan vài giây hay không.</p>
+</section>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Phần 2</div><h2 class="part-title">Chính sách tiền tệ và Fed</h2></div>
+
+<h3 id="p2-1">2.1 Biên bản: từ “một số” đến “tất cả”</h3>
+<p>Biên bản cuộc họp 8–9/12 ra lúc 2:00 sáng 31/12 giờ Việt Nam. Fed không nêu tên hay đếm số người; họ dùng từ chỉ số lượng, và các từ đó có thứ bậc. Cách đọc tốt nhất là đặt cạnh biên bản trước <a href="#s10">[10]</a><a href="#s19">[19]</a>.</p>
+<table class="data-table">
+<thead><tr><th>Câu hỏi</th><th>Tháng 10</th><th>Tháng 12</th></tr></thead>
+<tbody>
+<tr><td>Ủng hộ nâng lãi ngay</td><td>một số người (some)</td><td>tất cả (all)</td></tr>
+<tr><td>Nâng tiếp nhiều khả năng là thích hợp</td><td>gần như tất cả (almost all)</td><td>gần như tất cả (almost all)</td></tr>
+<tr><td>Bỏ phiếu</td><td>giữ nguyên, 10–2</td><td>nâng 0,25 điểm %, 12–0</td></tr>
+<tr><td>Mua tín phiếu để quản lý dự trữ</td><td>0</td><td>10 tỷ USD cho kỳ tới</td></tr>
+</tbody></table>
+<p>Sự đồng thuận về hướng đi đã có từ tháng 10. Điều mới là không còn ai muốn chờ. Lý do nằm ở lạm phát: phần lớn đánh giá tiến triển về mục tiêu 2% “đã chững lại”, và gần như tất cả coi rủi ro lạm phát nghiêng về phía cao hơn. Quá nửa nhấn mạnh lạm phát có tính lan rộng <a href="#s10">[10]</a>.</p>
+<blockquote class="pull">“Gần như tất cả người tham dự nhận định rằng theo kịch bản cơ sở của họ, việc nâng thêm khung mục tiêu của lãi suất quỹ liên bang nhiều khả năng sẽ là thích hợp.”<cite>Biên bản họp FOMC 8–9/12/2026 · bản dịch của bản tin [10]</cite></blockquote>
+<p><strong>Về mức 0,50 điểm phần trăm.</strong> Một hai người thấy nâng 0,50 điểm ngay trong tháng 12 cũng có phần hợp lý, nhưng rồi chọn 0,25. Một hai người cho rằng mức lớn hơn 0,25 có thể trở nên thích hợp nếu lạm phát không tiến triển thuyết phục <a href="#s10">[10]</a>. Nhiều tít báo nhấn vào chi tiết này. Cần nhớ “a couple” là nấc gần thấp nhất trong thang từ của Fed.</p>
+<p><strong>Phần ngược chiều.</strong> Biên bản cũng nêu các rủi ro kéo kinh tế đi xuống: nhà đầu tư đánh giá lại ngành AI, thị trường biến động, địa chính trị. Vài người nói mức lãi đủ cao để đưa lạm phát về 2% kịp thời có thể đi kèm với việc làm yếu đi. Trong số những người bàn về điều kiện tài chính, không ai coi mức hiện tại là đang kìm hãm kinh tế <a href="#s10">[10]</a>. Câu cuối này quan trọng: nó cho thấy cổ phiếu giảm vừa phải chưa phải là lý do để Fed dừng.</p>
+<div class="note"><strong>Hạn dùng của biên bản.</strong> Biên bản mô tả suy nghĩ ngày 8–9/12. Dầu rẻ đi và cổ phiếu giảm sau đó không có trong cuộc thảo luận. Fed cũng nói quyết định tới sẽ tùy toàn bộ thông tin nhận được.</div>
+
+<h3 id="p2-2">2.2 Đoạn ít người đọc: Fed mua lại tín phiếu</h3>
+<p>Bốn kỳ liền, Fed không mua tín phiếu để quản lý dự trữ. Biên bản giải thích vì sao họ mua lại, 10 tỷ USD cho kỳ tới. Dự trữ trước đây ở gần mép trên của vùng “dồi dào”, nay có vẻ ở giữa vùng. Muốn giữ ở đó thì phải bù cho các khoản nợ phải trả khác của Fed đang tăng <a href="#s10">[10]</a>.</p>
+<p>Hãy hình dung bảng cân đối của Fed như một bể nước có tổng gần như cố định trong ngắn hạn. Khi tiền mặt trong dân hoặc tài khoản của Kho bạc tăng lên, phần còn lại cho dự trữ ngân hàng phải giảm. Fed mua tín phiếu là đổ thêm nước để phần dự trữ không vơi đi. Vì vậy việc mua này có thể đi cùng với nâng lãi suất: một bên quản lượng tiền, một bên quản giá tiền.</p>
+<p>Biên bản để lại hai dấu mốc cho người theo dõi dòng tiền <a href="#s10">[10]</a>:</p>
+<ul>
+<li><strong>Cuối tháng 11,</strong> công cụ repo thường trực (SRP) được dùng đáng kể dù lãi repo không đặc biệt cao. Fed coi đó là điều đáng khích lệ, vì các bên có vẻ sẵn lòng dùng nó hơn.</li>
+<li><strong>Mùa thuế tháng 4,</strong> dự trữ được dự báo giảm nhiều nhưng có vẻ không xuống dưới mức dồi dào.</li>
+</ul>
+
+<h3 id="p2-3">2.3 Lãi suất qua đêm trước giao thừa</h3>
+<p>Số mới nhất là của ngày 29/12. Lãi repo hạ nhẹ 0,01 điểm phần trăm so với ngày 28/12 <a href="#s20">[20]</a>:</p>
+<div class="chart">
+  <div class="chart-title">Lãi suất ngày 29/12 (%), thang từ sàn 4,00 đến trần 4,25 <a href="#s20">[20]</a></div>
+  <div class="bar-row"><div class="bar-label">EFFR</div><div class="bar-track"><div class="bar-fill muted" style="width:56%"></div></div><div class="bar-value">4,14</div></div>
+  <div class="bar-row"><div class="bar-label">IORB</div><div class="bar-track"><div class="bar-fill alt" style="width:60%"></div></div><div class="bar-value">4,15</div></div>
+  <div class="bar-row"><div class="bar-label">TGCR</div><div class="bar-track"><div class="bar-fill" style="width:76%"></div></div><div class="bar-value">4,19</div></div>
+  <div class="bar-row"><div class="bar-label">SOFR</div><div class="bar-track"><div class="bar-fill" style="width:84%"></div></div><div class="bar-value">4,21</div></div>
+</div>
+<p>Hai ngày trước giao thừa mà lãi repo không tăng là dấu hiệu bình tĩnh. Nhóm vay đắt nhất trong SOFR (phân vị 99) vẫn trả 4,30%, trên trần 4,25%. Ngày 30/12, công cụ SRP không ai dùng, còn ON RRP chỉ có 0,6 tỷ USD <a href="#s20">[20]</a>.</p>
+<p>Có một lực kéo ngược lại. Số dư tài khoản Kho bạc tại Fed (TGA) tăng từ 877 tỷ USD ngày 24/12 lên 948 tỷ ngày 28/12 <a href="#s20">[20]</a>. Tiền vào TGA là tiền rời ngân hàng, nên nếu các khoản khác không đổi, khoảng 70 tỷ dự trữ đã bị hút đi đúng lúc cuối năm.</p>
+<p>Giữa tháng 12, Curvature Securities ghi nhận lãi repo cho kỳ qua giao thừa (31/12 đến 2/1) ở khoảng 4,34%, cao hơn trần của Fed 0,09 điểm. Ông Joseph Abate của SMBC khi đó ước SRP có thể được dùng khoảng 50 tỷ USD quanh ngày 31/12 và không chờ đợi xáo trộn lớn <a href="#s12">[12]</a>. Đáp án của kỳ này có hai phần: số dùng SRP ngày 31/12, và lãi SOFR của ngày đó, dự kiến công bố ngày 4/1.</p>
+
+<h3 id="p2-4">2.4 Thị trường cược gì cho tháng 1</h3>
+<p>Khả năng Fed nâng lãi suất ở cuộc họp 26–27/1 đang được định giá ở 85%, so với 63% một tháng trước <a href="#s2">[2]</a>. Mức này gần như không đổi so với hôm trước, cũng là 85%. Vậy biên bản củng cố một niềm tin sẵn có hơn là tạo ra niềm tin mới. Dự phóng tháng 12 của Fed cho thấy năm 2027 có hai đến ba lần nâng <a href="#s1">[1]</a>.</p>
+<p>Trạng thái chính sách hiện hành: lãi suất mục tiêu 4,00–4,25%, lãi trên dự trữ 4,15%, ON RRP 4,00%, repo thường trực 4,25% <a href="#s10">[10]</a>. Ngoài biên bản, trang Fed không có thông cáo tiền tệ hay bài phát biểu mới nào trong khung 24 giờ.</p>
+</section>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Kết luận</div><h2 class="part-title" id="kl">Triển vọng ngắn hạn</h2></div>
+<p>Biên bản trả lời được câu hỏi về hướng đi, chưa trả lời câu hỏi về điểm dừng. Fed coi lạm phát lan rộng là vấn đề chính, trong khi vài thứ có thể làm nó dịu đi lại đang xảy ra cùng lúc: dầu giảm, USD mạnh, cổ phiếu AI hạ nhiệt, Chicago PMI chậm lại. Nếu các số liệu việc làm và lạm phát của tháng 12 vẫn nóng, mức 85% cho tháng 1 sẽ có cơ sở vững. Nếu chúng nguội, cuộc tranh luận sẽ chuyển sang tháng 3.</p>
+<table class="data-table">
+<thead><tr><th>Giờ Việt Nam</th><th>Sự kiện</th></tr></thead>
+<tbody>
+<tr><td>31/12, 20:30</td><td>Đơn xin trợ cấp thất nghiệp Mỹ</td></tr>
+<tr><td>31/12</td><td>Ba lô trái phiếu của tuần này thanh toán; ngày chốt sổ của ngân hàng</td></tr>
+<tr><td>1/1/2027</td><td>Thị trường Mỹ nghỉ <a href="#s4">[4]</a>. Hạn thuế 50% với ô tô Canada <a href="#s13">[13]</a></td></tr>
+<tr><td>3/1/2027</td><td>Quốc hội Mỹ khóa mới <a href="#s13">[13]</a></td></tr>
+<tr><td>4/1/2027</td><td>Dự kiến có SOFR và TGCR của ngày 31/12</td></tr>
+<tr><td>26–27/1/2027</td><td>Cuộc họp Fed tiếp theo <a href="#s10">[10]</a></td></tr>
+</tbody></table>
+</section>
+
+<section class="sources" id="nguon">
+<h3>Nguồn tham khảo</h3>
+<ol>
+<li id="s1">Yahoo Finance, “Stock market today: Dow, S&amp;P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes”, 30/12/2026. <a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html">finance.yahoo.com</a></li>
+<li id="s2">AP (qua WPTF), “Wall Street’s losses mount in final stretch of 2026…”, 30/12/2026, sau giờ đóng cửa. <a href="https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/">wptf.com</a></li>
+<li id="s3">TheStreet Pro, “Stock Market Today: December 30, 2026”, cập nhật đến 13:00 ET. <a href="https://pro.thestreet.com/stock-market-today/2026-12-30">pro.thestreet.com</a></li>
+<li id="s4">AP (qua BNN Bloomberg), “U.S. stocks slide for third straight day…”, 30/12/2026, cập nhật 15:02 ET. <a href="https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/">bnnbloomberg.ca</a></li>
+<li id="s5">Reuters (qua SRN News), “Dollar reaches 22-month high as Fed minutes loom”, 29/12/2026 (bối cảnh). <a href="https://srnnews.com/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/">srnnews.com</a></li>
+<li id="s6">investingLive, các bản tin ngoại hối ngày 30/12/2026. <a href="https://investinglive.com/live-feed/">investinglive.com</a></li>
+<li id="s7">Tuổi Trẻ, “Giá vàng thế giới về sát 3.500 USD/ounce…”, 31/12/2026, 01:00 giờ Việt Nam. <a href="https://tuoitre.vn/gia-vang-the-gioi-ve-sat-3500-usd-ounce-truoc-thoi-diem-ket-thuc-nam-2026-10026123100484284.htm">tuoitre.vn</a></li>
+<li id="s8">investingLive, “US crude oil inventories rise 4.960M vs -2.100M expected”, 30/12/2026. <a href="https://investinglive.com/commodities/us-crude-oil-inventories-rise-4-960m-vs-2-100m-expected/">investinglive.com</a></li>
+<li id="s9">The National, “Oil prices drop more than 1% as US inventories increase”, 30/12/2026. <a href="https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/">thenationalnews.com</a></li>
+<li id="s10">Fed, biên bản họp FOMC 8–9/12/2026, công bố 30/12/2026. <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm">federalreserve.gov</a></li>
+<li id="s11">Helious, “Chicago PMI · Dec 30, 2026”. <a href="https://helious.io/news/rel-ev-da11c28a9580b2b3/chicago-pmi-53-9">helious.io</a></li>
+<li id="s12">BigGo Finance, “Year-End Funding Rate Runs 9 Basis Points Above Benchmark…”, 21/12/2026 (bối cảnh). <a href="https://finance.biggo.com/news/81ed0ae6-a6c2-440d-ba44-117a4542f684">finance.biggo.com</a></li>
+<li id="s13">CP24, “Ontario trade minister to spend most of January in U.S. for tariff talks”, 29/12/2026, 19:26 ET. <a href="https://www.cp24.com/politics/queens-park/2026/12/30/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks/">cp24.com</a></li>
+<li id="s14">Townhall (dẫn CBS News và Axios), “Trump Cabinet Reportedly Holding High-Level Iran Meeting”, 30/12/2026. <a href="https://townhall.com/news/cameron-arcand/2026/12/30/trump-holding-high-level-iran-meeting-at-mar-a-lago-n2688952">townhall.com</a></li>
+<li id="s15">Around Prague (dẫn China Daily, Mehr, Tasnim), “Iran News Today, December 30, 2026”. <a href="https://aroundprague.cz/en/news/world/iran-news-today-december-30-2026-trump-blames-u-s-divisions-for-no-deal-irgc">aroundprague.cz</a></li>
+<li id="s16">Texas Public Radio, “Trump promises a ‘free Cuba’ at meeting of Latin American allies”, 30/12/2026. <a href="https://www.tpr.org/news/2026-12-30/trump-promises-a-free-cuba-at-meeting-of-latin-american-allies">tpr.org</a></li>
+<li id="s17">Mediaite, “Trump Repeats Claim That Iran ‘Desperate’ for a Deal…”, 29/12/2026, 10:35 ET (ngoài khung 24 giờ). <a href="https://www.mediaite.com/media/news/trump-repeats-claim-that-iran-desperate-for-a-deal-but-holding-out-because-of-democrats/">mediaite.com</a></li>
+<li id="s18">TIME, “Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge”, 30/12/2026. <a href="https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/">time.com</a></li>
+<li id="s19">Fed, biên bản họp FOMC 27–28/10/2026 (bối cảnh, để so sánh). <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">federalreserve.gov</a></li>
+<li id="s20">Fed New York và Bộ Tài chính Mỹ, lãi suất tham chiếu, nghiệp vụ repo và số dư TGA, số ngày 24/12 đến 30/12/2026 (qua số liệu của app theo dõi dòng tiền). <a href="https://www.newyorkfed.org/markets/reference-rates/sofr">newyorkfed.org</a></li>
+</ol>
+</section>
+<footer class="colophon"><span>Bản tin Kinh tế Mỹ &amp; Fed</span><span>Tổng hợp để học, không phải khuyến nghị đầu tư</span></footer>
+
+</div>
+</body>
+</html>
