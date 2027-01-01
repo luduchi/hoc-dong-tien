@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bản tin Kinh tế Mỹ &amp; Fed</title>
+<meta name="claude:search" content="Bản tin kinh tế Mỹ và Fed hằng ngày theo phong cách tờ công báo: thị trường, tài khóa, thương mại, đối ngoại kinh tế và chính sách tiền tệ của Fed trong 24 giờ qua. Có dải số liệu, biểu đồ thanh, bảng và danh mục nguồn đánh số.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Design tokens: gazette/bulletin system shared with "Bản tin Kinh tế Mỹ & Fed" */
+:root{
+  --paper:#eef0e3; --paper-2:#f7f8f0; --ink:#1a231c; --ink-2:#45503f; --muted:#7c8571;
+  --line:#c7cab5; --accent:#9c2b2b; --gold:#8a6a2f; --good:#2f6b3a; --down:#35618f; --chip:#e2e4d3;
+  --font-display:'Fraunces', Georgia, serif;
+  --font-body:'Source Sans 3', -apple-system, sans-serif;
+  --font-mono:'IBM Plex Mono', ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+    --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#161c15; --paper-2:#1e251c; --ink:#edf0e3; --ink-2:#c2c9b3; --muted:#8c9480;
+  --line:#37402f; --accent:#e58481; --gold:#d3ab63; --good:#74c47f; --down:#7fa8d6; --chip:#262e21;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--paper); color:var(--ink); font-family:var(--font-body);
+  font-size:16.5px; line-height:1.62; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:860px; margin:0 auto; padding:0 20px 80px;}
+a{color:var(--accent);}
+img{max-width:100%;}
+.nums{font-variant-numeric:tabular-nums;}
+/* ---------- Masthead ---------- */
+.masthead{
+  border-bottom:3px solid var(--ink); padding:28px 0 18px; margin-bottom:28px;
+}
+.kicker{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.09em;
+  font-size:12.5px; color:var(--accent); display:flex; justify-content:space-between;
+  flex-wrap:wrap; gap:8px; margin-bottom:14px;
+}
+.kicker span.date{color:var(--muted);}
+h1.title{
+  font-family:var(--font-display); font-weight:700; font-size:clamp(34px,6vw,54px);
+  line-height:1.04; margin:0 0 14px; text-wrap:balance; letter-spacing:-.01em;
+}
+.dek{
+  font-family:var(--font-display); font-style:italic; font-size:19px; color:var(--ink-2);
+  max-width:66ch; margin:0; line-height:1.45;
+}
+/* ---------- Stat strip ---------- */
+.stat-strip{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line);
+  border:1px solid var(--line); margin:26px 0 30px;
+}
+.stat-tile{background:var(--paper-2); padding:16px 14px;}
+.stat-label{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:12.5px; letter-spacing:.07em;
+  color:var(--muted); margin-bottom:8px;
+}
+.stat-value{font-family:var(--font-mono); font-size:22px; font-weight:600; line-height:1.1;}
+.stat-sub{font-family:var(--font-mono); font-size:12.5px; margin-top:6px;}
+.up{color:var(--good);} .down{color:var(--down);}
+@media (max-width:620px){ .stat-strip{grid-template-columns:repeat(2,1fr);} }
+/* ---------- TOC ---------- */
+.toc{
+  border:1px solid var(--line); background:var(--paper-2); padding:20px 24px; margin:0 0 36px;
+}
+.toc-title{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:12.5px; letter-spacing:.08em;
+  color:var(--muted); margin:0 0 12px;
+}
+.toc-grid{display:grid; grid-template-columns:1fr 1fr; gap:4px 28px;}
+.toc-grid a{color:var(--ink); text-decoration:none; font-size:14.5px; display:block; padding:3px 0; border-bottom:1px dotted var(--line);}
+.toc-grid a:hover{color:var(--accent);}
+@media (max-width:620px){ .toc-grid{grid-template-columns:1fr;} }
+/* ---------- Section structure ---------- */
+.part-head{
+  margin:54px 0 6px; padding-top:10px; border-top:3px solid var(--ink);
+}
+.part-eyebrow{
+  font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.08em;
+  font-size:12.5px; color:var(--accent); margin-bottom:6px;
+}
+h2.part-title{
+  font-family:var(--font-display); font-weight:600; font-size:clamp(24px,4vw,32px); margin:0 0 4px;
+}
+h3{
+  font-family:var(--font-display); font-weight:600; font-size:21px; margin:38px 0 10px; color:var(--ink);
+}
+p{margin:0 0 16px;}
+.lede{font-size:18px; color:var(--ink-2);}
+ul,ol{margin:0 0 16px; padding-left:22px;}
+li{margin-bottom:6px;}
+strong{color:var(--ink); font-weight:600;}
+/* ---------- Pull quote ---------- */
+blockquote.pull{
+  border-top:1px solid var(--accent); border-bottom:1px solid var(--accent);
+  padding:18px 4px; margin:28px 0; font-family:var(--font-display); font-style:italic;
+  font-size:21px; line-height:1.4; color:var(--ink);
+}
+blockquote.pull cite{
+  display:block; font-family:var(--font-mono); font-style:normal; font-size:12.5px;
+  text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin-top:10px;
+}
+/* ---------- Note box ---------- */
+.note{
+  border-left:3px solid var(--gold); background:var(--chip); padding:14px 18px; margin:20px 0;
+  font-size:14.5px; color:var(--ink-2);
+}
+.note strong{color:var(--ink);}
+/* ---------- Bar chart (div-based) ---------- */
+.chart{margin:26px 0 30px; border:1px solid var(--line); background:var(--paper-2); padding:20px 22px;}
+.chart-title{font-family:var(--font-mono); font-size:12.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:16px;}
+.bar-row{display:flex; align-items:center; gap:12px; margin-bottom:12px;}
+.bar-label{width:120px; flex:0 0 120px; font-size:13px; color:var(--ink-2); font-family:var(--font-mono);}
+.bar-track{flex:1; background:var(--chip); height:22px; position:relative; border:1px solid var(--line);}
+.bar-fill{height:100%; background:var(--accent);}
+.bar-fill.alt{background:var(--good);}
+.bar-fill.muted{background:var(--muted);}
+.bar-value{font-family:var(--font-mono); font-size:13px; width:64px; flex:0 0 64px; text-align:right; font-weight:600;}
+/* ---------- Table ---------- */
+.data-table{width:100%; border-collapse:collapse; margin:22px 0; font-size:14.5px;}
+.data-table th{
+  font-family:var(--font-mono); text-transform:uppercase; font-size:12.5px; letter-spacing:.05em;
+  text-align:left; color:var(--muted); border-bottom:2px solid var(--ink); padding:8px 10px;
+}
+.data-table td{padding:9px 10px; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums;}
+.data-table tr:last-child td{border-bottom:2px solid var(--ink);}
+/* ---------- Sources ---------- */
+.sources{margin-top:50px; padding-top:20px; border-top:3px solid var(--ink);}
+.sources h3{margin-top:0;}
+.sources ol{padding-left:20px; font-size:13.5px; color:var(--ink-2);}
+.sources li{margin-bottom:9px; word-break:break-word;}
+.sources a{color:var(--ink-2);}
+footer.colophon{
+  margin-top:40px; padding-top:16px; border-top:1px solid var(--line);
+  font-family:var(--font-mono); font-size:12.5px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;
+}
+.bar-fill.dn{background:var(--down);}
+.bar-value{white-space:nowrap;}
+@media(max-width:620px){.bar-label{width:92px;flex-basis:92px;font-size:12.5px}.data-table{font-size:13.5px}.data-table th,.data-table td{padding:7px 6px}}
+blockquote.pull cite{line-height:1.5}
+.data-table{overflow-wrap:break-word}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <div class="kicker"><span>Báo cáo Kinh tế Mỹ &amp; Fed · Ấn bản hằng ngày</span><span class="date">Thứ Bảy, 02/01/2027</span></div>
+  <h1 class="title">Mỹ nâng thuế ô tô Canada lên 35%, ông Trump nói chưa có gì sắp xảy ra với Iran</h1>
+  <p class="dek">Khung tin từ 04:30 ngày 01/01/2027 đến 04:30 ngày 02/01/2027 (giờ Việt Nam). Phố Wall nghỉ Tết Dương lịch nên không có giá mới. Tin đến từ Nhà Trắng, từ loạt luật có hiệu lực ngày đầu năm, và từ bảng cân đối của Fed.</p>
+</header>
+
+<div class="stat-strip">
+  <div class="stat-tile"><div class="stat-label">Thuế ô tô Canada</div><div class="stat-value nums">35%</div><div class="stat-sub">từ 25% · chưa có ngày áp dụng</div></div>
+  <div class="stat-tile"><div class="stat-label">S&amp;P 500</div><div class="stat-value nums">7.265,61</div><div class="stat-sub">thị trường nghỉ · số 31/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Lợi suất 10 năm</div><div class="stat-value nums">5,21%</div><div class="stat-sub">thị trường nghỉ · số 31/12</div></div>
+  <div class="stat-tile"><div class="stat-label">Dự trữ ngân hàng tại Fed</div><div class="stat-value nums">2.954</div><div class="stat-sub down">tỷ USD · ▼ 52 tỷ · thứ Tư 30/12</div></div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">Mục lục</p>
+  <div class="toc-grid">
+    <a href="#p1-1">1.1 — Canada: 35% thay cho 50%</a>
+    <a href="#p2-1">2.1 — Năm ô tiền tại Fed trước giao thừa</a>
+    <a href="#p1-2">1.2 — Iran: một câu nói và một cuộc gọi</a>
+    <a href="#p2-2">2.2 — Sau giao thừa, chờ số nào</a>
+    <a href="#p1-3">1.3 — Ngày đầu của các loại thuế và trợ cấp mới</a>
+    <a href="#p2-3">2.3 — Fed: trạng thái hiện hành</a>
+    <a href="#p1-4">1.4 — Truth Social</a>
+    <a href="#kl">Kết luận và lịch tuần</a>
+    <a href="#p1-5">1.5 — Thị trường nghỉ và ý kiến chuyên gia</a>
+    <a href="#nguon">Nguồn tham khảo</a>
+  </div>
+</nav>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Phần 1</div><h2 class="part-title">Tình hình kinh tế Mỹ và chính sách tài khóa</h2></div>
+
+<h3 id="p1-1">1.1 Canada: 35% thay cho 50%</h3>
+<p>Bản hôm qua khép lại khi chưa ai biết thuế ô tô Canada có tăng hay không. Câu trả lời đến vài phút sau đó. Chiều tối 31/12 giờ Mỹ, Nhà Trắng công bố việc ông Trump ký nâng thuế với xe con và phụ tùng chính nhập từ Canada, từ 25% lên 35% <a href="#s1">[1]</a>. Con số thấp hơn mức 50% ông dọa hồi tháng 8 <a href="#s2">[2]</a>.</p>
+<p><strong>Chưa có hiệu lực ngay.</strong> Thuế chỉ bắt đầu trong vòng một tuần sau khi Bộ Thương mại đăng thông báo trên Công báo Liên bang <a href="#s1">[1]</a>. Đến cuối khung tin, chưa thấy ngày nào được công bố <a href="#s2">[2]</a> <a href="#s3">[3]</a>.</p>
+<p><strong>Ai thật sự trả.</strong> Với hàng đạt chuẩn hiệp định thương mại Bắc Mỹ (USMCA), thuế chỉ tính trên phần giá trị không làm tại Mỹ <a href="#s1">[1]</a>. Al Jazeera ước chừng nửa giá trị một chiếc xe lắp ở Canada có gốc Mỹ <a href="#s2">[2]</a>. Vì vậy mức thuế thực thấp hơn con số trên tít báo nhiều:</p>
+<div class="chart">
+  <div class="chart-title">Thuế trên một xe lắp tại Canada (% giá trị xe) <a href="#s2">[2]</a></div>
+  <div class="bar-row"><div class="bar-label">Danh nghĩa, cũ</div><div class="bar-track"><div class="bar-fill muted" style="width:62.5%"></div></div><div class="bar-value">25</div></div>
+  <div class="bar-row"><div class="bar-label">Thực tế, cũ</div><div class="bar-track"><div class="bar-fill muted" style="width:31.3%"></div></div><div class="bar-value">12,5</div></div>
+  <div class="bar-row"><div class="bar-label">Danh nghĩa, mới</div><div class="bar-track"><div class="bar-fill " style="width:87.5%"></div></div><div class="bar-value">35</div></div>
+  <div class="bar-row"><div class="bar-label">Thực tế, mới</div><div class="bar-track"><div class="bar-fill " style="width:43.8%"></div></div><div class="bar-value">17,5</div></div>
+  <div style="font-size:13px;color:var(--ink-2)">Hết thang là 40%. Mức thực tế giả định nửa giá trị xe có gốc Mỹ và xe đạt chuẩn USMCA.</div>
+</div>
+<p>Dù vậy, 5 điểm phần trăm tăng thêm gần bằng cả biên lợi nhuận bình quân của ngành xe, khoảng 6% <a href="#s2">[2]</a>. Thay đổi lớn hơn có thể nằm ở phụ tùng: loại đạt chuẩn USMCA trước nay được miễn, lần đầu bị đánh thuế <a href="#s2">[2]</a>. Phụ tùng Canada cũng đi vào xe lắp tại Mỹ, nên thuế này có thể làm tăng cả chi phí của nhà máy Mỹ (suy luận của bản tin). Xe tải không nằm trong diện tăng <a href="#s2">[2]</a>.</p>
+<blockquote class="pull">“Hoàn toàn không chính đáng.”<cite>Mark Carney, Thủ tướng Canada, về mức thuế 35% · 01/01/2027 · Al Jazeera <a href="#s2">[2]</a> <a href="#s3">[3]</a></cite></blockquote>
+<p>Ông Carney nói mức thuế này vi phạm trực tiếp nghĩa vụ của Mỹ theo USMCA, và Canada sẽ không ngần ngại có hành động thích hợp nếu thuế được áp <a href="#s2">[2]</a> <a href="#s3">[3]</a>. Thủ hiến Ontario Doug Ford đòi trả đũa ngang mức 35% <a href="#s2">[2]</a>. Canada có thứ để trả đũa: đây là thị trường xuất khẩu lớn nhất của xe Mỹ, 16,9 tỷ USD trong mười tháng đầu năm <a href="#s2">[2]</a>.</p>
+<p>Cùng lúc, Stellantis ngừng nhà máy Windsor sáu tuần. Nghiệp đoàn Unifor cho rằng khoảng 1.700 việc làm gặp rủi ro nếu ca ba bị cắt <a href="#s2">[2]</a>.</p>
+<p>Ông Trump vẫn để cửa mở khi nói hai bên “có lẽ sẽ đạt thỏa thuận với Canada” <a href="#s2">[2]</a> <a href="#s3">[3]</a>. Trong nước Mỹ, Thượng nghị sĩ Ron Wyden, sắp giữ ghế chủ tịch Ủy ban Tài chính, nói thuế sẽ đẩy giá xe lên. Đảng Dân chủ, nắm Quốc hội từ tuần tới, đã hứa tìm cách lật lại các loại thuế này <a href="#s2">[2]</a> <a href="#s4">[4]</a>.</p>
+<div class="note"><strong>Đọc thế nào.</strong> Đây là kiểu ra tay quen thuộc: dọa 50%, ký 35%, chưa ghi ngày, nói sẽ có thỏa thuận. Khoảng trống giữa chữ ký và ngày áp dụng chính là thời gian đàm phán. Đó là nhận xét của bản tin, không phải tuyên bố của Nhà Trắng.</div>
+
+<h3 id="p1-2">1.2 Iran: một câu nói và một cuộc gọi</h3>
+<p>Cú nhảy hơn 7% của dầu Brent ngày 31/12 dựa trên tin Mỹ cân nhắc không kích trở lại. Tối hôm đó tại Mar-a-Lago, ông Trump hạ giọng, nhưng không đóng cửa.</p>
+<blockquote class="pull">“Chưa có gì sắp xảy ra, nhưng Iran đang cư xử không đúng mực.”<cite>Donald Trump, trả lời phóng viên tại Mar-a-Lago (không phải bài đăng Truth Social) · 31/12/2026 giờ Mỹ · The National <a href="#s5">[5]</a></cite></blockquote>
+<p>Ông không nói liệu có kế hoạch tấn công hay không <a href="#s4">[4]</a>. Hai kênh ngoại giao chạy song song:</p>
+<ul>
+<li><strong>Điện đàm.</strong> Quốc vương Qatar Tamim bin Hamad Al Thani và ông Trump nói chuyện hôm thứ Năm về hạ nhiệt và tự do hàng hải, theo văn phòng quốc vương <a href="#s4">[4]</a>.</li>
+<li><strong>Gặp mặt.</strong> Tehran mời các nước trong vùng tới để chứng tỏ thiện chí. Theo Axios, ngoại trưởng Qatar, Thổ Nhĩ Kỳ, Ả Rập Xê Út, Ai Cập và Pakistan dự kiến gặp nhau ngày Chủ nhật 3/1 <a href="#s4">[4]</a>.</li>
+</ul>
+<p>Tin xấu cho dầu vẫn còn nguyên. Quân đội Iran nói chín tàu chở dầu bốc cháy sau khi trúng thủy lôi ở Hormuz; Reuters không kiểm chứng được, và quân đội Mỹ từng bác các tuyên bố tương tự <a href="#s4">[4]</a>. Các cảng Iran vẫn bị phong tỏa. Tháng 12 là tháng chết chóc nhất với thủy thủ trong vùng kể từ tháng 3, với ít nhất bảy người thiệt mạng <a href="#s5">[5]</a>.</p>
+<p>Giá dầu chưa kịp phản ứng với câu “chưa có gì sắp xảy ra”. Phép thử là lúc thị trường mở lại, ngay sau cuộc gặp Chủ nhật. Nếu phần giá cộng thêm vì lo chiến sự rút đi, áp lực lên lạm phát và lợi suất cũng nhẹ bớt.</p>
+
+<h3 id="p1-3">1.3 Ngày đầu của các loại thuế và trợ cấp mới</h3>
+<p>Ngày 1/1 đổi túi tiền của nhiều nhóm người Mỹ, theo hai hướng trái nhau.</p>
+<table class="data-table">
+<thead><tr><th>Khoản</th><th>Thay đổi</th><th>Chiều tiền với hộ gia đình</th></tr></thead>
+<tbody>
+<tr><td>Lương tối thiểu <a href="#s6">[6]</a></td><td>16 bang tăng, khoảng 6,6 triệu lao động. Michigan lên 15 USD/giờ, tăng 1,27</td><td>Vào</td></tr>
+<tr><td>Khấu trừ thuế chuẩn 2027 <a href="#s6">[6]</a></td><td>16.600 USD với người độc thân, 33.200 với cặp vợ chồng, tăng 3,1%</td><td>Vào, nhưng chậm hơn giá</td></tr>
+<tr><td>Thuốc Medicare <a href="#s6">[6]</a> <a href="#s7">[7]</a></td><td>Giá thương lượng cho 15 loại, gồm Ozempic và Wegovy</td><td>Vào</td></tr>
+<tr><td>Medicaid <a href="#s6">[6]</a> <a href="#s7">[7]</a></td><td>Người 19–64 tuổi phải chứng minh 80 giờ làm, học hoặc thiện nguyện mỗi tháng, trừ diện miễn</td><td>Ra</td></tr>
+<tr><td>Thuế tủ bếp, tủ phòng tắm <a href="#s6">[6]</a></td><td>Tăng gấp đôi lên 50%</td><td>Ra</td></tr>
+<tr><td>Thuế đồ gỗ bọc nệm <a href="#s6">[6]</a></td><td>Tăng 5 điểm lên 30%</td><td>Ra</td></tr>
+<tr><td>Thuế đồng tinh luyện <a href="#s6">[6]</a> <a href="#s8">[8]</a></td><td>15%, lên 30% từ 1/2028</td><td>Ra, gián tiếp</td></tr>
+</tbody></table>
+<p>Hai chi tiết đáng dừng lại. Khấu trừ chuẩn tăng 3,1%, trong khi giá tiêu dùng tháng 11 tăng 3,7% so với cùng kỳ <a href="#s6">[6]</a>. Phần được bù thấp hơn phần giá đã tăng. Và Văn phòng Ngân sách Quốc hội ước sẽ có thêm 5,3 triệu người không có bảo hiểm y tế vào năm 2034 <a href="#s6">[6]</a>; một số bang đang xin hoãn quy định này <a href="#s7">[7]</a>.</p>
+<p>Thuế than antraxit 100% với phần lớn hàng nhập sẽ tiếp nối từ 11/1 <a href="#s6">[6]</a>.</p>
+<p><strong>Đồng, nhìn lại sau một ngày.</strong> Giá đồng Mỹ có lúc tăng 19% trong phiên 31/12 rồi chốt tăng khoảng 10% <a href="#s8">[8]</a>. S&amp;P Global tính Mỹ nhập 16,64 tỷ USD hàng thuộc diện thuế trong năm 2025, riêng Chile 8,91 tỷ, tức 54% <a href="#s9">[9]</a>. Bản hôm qua dẫn mức 46% từ nguồn khác; hai con số có thể khác nhau về năm hoặc cách tính, nên hiểu chung là khoảng một nửa. Mỹ chỉ còn hai lò luyện đồng nguyên sinh đang chạy, đều trên 100 năm tuổi <a href="#s9">[9]</a>, vì vậy thuế khó tạo ra nguồn cung mới trong ngắn hạn. Bà Ewa Manthey của ING nói ngắn gọn rằng rốt cuộc thuế sẽ không tạo thêm đồng <a href="#s8">[8]</a>.</p>
+
+<h3 id="p1-4">1.4 Truth Social</h3>
+<p>Ông Trump có hai nội dung chạm tới kinh tế trên Truth Social. Trang của nền tảng và trang lưu trữ không mở được từ đây, nên phần dưới <strong>trích từ báo chí</strong>.</p>
+<ul>
+<li><strong>Bài đăng sáng 1/1</strong> <a href="#s10">[10]</a> <a href="#s11">[11]</a>: “Tiềm năng là RẤT LỚN, có thể LỚN HƠN BAO GIỜ HẾT! […] Chúng ta chưa bao giờ ở vị thế tài chính mạnh hơn, với hàng nghìn doanh nghiệp, nhà máy và cơ sở sản xuất đang mở ra khắp cả nước. […] Nếu đảng Cộng hòa và đảng Dân chủ có thể đoàn kết, các kỷ lục sẽ bị phá. Nếu không, sẽ mất nhiều thời gian, nhưng Thế giới vẫn tiếp tục.” Bản lưu của bên thứ ba: <a href="https://www.trumpstruth.org/statuses/44139">trumpstruth.org/statuses/44139</a> (chỉ xem được tiêu đề).</li>
+<li><strong>Video đêm giao thừa</strong> <a href="#s11">[11]</a>: ông nói chính quyền “chỉ mới bắt đầu” và hứa biến 2027 thành năm vĩ đại nhất trong lịch sử nước Mỹ.</li>
+</ul>
+<p>Đây là thông điệp chính trị. Bài báo đăng lại không kiểm chứng các tuyên bố kinh tế <a href="#s11">[11]</a>, và bản tin cũng chưa tìm được số liệu chính thức cho con số “hàng nghìn nhà máy”. Điểm đáng chú ý là lời kêu gọi đoàn kết, ngay trước tuần đảng Dân chủ tiếp quản Quốc hội.</p>
+
+<h3 id="p1-5">1.5 Thị trường nghỉ và ý kiến chuyên gia</h3>
+<p>Chứng khoán và trái phiếu Mỹ đóng cửa ngày 1/1, mở lại thứ Hai 4/1 <a href="#s12">[12]</a> <a href="#s13">[13]</a>. Bảng dưới là trạng thái cuối năm.</p>
+<table class="data-table">
+<thead><tr><th>Mức chốt 31/12/2026 <a href="#s14">[14]</a> <a href="#s15">[15]</a></th><th>Giá trị</th><th>Trong ngày</th></tr></thead>
+<tbody>
+<tr><td>S&amp;P 500</td><td>7.265,61</td><td>−0,90%</td></tr>
+<tr><td>Dow Jones</td><td>49.520,78</td><td>−0,88%</td></tr>
+<tr><td>Nasdaq Composite</td><td>24.493,17</td><td>−0,96%</td></tr>
+<tr><td>Lợi suất 2 năm</td><td>4,983%</td><td>+14,4 điểm cơ bản</td></tr>
+<tr><td>Lợi suất 10 năm</td><td>5,21%</td><td>+15 điểm cơ bản</td></tr>
+<tr><td>Dầu Brent</td><td>90,33 USD</td><td>+7,13%</td></tr>
+</tbody></table>
+<p>Thứ duy nhất giao dịch không nghỉ là tiền mã hóa. Bitcoin mở năm 2027 ở khoảng 49.300 USD, sau khi mất 43,6% trong năm 2026, riêng tháng 12 giảm 17,2% <a href="#s16">[16]</a>.</p>
+<p><strong>Hai tiếng nói.</strong> Ông Mohamed El-Erian viết rằng phép thử đầu tiên và hệ trọng nhất đến cùng báo cáo việc làm tháng 1, các khảo sát hoạt động và số liệu lạm phát <a href="#s16">[16]</a>. Ông Paul Krugman, trong bài ngày 1/1, mô tả năm 2026 là năm giá năng lượng cao khắc nghiệt và lương thực tế giảm, nhưng lạc quan hơn về chính trị và xã hội <a href="#s17">[17]</a>. Ở phía đối diện, ông Krugman dẫn lời cố vấn Nhà Trắng Kevin Hassett rằng nước Mỹ sẽ có thêm một năm như năm vừa qua <a href="#s17">[17]</a>. Hai bên cùng nói về một năm, khác nhau ở chỗ nhìn vào sản lượng hay vào sức mua.</p>
+</section>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Phần 2</div><h2 class="part-title">Chính sách tiền tệ và Fed</h2></div>
+
+<h3 id="p2-1">2.1 Năm ô tiền tại Fed trước giao thừa</h3>
+<p>Báo cáo H.4.1 ghi bảng cân đối của Fed vào thứ Tư 30/12, một ngày trước giao thừa <a href="#s18">[18]</a>. Tổng tài sản gần như đứng yên ở 6.751 tỷ USD, giảm 7 tỷ. Bên trong, tiền chuyển chỗ khá mạnh.</p>
+<div class="chart">
+  <div class="chart-title">Thay đổi trong tuần đến thứ Tư 30/12 (tỷ USD) <a href="#s18">[18]</a></div>
+  <div class="bar-row"><div class="bar-label">Dự trữ ngân hàng</div><div class="bar-track"><div class="bar-fill dn" style="width:86.3%"></div></div><div class="bar-value">−51,8</div></div>
+  <div class="bar-row"><div class="bar-label">TGA (Kho bạc)</div><div class="bar-track"><div class="bar-fill alt" style="width:87.8%"></div></div><div class="bar-value">+52,7</div></div>
+  <div class="bar-row"><div class="bar-label">Nước ngoài gửi</div><div class="bar-track"><div class="bar-fill dn" style="width:11.5%"></div></div><div class="bar-value">−6,9</div></div>
+  <div class="bar-row"><div class="bar-label">Tiền mặt</div><div class="bar-track"><div class="bar-fill alt" style="width:11%"></div></div><div class="bar-value">+6,6</div></div>
+  <div class="bar-row"><div class="bar-label">ON RRP</div><div class="bar-track"><div class="bar-fill dn" style="width:1.4%"></div></div><div class="bar-value">−0,8</div></div>
+  <div style="font-size:13px;color:var(--ink-2)">Hết thang là 60, tính theo độ lớn. Xanh lá là tăng, xanh dương là giảm. Phần còn lại là các khoản khác, giảm khoảng 7 tỷ.</div>
+</div>
+<table class="data-table">
+<thead><tr><th>Số dư (tỷ USD) <a href="#s18">[18]</a></th><th>23/12</th><th>30/12</th><th>31/12/2025</th></tr></thead>
+<tbody>
+<tr><td>Dự trữ ngân hàng</td><td>3.006,2</td><td>2.954,4</td><td>2.853,4</td></tr>
+<tr><td>TGA</td><td>872,5</td><td>925,2</td><td>872,9</td></tr>
+<tr><td>Tiền mặt lưu thông</td><td>2.481,2</td><td>2.487,8</td><td>2.394,5</td></tr>
+<tr><td>Nước ngoài gửi (reverse repo)</td><td>318,3</td><td>311,4</td><td>356,2</td></tr>
+<tr><td>ON RRP</td><td>1,4</td><td>0,6</td><td>106,0</td></tr>
+</tbody></table>
+<p><strong>Số liệu cho thấy gì.</strong> Dự trữ mất 52 tỷ, tài khoản Kho bạc được thêm 53 tỷ. Hai con số gần như soi gương.</p>
+<p><strong>Suy ra gì.</strong> Kho bạc hút tiền về, và người trả là các ngân hàng. Lực đẩy chính có lẽ là ngày 28/12, khi trái phiếu kỳ hạn dài thanh toán ròng 41,5 tỷ USD <a href="#s18">[18]</a>: người mua trả tiền, tiền rời ngân hàng, vào TGA. Hôm sau tín phiếu đáo hạn ròng 27 tỷ trả lại một phần.</p>
+<p><strong>Dễ nhầm.</strong> Cột ngoài cùng là đúng ngày giao thừa 2025, còn 30/12/2026 là trước giao thừa một ngày, nên đừng so thẳng ON RRP 106 tỷ với 0,6 tỷ. Con số của ngày 31/12/2026 là 22,3 tỷ <a href="#s18">[18]</a>. So dự trữ thì cẩn thận cùng lý do: số chốt đúng đêm giao thừa 2026 sẽ không hiện trong loạt thứ Tư này.</p>
+
+<h3 id="p2-2">2.2 Sau giao thừa, chờ số nào</h3>
+<p>Lãi repo ngày 31/12 chưa công bố; ngày nghỉ đẩy lịch sang thứ Hai 4/1. Mức mới nhất là của ngày 30/12.</p>
+<table class="data-table">
+<thead><tr><th>Lãi suất, 30/12 <a href="#s18">[18]</a></th><th>%</th><th>So với lãi trên dự trữ 4,15%</th></tr></thead>
+<tbody>
+<tr><td>SOFR</td><td>4,20</td><td>+0,05</td></tr>
+<tr><td>TGCR</td><td>4,18</td><td>+0,03</td></tr>
+<tr><td>EFFR</td><td>4,14</td><td>−0,01</td></tr>
+</tbody></table>
+<p>Năm trước cho một cái mẫu để so. SOFR đi từ 3,71% ngày 30/12/2025 lên 3,87% ngày giao thừa, rồi về 3,75% ngày 2/1. Vay từ cửa repo thường trực (SRP) cũng chưa hết ngay: 74,6 tỷ đêm giao thừa, vẫn còn 22,8 tỷ ngày 2/1 <a href="#s18">[18]</a>. Lần này mức vay giao thừa chỉ 20,5 tỷ.</p>
+<p><strong>Dấu hiệu nên xem.</strong> Nếu số vay SRP ngày 4/1 về gần không và SOFR trở lại quanh 4,20%, căng thẳng chỉ do khâu trung gian thu hẹp cuối năm. Nếu SOFR ở lại gần trần 4,25% sang tuần thứ hai, khi dự trữ đã xuống dưới 3.000 tỷ, câu hỏi về mức dự trữ “đủ” sẽ quay lại. Đây là cách đặt câu hỏi của bản tin, không phải nhận định của Fed.</p>
+
+<h3 id="p2-3">2.3 Fed: trạng thái hiện hành</h3>
+<p>Trong khung 24 giờ, trang Fed không có thông cáo tiền tệ, bài phát biểu, điều trần hay quy định ngân hàng mới nào. Tài liệu gần nhất là biên bản cuộc họp 8–9/12, ra ngày 30/12.</p>
+<blockquote class="pull">“Phần lớn người tham dự đánh giá rằng tiến triển trong việc hạ lạm phát về mục tiêu 2% của Ủy ban đã chững lại.”<cite>Biên bản họp FOMC 8–9/12/2026 (bối cảnh) <a href="#s19">[19]</a></cite></blockquote>
+<p>Câu này đáng đọc lại hôm nay, vì cũng trong biên bản đó, vài người tham dự nói số liệu gần đây dường như cho thấy thuế nhập khẩu tăng trước đây tiếp tục thấm vào giá <a href="#s19">[19]</a>. Từ sau cuộc họp, Mỹ đã thêm thuế đồng, tăng thuế tủ bếp và đồ nội thất, và ký thuế ô tô Canada. Một nghiên cứu của Fed New York, được Al Jazeera dẫn lại, ước doanh nghiệp và người tiêu dùng Mỹ gánh gần 90% chi phí thuế quan <a href="#s2">[2]</a>.</p>
+<p>Về lý thuyết, mỗi loại thuế chỉ nâng giá một lần, và ngân hàng trung ương có thể bỏ qua. Khó ở chỗ chúng đến liên tiếp, vào lúc lạm phát đang 3,7% <a href="#s2">[2]</a> <a href="#s6">[6]</a>. Khi các cú “một lần” nối đuôi nhau, người ta bắt đầu coi giá tăng là chuyện thường. Nhận xét này là của bản tin.</p>
+<table class="data-table">
+<thead><tr><th>Chính sách hiện hành <a href="#s19">[19]</a></th><th>Mức</th></tr></thead>
+<tbody>
+<tr><td>Lãi suất mục tiêu</td><td>4,00–4,25%</td></tr>
+<tr><td>Lãi trên dự trữ / ON RRP / SRP</td><td>4,15% / 4,00% / 4,25%</td></tr>
+<tr><td>Mua tín phiếu để giữ dự trữ</td><td>10 tỷ USD trong kỳ này</td></tr>
+<tr><td>Cuộc họp tới</td><td>26–27/1/2027</td></tr>
+</tbody></table>
+</section>
+
+<section>
+<div class="part-head"><div class="part-eyebrow">Kết luận</div><h2 class="part-title" id="kl">Triển vọng ngắn hạn</h2></div>
+<p>Ngày đầu năm không có giá, nhưng có ba lực sẽ gặp nhau khi thị trường mở lại. Thuế ô tô Canada đẩy giá lên. Lời ông Trump về Iran có thể kéo dầu xuống. Và số dự trữ cho biết Kho bạc đã rút tiền khỏi ngân hàng đúng tuần chốt sổ. Lực nào thắng sẽ hiện ra ở lợi suất 10 năm: giữ trên 5,2% hay lùi về gần 5%.</p>
+<p>Lịch tuần có một phép thử lớn. Việc làm tháng 11 giảm 6.000; thị trường chờ tháng 12 tăng lại khoảng 70.000, với thất nghiệp nhích lên 4,1% <a href="#s13">[13]</a>.</p>
+<table class="data-table">
+<thead><tr><th>Giờ Việt Nam</th><th>Sự kiện</th></tr></thead>
+<tbody>
+<tr><td>3/1</td><td>Cuộc gặp ngoại trưởng khu vực tại Iran, theo Axios <a href="#s4">[4]</a></td></tr>
+<tr><td>4/1</td><td>Thị trường Mỹ mở lại <a href="#s13">[13]</a>. Dự kiến có SOFR, TGCR ngày 31/12</td></tr>
+<tr><td>5/1</td><td>ISM sản xuất, dự báo 55,1. Việc làm còn trống (JOLTS), dự báo 7,75 triệu <a href="#s13">[13]</a></td></tr>
+<tr><td>6–7/1</td><td>Việc làm tư nhân ADP. Đơn trợ cấp thất nghiệp, ISM dịch vụ <a href="#s13">[13]</a></td></tr>
+<tr><td>8/1</td><td>Báo cáo việc làm tháng 12 <a href="#s13">[13]</a></td></tr>
+<tr><td>11/1</td><td>Thuế than antraxit 100% <a href="#s6">[6]</a></td></tr>
+<tr><td>26–27/1</td><td>Cuộc họp Fed tiếp theo <a href="#s19">[19]</a></td></tr>
+</tbody></table>
+<p>Một mốc đã được dời: đình chiến thương mại Mỹ – Trung, vốn hết hạn ngày 10/1, đã được gia hạn tới 10/7/2027 từ trước lễ Giáng sinh <a href="#s20">[20]</a>.</p>
+</section>
+
+<section class="sources" id="nguon">
+<h3>Nguồn tham khảo</h3>
+<ol>
+<li id="s1">Nhà Trắng, tài liệu tóm tắt về tăng thuế xe con và phụ tùng chính từ Canada, 31/12/2026 (đăng khoảng 04:36 ngày 1/1 giờ Việt Nam). <a href="https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/">whitehouse.gov</a></li>
+<li id="s2">Al Jazeera và AP, “Trump raises Canada car tariffs: Why it’s a major escalation of trade war”, 01/01/2027. <a href="https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war">aljazeera.com</a></li>
+<li id="s3">ZeroHedge (đăng lại The Epoch Times), “Carney Warns Canada Won’t ‘Hesitate’ To Act…”, 01/01/2027 (chỉ dùng cho lời trích và ngày áp dụng). <a href="https://www.zerohedge.com/markets/carney-warns-canada-wont-hesitate-act-trump-jacks-car-tariffs-35">zerohedge.com</a></li>
+<li id="s4">GMA News (dẫn Reuters), “Trump: ‘Nothing imminent’ on Iran strikes as Tehran seeks regional talks”, 01/01/2027. <a href="https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/">gmanetwork.com</a></li>
+<li id="s5">The National, “‘Nothing imminent’: Trump coy about renewed strikes on ‘misbehaving’ Iran”, 01/01/2027. <a href="https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/">thenationalnews.com</a></li>
+<li id="s6">Al Jazeera, “The new year brings new wages, healthcare cuts and tariffs to the US”, 01/01/2027. <a href="https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us">aljazeera.com</a></li>
+<li id="s7">Newsmax (qua Yahoo News), “New 2027 Laws Impact Millions of Americans”, 01/01/2027. <a href="https://www.yahoo.com/news/politics/articles/2027-laws-impact-millions-americans-135124600.html">yahoo.com</a></li>
+<li id="s8">Al Jazeera (dẫn AFP, Reuters, AP), “Trump announces 15 percent tariff on copper imports to US”, 01/01/2027. <a href="https://aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us">aljazeera.com</a></li>
+<li id="s9">S&amp;P Global, “FACTBOX: US 2027 refined copper tariffs set to impact billions in trade”, 31/12/2026 (bối cảnh). <a href="https://www.spglobal.com/energy/en/news-research/latest-news/metals/123126-factbox-us-2027-refined-copper-tariffs-set-to-impact-billions-in-trade">spglobal.com</a></li>
+<li id="s10">Yahoo News, bài về bài đăng Truth Social sáng 1/1 của ông Trump, 01/01/2027 (dùng cho nguyên văn bài đăng). <a href="https://www.yahoo.com/news/politics/articles/delusional-trump-80-kicks-off-153618372.html">yahoo.com</a></li>
+<li id="s11">The Hill (qua Yahoo News), “Trump in New Year’s Eve message: ‘We are just getting started’”, 01/01/2027. <a href="https://www.yahoo.com/news/politics/articles/trump-eve-message-just-getting-125033165.html">yahoo.com</a></li>
+<li id="s12">The Bay Area Brief, “U.S. Stock, Bond, and Options Markets Closed for New Year’s Day 2027” (chỉ dùng tiêu đề). <a href="https://thebayareabrief.com/articles/us-stock-bond-markets-closed-new-years-day-2027-when-nyse-nasdaq-reopen">thebayareabrief.com</a></li>
+<li id="s13">FX Leaders, “Week Ahead: US Jobs Report, ISM and Eurozone Inflation Open 2027 Trading”, 01/01/2027. <a href="https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/">fxleaders.com</a></li>
+<li id="s14">JBizNews, “Stocks Fall on Final Day but Finish 2026 With Gains”, 31/12/2026 (phiên gần nhất). <a href="https://jbiznews.com/stocks-fall-final-day-2026-ends-with-gains/">jbiznews.com</a></li>
+<li id="s15">Kiplinger, “Dow Slides 441 Points in Final Session of 2026”, 31/12/2026 (phiên gần nhất; lợi suất 2 năm). <a href="https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today">kiplinger.com</a></li>
+<li id="s16">Cointelegraph, “Bitcoin Starts 2027 Below $50K After 43.6% Annual Loss”, 01/01/2027. <a href="https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks">cointelegraph.com</a></li>
+<li id="s17">Paul Krugman, “America Abides”, 01/01/2027. <a href="https://paulkrugman.substack.com/p/america-abides">paulkrugman.substack.com</a></li>
+<li id="s18">Fed (H.4.1), Fed New York và Bộ Tài chính Mỹ, số liệu đến 31/12/2026 (qua số liệu của app theo dõi dòng tiền). <a href="https://www.federalreserve.gov/releases/h41/">federalreserve.gov</a></li>
+<li id="s19">Fed, biên bản họp FOMC 8–9/12/2026, công bố 30/12/2026 (bối cảnh). <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm">federalreserve.gov</a></li>
+<li id="s20">Supply Chain Dive, “US, China extend trade truce by six months as talks continue”, 23/12/2026 (bối cảnh). <a href="https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/">supplychaindive.com</a></li>
+</ol>
+</section>
+
+<footer class="colophon"><span>Bản tin Kinh tế Mỹ &amp; Fed</span><span>Tổng hợp để học, không phải khuyến nghị đầu tư</span></footer>
+</div>
+</body>
+</html>
